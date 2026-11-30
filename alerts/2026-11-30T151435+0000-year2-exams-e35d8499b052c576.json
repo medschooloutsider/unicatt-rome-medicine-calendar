@@ -1,0 +1,29 @@
+{
+  "feed_id": "year2-exams",
+  "timezone_id": "Europe/Rome",
+  "observed_at_utc": "2026-11-30T15:14:35+00:00",
+  "type": "possible_cancellation",
+  "uid": "unicatt-exam-occurrence-616574d8923cb6f33a2ff0d8266a55f78bc36313@codex",
+  "summary": "FUNCTIONAL ARCHITECTURE OF THE HUMAN BODY 2 (RESPIRATORY/DIGESTIVE/URINARY/REPRODUCTIVE) - PRE ESAME",
+  "event": {
+    "uid": "unicatt-exam-occurrence-616574d8923cb6f33a2ff0d8266a55f78bc36313@codex",
+    "summary": "FUNCTIONAL ARCHITECTURE OF THE HUMAN BODY 2 (RESPIRATORY/DIGESTIVE/URINARY/REPRODUCTIVE) - PRE ESAME",
+    "start": "2026-12-18T14:30:00+01:00",
+    "end": "2026-12-18T18:30:00+01:00",
+    "location": "Istituti Biologici - Pasteur",
+    "description": "Course code: MR000008\nTeacher: SCICCHITANO BIANCA MARIA\nExam type: PRE ESAME\nSource date: 18/12/2026\nBuilding: Istituti Biologici\nRoom: Pasteur\nDuration: 04:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/\n\nCalendar reliability note: tentative because one valid upstream snapshot omitted this future event; awaiting confirmation.",
+    "status": "TENTATIVE",
+    "source_kind": "exam",
+    "source_record_id": "122302537",
+    "source_date": "18/12/2026",
+    "metadata": {
+      "codiceInsegnamento": "MR000008",
+      "codiceCorsoIntegrato": null,
+      "idEsame": 120454736,
+      "examType": "PRE ESAME"
+    },
+    "sequence": 0,
+    "last_modified_utc": "2026-11-30T13:39:30+00:00"
+  },
+  "reason": "one valid upstream snapshot omitted this future event; awaiting confirmation"
+}

@@ -1,20 +1,20 @@
 {
   "feed_id": "year2-exams",
   "calendar_name": "UCSC Rome Medicine Year 2 Exams",
-  "generated_at_utc": "2026-11-30T14:27:15+00:00",
-  "last_successful_fetch_at_utc": "2026-11-30T14:27:15+00:00",
-  "last_publication_at_utc": "2026-11-30T14:27:15+00:00",
+  "generated_at_utc": "2026-11-30T15:14:23+00:00",
+  "last_successful_fetch_at_utc": "2026-11-30T15:14:23+00:00",
+  "last_publication_at_utc": "2026-11-30T15:14:23+00:00",
   "freshness_lease": {
     "max_age_seconds": 2700,
-    "issued_at_utc": "2026-11-30T14:27:15+00:00",
-    "expires_at_utc": "2026-11-30T15:12:15+00:00"
+    "issued_at_utc": "2026-11-30T15:14:23+00:00",
+    "expires_at_utc": "2026-11-30T15:59:23+00:00"
   },
   "generated_age_seconds": 0,
   "event_count": 98,
   "cancelled_count": 13,
-  "tentative_count": 0,
+  "tentative_count": 1,
   "source_counts": {
-    "base_exams": 78
+    "base_exams": 77
   },
   "source_payload": {
     "codiceSede": "RM",
@@ -26,9 +26,9 @@
   "source_urls": [
     "https://secure.unicatt.it/didatticaweb2/ps/esami/"
   ],
-  "source_snapshot_hash": "b2dacf2300b95a955cc4170c8c8c8acdd53fc8c1568c1b5892159db1372e8092",
-  "last_published_source_snapshot_hash": "b2dacf2300b95a955cc4170c8c8c8acdd53fc8c1568c1b5892159db1372e8092",
-  "content_hash": "7069a76762a653fd56acdeb9d7da4166ac1383a13e4d6bb1fec46aa68bf32a9c",
+  "source_snapshot_hash": "bed3a2d6e506033e6da05e852057da2ebd4ae3ddf545b283c09cb394501f9f6e",
+  "last_published_source_snapshot_hash": "bed3a2d6e506033e6da05e852057da2ebd4ae3ddf545b283c09cb394501f9f6e",
+  "content_hash": "62091917963cbd06f3c195ebcc3d1096018c303196b0a1827a0cf633a91a4ceb",
   "publication_mode": "github-pages-static",
   "dynamic_refresh": "GitHub Actions poller; no Vercel Blob dependency",
   "health": "healthy",
@@ -36,7 +36,34 @@
   "stale": false,
   "consecutive_failures": 0,
   "last_error": null,
-  "alerts": [],
+  "alerts": [
+    {
+      "type": "possible_cancellation",
+      "uid": "unicatt-exam-occurrence-616574d8923cb6f33a2ff0d8266a55f78bc36313@codex",
+      "summary": "FUNCTIONAL ARCHITECTURE OF THE HUMAN BODY 2 (RESPIRATORY/DIGESTIVE/URINARY/REPRODUCTIVE) - PRE ESAME",
+      "event": {
+        "uid": "unicatt-exam-occurrence-616574d8923cb6f33a2ff0d8266a55f78bc36313@codex",
+        "summary": "FUNCTIONAL ARCHITECTURE OF THE HUMAN BODY 2 (RESPIRATORY/DIGESTIVE/URINARY/REPRODUCTIVE) - PRE ESAME",
+        "start": "2026-12-18T14:30:00+01:00",
+        "end": "2026-12-18T18:30:00+01:00",
+        "location": "Istituti Biologici - Pasteur",
+        "description": "Course code: MR000008\nTeacher: SCICCHITANO BIANCA MARIA\nExam type: PRE ESAME\nSource date: 18/12/2026\nBuilding: Istituti Biologici\nRoom: Pasteur\nDuration: 04:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/\n\nCalendar reliability note: tentative because one valid upstream snapshot omitted this future event; awaiting confirmation.",
+        "status": "TENTATIVE",
+        "source_kind": "exam",
+        "source_record_id": "122302537",
+        "source_date": "18/12/2026",
+        "metadata": {
+          "codiceInsegnamento": "MR000008",
+          "codiceCorsoIntegrato": null,
+          "idEsame": 120454736,
+          "examType": "PRE ESAME"
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-11-30T13:39:30+00:00"
+      },
+      "reason": "one valid upstream snapshot omitted this future event; awaiting confirmation"
+    }
+  ],
   "retention_policy": "Entries are NOT erased as days pass. Past entries remain in place indefinitely for future audit. Corrections and cancellations retain event identity; no rolling date cutoff is permitted for this or any future station.",
   "events": [
     {
@@ -1925,8 +1952,8 @@
       "start": "2026-12-18T14:30:00+01:00",
       "end": "2026-12-18T18:30:00+01:00",
       "location": "Istituti Biologici - Pasteur",
-      "description": "Course code: MR000008\nTeacher: SCICCHITANO BIANCA MARIA\nExam type: PRE ESAME\nSource date: 18/12/2026\nBuilding: Istituti Biologici\nRoom: Pasteur\nDuration: 04:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
-      "status": null,
+      "description": "Course code: MR000008\nTeacher: SCICCHITANO BIANCA MARIA\nExam type: PRE ESAME\nSource date: 18/12/2026\nBuilding: Istituti Biologici\nRoom: Pasteur\nDuration: 04:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/\n\nCalendar reliability note: tentative because one valid upstream snapshot omitted this future event; awaiting confirmation.",
+      "status": "TENTATIVE",
       "source_kind": "exam",
       "source_record_id": "122302537",
       "source_date": "18/12/2026",
@@ -1936,8 +1963,8 @@
         "idEsame": 120454736,
         "examType": "PRE ESAME"
       },
-      "sequence": 0,
-      "last_modified_utc": "2026-11-30T13:39:30+00:00"
+      "sequence": 1,
+      "last_modified_utc": "2026-11-30T15:14:23+00:00"
     },
     {
       "uid": "unicatt-exam-occurrence-93252e822b9371d9809a5366883c5639502fa985@codex",

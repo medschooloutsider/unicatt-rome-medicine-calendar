@@ -1,40 +1,29 @@
 {
-  "feed_id": "year3-lessons",
+  "feed_id": "year2-exams",
   "timezone_id": "Europe/Rome",
-  "observed_at_utc": "2026-11-27T11:39:34+00:00",
-  "type": "confirmed_cancellation",
-  "uid": "unicatt-lesson-occurrence-122177497@codex",
-  "summary": "FIRST AID AND NURSING PRACTICE PROFESSIONAL TRAINING (MECHANISMS AND MANIFESTATIONS OF DISEASES)",
+  "observed_at_utc": "2026-11-30T15:14:35+00:00",
+  "type": "possible_cancellation",
+  "uid": "unicatt-exam-occurrence-616574d8923cb6f33a2ff0d8266a55f78bc36313@codex",
+  "summary": "FUNCTIONAL ARCHITECTURE OF THE HUMAN BODY 2 (RESPIRATORY/DIGESTIVE/URINARY/REPRODUCTIVE) - PRE ESAME",
   "event": {
-    "uid": "unicatt-lesson-occurrence-122177497@codex",
-    "summary": "FIRST AID AND NURSING PRACTICE PROFESSIONAL TRAINING (MECHANISMS AND MANIFESTATIONS OF DISEASES)",
-    "start": "2026-12-03T14:15:00+01:00",
-    "end": "2026-12-03T19:15:00+01:00",
-    "location": "Policlinico - Gemelli Training Center",
-    "description": "Course code: MR000128\nIntegrated course code: MR000015\nIntegrated course: MECHANISMS AND MANIFESTATIONS OF DISEASES\nTeacher: SCAPIGLIATI ANDREA\nSource date: 03/12/2026\nBuilding: Policlinico\nRoom: Gemelli Training Center\nDuration: 05:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nCalendar reliability note: tentative because one valid upstream snapshot omitted this future event; awaiting confirmation.\n\nCalendar reliability note: cancelled after two consecutive valid upstream snapshots omitted this future event.",
-    "status": "CANCELLED",
-    "source_kind": "lesson",
-    "source_record_id": "122177497",
-    "source_date": "03/12/2026",
+    "uid": "unicatt-exam-occurrence-616574d8923cb6f33a2ff0d8266a55f78bc36313@codex",
+    "summary": "FUNCTIONAL ARCHITECTURE OF THE HUMAN BODY 2 (RESPIRATORY/DIGESTIVE/URINARY/REPRODUCTIVE) - PRE ESAME",
+    "start": "2026-12-18T14:30:00+01:00",
+    "end": "2026-12-18T18:30:00+01:00",
+    "location": "Istituti Biologici - Pasteur",
+    "description": "Course code: MR000008\nTeacher: SCICCHITANO BIANCA MARIA\nExam type: PRE ESAME\nSource date: 18/12/2026\nBuilding: Istituti Biologici\nRoom: Pasteur\nDuration: 04:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/\n\nCalendar reliability note: tentative because one valid upstream snapshot omitted this future event; awaiting confirmation.",
+    "status": "TENTATIVE",
+    "source_kind": "exam",
+    "source_record_id": "122302537",
+    "source_date": "18/12/2026",
     "metadata": {
-      "codiceInsegnamento": "MR000128",
-      "codiceCorsoIntegrato": "MR000015",
-      "idLezione": 121777004,
-      "idCalendarioAula": 122177497,
-      "matchKey": [
-        "MR000128",
-        "03/12/2026",
-        "14:15",
-        "19:15"
-      ],
-      "flags": {
-        "room_change": false,
-        "extra_lesson": false,
-        "suspension": false
-      }
+      "codiceInsegnamento": "MR000008",
+      "codiceCorsoIntegrato": null,
+      "idEsame": 120454736,
+      "examType": "PRE ESAME"
     },
-    "sequence": 1,
-    "last_modified_utc": "2026-11-27T10:32:21+00:00"
+    "sequence": 0,
+    "last_modified_utc": "2026-11-30T13:39:30+00:00"
   },
-  "reason": "two consecutive valid upstream snapshots omitted this future event"
+  "reason": "one valid upstream snapshot omitted this future event; awaiting confirmation"
 }
