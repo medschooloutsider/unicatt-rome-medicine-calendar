@@ -1,9 +1,9 @@
 {
   "version": 1,
   "feed_id": "year3-exams",
-  "updated_at_utc": "2026-11-30T23:40:05+00:00",
-  "last_successful_fetch_at_utc": "2026-11-30T23:40:05+00:00",
-  "last_publication_at_utc": "2026-11-30T23:40:05+00:00",
+  "updated_at_utc": "2026-12-01T00:37:46+00:00",
+  "last_successful_fetch_at_utc": "2026-12-01T00:37:46+00:00",
+  "last_publication_at_utc": "2026-12-01T00:37:46+00:00",
   "last_failed_at_utc": null,
   "last_error": null,
   "consecutive_failures": 0,
