@@ -1,20 +1,20 @@
 {
   "feed_id": "year3-lessons",
   "calendar_name": "UCSC Rome Medicine Year 3 Lessons",
-  "generated_at_utc": "2026-12-01T07:44:42+00:00",
-  "last_successful_fetch_at_utc": "2026-12-01T07:44:42+00:00",
-  "last_publication_at_utc": "2026-12-01T07:44:42+00:00",
+  "generated_at_utc": "2026-12-01T08:31:30+00:00",
+  "last_successful_fetch_at_utc": "2026-12-01T08:31:30+00:00",
+  "last_publication_at_utc": "2026-12-01T08:31:30+00:00",
   "freshness_lease": {
     "max_age_seconds": 2700,
-    "issued_at_utc": "2026-12-01T07:44:42+00:00",
-    "expires_at_utc": "2026-12-01T08:29:42+00:00"
+    "issued_at_utc": "2026-12-01T08:31:30+00:00",
+    "expires_at_utc": "2026-12-01T09:16:30+00:00"
   },
   "generated_age_seconds": 0,
   "event_count": 137,
   "cancelled_count": 8,
   "tentative_count": 0,
   "source_counts": {
-    "base_lessons": 31,
+    "base_lessons": 29,
     "room_changes": 0,
     "extra_lessons": 0,
     "suspensions": 1,
@@ -34,9 +34,9 @@
     "https://secure.unicatt.it/didatticaweb2/lezionistraordinarie/",
     "https://secure.unicatt.it/didatticaweb2/sospensioni/"
   ],
-  "source_snapshot_hash": "e2dc15b241b84f21f814aabd93183b9b166966c9b2778bc03e4df7f1f6ab1509",
-  "last_published_source_snapshot_hash": "e2dc15b241b84f21f814aabd93183b9b166966c9b2778bc03e4df7f1f6ab1509",
-  "content_hash": "39adc59924a1112cd151b659a32a45f58b8777e392912a6a767a68c3d0bf7015",
+  "source_snapshot_hash": "8bb8fc2f7bddbb15263e278ac54ea4e9348dbbd35d14e3d2b9d638cbba025932",
+  "last_published_source_snapshot_hash": "8bb8fc2f7bddbb15263e278ac54ea4e9348dbbd35d14e3d2b9d638cbba025932",
+  "content_hash": "4ace74254499dca8408ef0c22ee0f3fb838bb20fd5aca112d6822cbe36fb6fa9",
   "publication_mode": "github-pages-static",
   "dynamic_refresh": "GitHub Actions poller; no Vercel Blob dependency",
   "health": "healthy",
@@ -3252,7 +3252,7 @@
       "start": "2026-11-30T08:30:00+01:00",
       "end": "2026-11-30T10:45:00+01:00",
       "location": "Giovanni XXIII - 2",
-      "description": "Course code: MR000125\nIntegrated course code: MR000015\nIntegrated course: MECHANISMS AND MANIFESTATIONS OF DISEASES\nTeacher: PANI GIOVAMBATTISTA\nSource date: 30/11/2026\nBuilding: Giovanni XXIII\nRoom: 2\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "description": "Course code: MR000125\nIntegrated course code: MR000015\nIntegrated course: MECHANISMS AND MANIFESTATIONS OF DISEASES\nTeacher: PANI GIOVAMBATTISTA\nSource date: 30/11/2026\nBuilding: Giovanni XXIII\nRoom: 2\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nCalendar reliability note: retained because the event is past and absent from the upstream snapshot.",
       "status": null,
       "source_kind": "lesson",
       "source_record_id": "121920984",
@@ -3274,8 +3274,8 @@
           "suspension": false
         }
       },
-      "sequence": 0,
-      "last_modified_utc": "2026-10-27T08:32:23+00:00"
+      "sequence": 1,
+      "last_modified_utc": "2026-12-01T08:31:30+00:00"
     },
     {
       "uid": "unicatt-lesson-occurrence-121840963@codex",
@@ -3283,7 +3283,7 @@
       "start": "2026-11-30T10:45:00+01:00",
       "end": "2026-11-30T13:00:00+01:00",
       "location": "Giovanni XXIII - 2",
-      "description": "Course code: MR000319\nIntegrated course code: MR000044\nIntegrated course: THEOLOGY 3: INTRODUCTION TO ETHICS AND CHRISTIAN ETHICS\nTeacher: CHOI HA NA\nSource date: 30/11/2026\nBuilding: Giovanni XXIII\nRoom: 2\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "description": "Course code: MR000319\nIntegrated course code: MR000044\nIntegrated course: THEOLOGY 3: INTRODUCTION TO ETHICS AND CHRISTIAN ETHICS\nTeacher: CHOI HA NA\nSource date: 30/11/2026\nBuilding: Giovanni XXIII\nRoom: 2\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nCalendar reliability note: retained because the event is past and absent from the upstream snapshot.",
       "status": null,
       "source_kind": "lesson",
       "source_record_id": "121840963",
@@ -3305,8 +3305,8 @@
           "suspension": false
         }
       },
-      "sequence": 0,
-      "last_modified_utc": "2026-10-27T08:32:23+00:00"
+      "sequence": 1,
+      "last_modified_utc": "2026-12-01T08:31:30+00:00"
     },
     {
       "uid": "unicatt-lesson-occurrence-121920995@codex",
