@@ -1,20 +1,20 @@
 {
   "feed_id": "year3-lessons",
   "calendar_name": "UCSC Rome Medicine Year 3 Lessons",
-  "generated_at_utc": "2026-12-02T05:51:32+00:00",
-  "last_successful_fetch_at_utc": "2026-12-02T05:51:32+00:00",
-  "last_publication_at_utc": "2026-12-02T05:51:32+00:00",
+  "generated_at_utc": "2026-12-02T08:31:16+00:00",
+  "last_successful_fetch_at_utc": "2026-12-02T08:31:16+00:00",
+  "last_publication_at_utc": "2026-12-02T08:31:16+00:00",
   "freshness_lease": {
     "max_age_seconds": 2700,
-    "issued_at_utc": "2026-12-02T05:51:32+00:00",
-    "expires_at_utc": "2026-12-02T06:36:32+00:00"
+    "issued_at_utc": "2026-12-02T08:31:16+00:00",
+    "expires_at_utc": "2026-12-02T09:16:16+00:00"
   },
   "generated_age_seconds": 0,
   "event_count": 137,
   "cancelled_count": 8,
   "tentative_count": 0,
   "source_counts": {
-    "base_lessons": 29,
+    "base_lessons": 27,
     "room_changes": 0,
     "extra_lessons": 0,
     "suspensions": 1,
@@ -34,9 +34,9 @@
     "https://secure.unicatt.it/didatticaweb2/lezionistraordinarie/",
     "https://secure.unicatt.it/didatticaweb2/sospensioni/"
   ],
-  "source_snapshot_hash": "8bb8fc2f7bddbb15263e278ac54ea4e9348dbbd35d14e3d2b9d638cbba025932",
-  "last_published_source_snapshot_hash": "8bb8fc2f7bddbb15263e278ac54ea4e9348dbbd35d14e3d2b9d638cbba025932",
-  "content_hash": "d5f0e83686e1c34d02719cb7b9ce97dbcb29c4bd9074aef816093c1e380cee09",
+  "source_snapshot_hash": "381befa31656a2518fe6ab6fbd2e3a851085973b039897e7a7c60097c375d429",
+  "last_published_source_snapshot_hash": "381befa31656a2518fe6ab6fbd2e3a851085973b039897e7a7c60097c375d429",
+  "content_hash": "820bf7c92f6e4296da69821a48925551c94a6030cf398e16a0ecfe9f25907eab",
   "publication_mode": "github-pages-static",
   "dynamic_refresh": "GitHub Actions poller; no Vercel Blob dependency",
   "health": "healthy",
@@ -3314,7 +3314,7 @@
       "start": "2026-12-01T10:45:00+01:00",
       "end": "2026-12-01T12:15:00+01:00",
       "location": "Giovanni XXIII - 2",
-      "description": "Course code: MR000125\nIntegrated course code: MR000015\nIntegrated course: MECHANISMS AND MANIFESTATIONS OF DISEASES\nTeacher: PANI GIOVAMBATTISTA\nSource date: 01/12/2026\nBuilding: Giovanni XXIII\nRoom: 2\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "description": "Course code: MR000125\nIntegrated course code: MR000015\nIntegrated course: MECHANISMS AND MANIFESTATIONS OF DISEASES\nTeacher: PANI GIOVAMBATTISTA\nSource date: 01/12/2026\nBuilding: Giovanni XXIII\nRoom: 2\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nCalendar reliability note: retained because the event is past and absent from the upstream snapshot.",
       "status": null,
       "source_kind": "lesson",
       "source_record_id": "121920995",
@@ -3336,8 +3336,8 @@
           "suspension": false
         }
       },
-      "sequence": 0,
-      "last_modified_utc": "2026-10-27T08:32:23+00:00"
+      "sequence": 1,
+      "last_modified_utc": "2026-12-02T08:31:16+00:00"
     },
     {
       "uid": "unicatt-lesson-occurrence-122296094@codex",
@@ -3345,7 +3345,7 @@
       "start": "2026-12-01T15:00:00+01:00",
       "end": "2026-12-01T17:15:00+01:00",
       "location": "Giovanni XXIII - 5",
-      "description": "Course code: AS000005\nTeacher: TAMAGNONE LUCA\nSource date: 01/12/2026\nBuilding: Giovanni XXIII\nRoom: 5\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "description": "Course code: AS000005\nTeacher: TAMAGNONE LUCA\nSource date: 01/12/2026\nBuilding: Giovanni XXIII\nRoom: 5\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nCalendar reliability note: retained because the event is past and absent from the upstream snapshot.",
       "status": null,
       "source_kind": "lesson",
       "source_record_id": "122296094",
@@ -3367,8 +3367,8 @@
           "suspension": false
         }
       },
-      "sequence": 0,
-      "last_modified_utc": "2026-11-27T10:32:21+00:00"
+      "sequence": 1,
+      "last_modified_utc": "2026-12-02T08:31:16+00:00"
     },
     {
       "uid": "unicatt-lesson-occurrence-121921006@codex",
