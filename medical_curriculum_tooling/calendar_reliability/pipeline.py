@@ -233,7 +233,7 @@ def state_from_status_payload(feed_id: str, payload: Any) -> dict[str, Any] | No
             "last_alerts": payload.get("alerts") if isinstance(payload.get("alerts"), list) else [],
         }
     )
-    return state
+    return normalize_state(state)
 
 
 def bootstrap_state(paths: PipelinePaths, feed_id: str) -> dict[str, Any]:
@@ -278,7 +278,7 @@ def load_state(paths: PipelinePaths, feed_id: str) -> dict[str, Any]:
         return recover_state_from_public(paths, feed_id) or bootstrap_state(paths, feed_id)
     if not payload or payload.get("version") != STATE_VERSION:
         return recover_state_from_public(paths, feed_id) or bootstrap_state(paths, feed_id)
-    return payload
+    return normalize_state(payload)
 
 
 def save_state(paths: PipelinePaths, state: dict[str, Any]) -> None:
@@ -331,6 +331,71 @@ def append_note(description: str, note: str) -> str:
     if marker in description:
         return description
     return f"{description}\n\n{marker}" if description else marker
+
+
+TENTATIVE_MISSING_NOTE = "tentative because one valid upstream snapshot omitted this future event; awaiting confirmation."
+CONFIRMED_MISSING_NOTE = "cancelled after two consecutive valid upstream snapshots omitted this future event."
+
+
+def remove_note(description: str, note: str) -> str:
+    """Remove one generated reliability note without touching source prose."""
+    marker = f"Calendar reliability note: {note}"
+    kept = [line for line in str(description or "").splitlines() if line.strip() != marker]
+    return "\n".join(kept).strip()
+
+
+def normalize_missing_state(
+    event: dict[str, Any],
+    *,
+    retention_state: str | None = None,
+) -> dict[str, Any]:
+    """Make the visible status and generated omission note agree.
+
+    Older ledgers could carry a tentative status and a later confirmed note
+    after repeated refreshes. The status machine is authoritative; generated
+    notes are rebuilt from it so a user never sees both interpretations.
+    """
+    description = str(event.get("description") or "")
+    had_tentative = f"Calendar reliability note: {TENTATIVE_MISSING_NOTE}" in description
+    had_confirmed = f"Calendar reliability note: {CONFIRMED_MISSING_NOTE}" in description
+    status = str(event.get("status") or "").upper()
+    if retention_state == "cancelled_after_repeated_missing":
+        status = "CANCELLED"
+    elif retention_state == "tentative_after_first_missing":
+        status = "TENTATIVE"
+    if status not in {"TENTATIVE", "CANCELLED"}:
+        return event
+
+    event["status"] = status
+    description = remove_note(description, TENTATIVE_MISSING_NOTE)
+    description = remove_note(description, CONFIRMED_MISSING_NOTE)
+    if status == "TENTATIVE" and (retention_state == "tentative_after_first_missing" or had_tentative or had_confirmed):
+        description = append_note(description, TENTATIVE_MISSING_NOTE)
+    elif status == "CANCELLED" and (
+        retention_state == "cancelled_after_repeated_missing" or had_tentative or had_confirmed
+    ):
+        description = append_note(description, CONFIRMED_MISSING_NOTE)
+    event["description"] = description
+    return event
+
+
+def normalize_state(state: dict[str, Any]) -> dict[str, Any]:
+    """Repair legacy contradictory omission records before they are reused."""
+    ledger = state.get("ledger") if isinstance(state.get("ledger"), dict) else {}
+    for record in ledger.values():
+        if not isinstance(record, dict) or not isinstance(record.get("event"), dict):
+            continue
+        event = normalize_missing_state(
+            record["event"],
+            retention_state=str(record.get("retention_state") or "") or None,
+        )
+        record["event_signature"] = source.event_signature(event)
+    published_events = state.get("published_events")
+    if isinstance(published_events, list):
+        for event in published_events:
+            if isinstance(event, dict):
+                normalize_missing_state(event)
+    return state
 
 
 def load_source_corrections(root: Path) -> list[dict[str, Any]]:
@@ -748,6 +813,7 @@ def apply_snapshot(
         missing_successes = int(previous.get("missing_successes") or 0) + 1
         is_past = parse_event_end(retained) <= observed_dt
         if is_past:
+            normalize_missing_state(retained)
             retained["description"] = append_note(
                 str(retained.get("description") or ""),
                 "retained because the event is past and absent from the upstream snapshot.",
@@ -755,10 +821,10 @@ def apply_snapshot(
             retention_state = "retained_past_missing"
         elif missing_successes >= 2:
             old_status = retained.get("status")
-            retained["status"] = "CANCELLED"
+            normalize_missing_state(retained, retention_state="cancelled_after_repeated_missing")
             retained["description"] = append_note(
                 str(retained.get("description") or ""),
-                "cancelled after two consecutive valid upstream snapshots omitted this future event.",
+                CONFIRMED_MISSING_NOTE,
             )
             retention_state = "cancelled_after_repeated_missing"
             if old_status != "CANCELLED":
@@ -772,10 +838,10 @@ def apply_snapshot(
                     }
                 )
         else:
-            retained["status"] = "TENTATIVE"
+            normalize_missing_state(retained, retention_state="tentative_after_first_missing")
             retained["description"] = append_note(
                 str(retained.get("description") or ""),
-                "tentative because one valid upstream snapshot omitted this future event; awaiting confirmation.",
+                TENTATIVE_MISSING_NOTE,
             )
             retention_state = "tentative_after_first_missing"
             alerts.append(

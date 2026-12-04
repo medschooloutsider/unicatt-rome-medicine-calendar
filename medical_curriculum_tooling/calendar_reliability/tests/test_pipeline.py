@@ -225,6 +225,40 @@ class CalendarPipelineTests(unittest.TestCase):
         self.assertEqual(dropped["status"], "CANCELLED")
         self.assertIn("two consecutive valid upstream snapshots", dropped["description"])
 
+    def test_reconciles_legacy_tentative_and_confirmed_notes(self):
+      with tempfile.TemporaryDirectory() as directory:
+        root = Path(directory)
+        paths, first = run(root, [lesson("keep", "01/11/2026"), lesson("drop", "02/11/2026")])
+        self.assertTrue(first["ok"])
+        state_path = pipeline.state_path(paths, "year3-lessons")
+        state = json.loads(state_path.read_text(encoding="utf-8"))
+        dropped = next(record for record in state["ledger"].values() if record["uid"].endswith("drop@codex"))
+        dropped["event"]["status"] = "TENTATIVE"
+        dropped["event"]["description"] = (
+            dropped["event"]["description"]
+            + "\n\nCalendar reliability note: tentative because one valid upstream snapshot omitted this future event; awaiting confirmation."
+            + "\n\nCalendar reliability note: cancelled after two consecutive valid upstream snapshots omitted this future event."
+        )
+        dropped["retention_state"] = "tentative_after_first_missing"
+        dropped["missing_successes"] = 1
+        state["published_events"] = [record["event"] for record in state["ledger"].values()]
+        pipeline.atomic_write_json(state_path, state)
+
+        second = pipeline.run_feed(
+            "year3-lessons",
+            paths,
+            now=NOW + timedelta(minutes=15),
+            fetcher=fetcher_for([lesson("keep", "01/11/2026")]),
+            enable_alerts=False,
+        )
+        self.assertTrue(second["ok"])
+        status_path = pipeline.feed_public_paths(paths, "year3-lessons")[1]
+        status = json.loads(status_path.read_text(encoding="utf-8"))
+        repaired = next(row for row in status["events"] if row["uid"].endswith("drop@codex"))
+        self.assertEqual(repaired["status"], "CANCELLED")
+        self.assertNotIn("tentative because one valid", repaired["description"])
+        self.assertEqual(repaired["description"].count("cancelled after two consecutive"), 1)
+
     def test_cancellation_alert_identifies_active_same_slot_source_record(self):
       with tempfile.TemporaryDirectory() as directory:
         root = Path(directory)
