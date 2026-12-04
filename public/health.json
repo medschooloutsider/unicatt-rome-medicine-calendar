@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "observed_at_utc": "2026-12-04T01:33:00+00:00",
+  "observed_at_utc": "2026-12-04T02:20:40+00:00",
   "freshness_lease": {
     "max_age_seconds": 2700,
-    "expires_at_utc": "2026-12-04T02:17:46+00:00",
+    "expires_at_utc": "2026-12-04T03:05:28+00:00",
     "feed_count": 8
   },
   "results": [
