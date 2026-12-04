@@ -27,6 +27,7 @@ The affected records were the 15 December Year 1 Basic Sciences exam, the 16/17/
 - Local pipeline verify: `ok: true`, 8 feeds, no errors.
 - Hosted publisher recovery: run `47356761151`, success.
 - Public sentinel: run `47356987490`, success.
+- Final sentinel on closeout commit `0b25b2bc`: run `47358801884`, success; recovery and unresolved-alert steps were not needed.
 - Public probe at 2026-12-04T14:49:18Z: `ok: true`; all 8 feeds healthy, no failures, no stale feeds. Counts were Year 1 exams 103, Year 2 exams 98, Year 3 exams 8, Year 2 lessons 264, Year 3 lessons 137, Italy holidays 89, Tartu Year 1 lessons 58, and Year 1 lessons 0.
 - Public freshness lease: expires 2026-12-04T15:27:25Z.
 - Contradiction audit: zero records contain both the provisional-tentative and confirmed-cancelled notes.
