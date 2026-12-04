@@ -29,4 +29,166 @@ DTSTART:19701025T030000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:unicatt-exam-occurrence-e62f32fd4ffd9aa2a408f68340aafaaa3a5d9a4e@code
+ x
+DTSTAMP:20261204T124157Z
+LAST-MODIFIED:20261204T124156Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270125T090000
+DTEND;TZID=Europe/Rome:20270125T120000
+SUMMARY:INTRODUCTION TO CLINICAL MEDICINE - APPELLO D'ESAME
+LOCATION:Giovanni XXIII - 5
+DESCRIPTION:Course code: MR000018\nTeacher: POLA ROBERTO\nExam type: APPE
+ LLO D'ESAME\nSource date: 25/01/2027\nBuilding: Giovanni XXIII\nRoom: 5\
+ nDuration: 03:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esa
+ mi/\n\nEntries are NOT erased as days pass. Past entries remain in place
+  indefinitely for future audit. Corrections and cancellations retain eve
+ nt identity\; no rolling date cutoff is permitted for this or any future
+  station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-exam-occurrence-1d78c5e01d7973f627da03e9fcf6837a9b3116d5@code
+ x
+DTSTAMP:20261204T124157Z
+LAST-MODIFIED:20261204T124156Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270127T110000
+DTEND;TZID=Europe/Rome:20270127T140000
+SUMMARY:APPROACH TO DIAGNOSIS AND TREATMENT - APPELLO D'ESAME
+LOCATION:Giovanni XXIII - 2
+DESCRIPTION:Course code: MR000016\nTeacher: RIA FRANCESCO\nExam type: APP
+ ELLO D'ESAME\nSource date: 27/01/2027\nBuilding: Giovanni XXIII\nRoom: 2
+ \nDuration: 03:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/es
+ ami/\n\nEntries are NOT erased as days pass. Past entries remain in plac
+ e indefinitely for future audit. Corrections and cancellations retain ev
+ ent identity\; no rolling date cutoff is permitted for this or any futur
+ e station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-exam-occurrence-f046ba8ab50cdc9fef9313adc526bdffafa79ffc@code
+ x
+DTSTAMP:20261204T124157Z
+LAST-MODIFIED:20261204T124156Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270205T090000
+DTEND;TZID=Europe/Rome:20270205T110000
+SUMMARY:MECHANISMS AND MANIFESTATIONS OF DISEASES - APPELLO D'ESAME
+LOCATION:Giovanni XXIII - 2
+DESCRIPTION:Course code: MR000015\nTeacher: MARINO MARIAPAOLA\nExam type:
+  APPELLO D'ESAME\nSource date: 05/02/2027\nBuilding: Giovanni XXIII\nRoo
+ m: 2\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/p
+ s/esami/\n\nEntries are NOT erased as days pass. Past entries remain in 
+ place indefinitely for future audit. Corrections and cancellations retai
+ n event identity\; no rolling date cutoff is permitted for this or any f
+ uture station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-exam-occurrence-cf4c044801ac6b80a8425c5c0adc4ca98a2e23c7@code
+ x
+DTSTAMP:20261204T124157Z
+LAST-MODIFIED:20261204T124156Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270205T090000
+DTEND;TZID=Europe/Rome:20270205T120000
+SUMMARY:THEOLOGY 3: INTRODUCTION TO ETHICS AND CHRISTIAN ETHICS - APPELLO
+  D'ESAME
+LOCATION:Giovanni XXIII - 5
+DESCRIPTION:Course code: MR000044\nTeacher: CHOI HA NA\nExam type: APPELL
+ O D'ESAME\nSource date: 05/02/2027\nBuilding: Giovanni XXIII\nRoom: 5\nD
+ uration: 03:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami
+ /\n\nEntries are NOT erased as days pass. Past entries remain in place i
+ ndefinitely for future audit. Corrections and cancellations retain event
+  identity\; no rolling date cutoff is permitted for this or any future s
+ tation.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-exam-occurrence-5357c6fc20cefc47404ddcc96cb31828f640266b@code
+ x
+DTSTAMP:20261204T124157Z
+LAST-MODIFIED:20261204T124156Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270217T090000
+DTEND;TZID=Europe/Rome:20270217T120000
+SUMMARY:APPROACH TO DIAGNOSIS AND TREATMENT - APPELLO D'ESAME
+LOCATION:Giovanni XXIII - 2
+DESCRIPTION:Course code: MR000016\nTeacher: RIA FRANCESCO\nExam type: APP
+ ELLO D'ESAME\nSource date: 17/02/2027\nBuilding: Giovanni XXIII\nRoom: 2
+ \nDuration: 03:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/es
+ ami/\n\nEntries are NOT erased as days pass. Past entries remain in plac
+ e indefinitely for future audit. Corrections and cancellations retain ev
+ ent identity\; no rolling date cutoff is permitted for this or any futur
+ e station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-exam-occurrence-0b98b7c390e01db803b61a35d3c5e76c42037a08@code
+ x
+DTSTAMP:20261204T124157Z
+LAST-MODIFIED:20261204T124156Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270219T090000
+DTEND;TZID=Europe/Rome:20270219T120000
+SUMMARY:THEOLOGY 3: INTRODUCTION TO ETHICS AND CHRISTIAN ETHICS - APPELLO
+  D'ESAME
+LOCATION:Giovanni XXIII - 5
+DESCRIPTION:Course code: MR000044\nTeacher: CHOI HA NA\nExam type: APPELL
+ O D'ESAME\nSource date: 19/02/2027\nBuilding: Giovanni XXIII\nRoom: 5\nD
+ uration: 03:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami
+ /\n\nEntries are NOT erased as days pass. Past entries remain in place i
+ ndefinitely for future audit. Corrections and cancellations retain event
+  identity\; no rolling date cutoff is permitted for this or any future s
+ tation.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-exam-occurrence-252e6565b4b9ae96ec044b41a196b3861397bbe2@code
+ x
+DTSTAMP:20261204T124157Z
+LAST-MODIFIED:20261204T124156Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270224T110000
+DTEND;TZID=Europe/Rome:20270224T130000
+SUMMARY:MECHANISMS AND MANIFESTATIONS OF DISEASES - APPELLO D'ESAME
+LOCATION:Giovanni XXIII - 2
+DESCRIPTION:Course code: MR000015\nTeacher: MARINO MARIAPAOLA\nExam type:
+  APPELLO D'ESAME\nSource date: 24/02/2027\nBuilding: Giovanni XXIII\nRoo
+ m: 2\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/p
+ s/esami/\n\nEntries are NOT erased as days pass. Past entries remain in 
+ place indefinitely for future audit. Corrections and cancellations retai
+ n event identity\; no rolling date cutoff is permitted for this or any f
+ uture station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-exam-occurrence-62e8f25808393a4929fd7108f5af300df3a2f6c5@code
+ x
+DTSTAMP:20261204T124157Z
+LAST-MODIFIED:20261204T124156Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270226T090000
+DTEND;TZID=Europe/Rome:20270226T120000
+SUMMARY:INTRODUCTION TO CLINICAL MEDICINE - APPELLO D'ESAME
+LOCATION:Giovanni XXIII - 5
+DESCRIPTION:Course code: MR000018\nTeacher: POLA ROBERTO\nExam type: APPE
+ LLO D'ESAME\nSource date: 26/02/2027\nBuilding: Giovanni XXIII\nRoom: 5\
+ nDuration: 03:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esa
+ mi/\n\nEntries are NOT erased as days pass. Past entries remain in place
+  indefinitely for future audit. Corrections and cancellations retain eve
+ nt identity\; no rolling date cutoff is permitted for this or any future
+  station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
 END:VCALENDAR

@@ -1,20 +1,20 @@
 {
   "feed_id": "year3-exams",
   "calendar_name": "UCSC Rome Medicine Year 3 Exams",
-  "generated_at_utc": "2026-12-04T11:52:09+00:00",
-  "last_successful_fetch_at_utc": "2026-12-04T11:52:09+00:00",
-  "last_publication_at_utc": "2026-12-04T11:52:09+00:00",
+  "generated_at_utc": "2026-12-04T12:41:56+00:00",
+  "last_successful_fetch_at_utc": "2026-12-04T12:41:56+00:00",
+  "last_publication_at_utc": "2026-12-04T12:41:56+00:00",
   "freshness_lease": {
     "max_age_seconds": 2700,
-    "issued_at_utc": "2026-12-04T11:52:09+00:00",
-    "expires_at_utc": "2026-12-04T12:37:09+00:00"
+    "issued_at_utc": "2026-12-04T12:41:56+00:00",
+    "expires_at_utc": "2026-12-04T13:26:56+00:00"
   },
   "generated_age_seconds": 0,
-  "event_count": 0,
+  "event_count": 8,
   "cancelled_count": 0,
   "tentative_count": 0,
   "source_counts": {
-    "base_exams": 0
+    "base_exams": 8
   },
   "source_payload": {
     "codiceSede": "RM",
@@ -26,9 +26,9 @@
   "source_urls": [
     "https://secure.unicatt.it/didatticaweb2/ps/esami/"
   ],
-  "source_snapshot_hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-  "last_published_source_snapshot_hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-  "content_hash": "7497bd3e6f104dcc2d3767f8b5f806d455c0e17e0da77f94ea50e1d3115b65a6",
+  "source_snapshot_hash": "76a98bab42c5f3d809bcae2768c7a0a57c131fb94026efe20c753047ab3f2464",
+  "last_published_source_snapshot_hash": "76a98bab42c5f3d809bcae2768c7a0a57c131fb94026efe20c753047ab3f2464",
+  "content_hash": "1321bc88013a9bd0a76862d98139f49e15b605fc545b5a5938781e5648178fd1",
   "publication_mode": "github-pages-static",
   "dynamic_refresh": "GitHub Actions poller; no Vercel Blob dependency",
   "health": "healthy",
@@ -38,5 +38,166 @@
   "last_error": null,
   "alerts": [],
   "retention_policy": "Entries are NOT erased as days pass. Past entries remain in place indefinitely for future audit. Corrections and cancellations retain event identity; no rolling date cutoff is permitted for this or any future station.",
-  "events": []
+  "events": [
+    {
+      "uid": "unicatt-exam-occurrence-e62f32fd4ffd9aa2a408f68340aafaaa3a5d9a4e@codex",
+      "summary": "INTRODUCTION TO CLINICAL MEDICINE - APPELLO D'ESAME",
+      "start": "2027-01-25T09:00:00+01:00",
+      "end": "2027-01-25T12:00:00+01:00",
+      "location": "Giovanni XXIII - 5",
+      "description": "Course code: MR000018\nTeacher: POLA ROBERTO\nExam type: APPELLO D'ESAME\nSource date: 25/01/2027\nBuilding: Giovanni XXIII\nRoom: 5\nDuration: 03:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
+      "status": null,
+      "source_kind": "exam",
+      "source_record_id": "122317079",
+      "source_date": "25/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "MR000018",
+        "codiceCorsoIntegrato": null,
+        "idEsame": 121533230,
+        "examType": "APPELLO D'ESAME"
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-04T12:41:56+00:00"
+    },
+    {
+      "uid": "unicatt-exam-occurrence-1d78c5e01d7973f627da03e9fcf6837a9b3116d5@codex",
+      "summary": "APPROACH TO DIAGNOSIS AND TREATMENT - APPELLO D'ESAME",
+      "start": "2027-01-27T11:00:00+01:00",
+      "end": "2027-01-27T14:00:00+01:00",
+      "location": "Giovanni XXIII - 2",
+      "description": "Course code: MR000016\nTeacher: RIA FRANCESCO\nExam type: APPELLO D'ESAME\nSource date: 27/01/2027\nBuilding: Giovanni XXIII\nRoom: 2\nDuration: 03:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
+      "status": null,
+      "source_kind": "exam",
+      "source_record_id": "122316899",
+      "source_date": "27/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "MR000016",
+        "codiceCorsoIntegrato": null,
+        "idEsame": 121540334,
+        "examType": "APPELLO D'ESAME"
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-04T12:41:56+00:00"
+    },
+    {
+      "uid": "unicatt-exam-occurrence-f046ba8ab50cdc9fef9313adc526bdffafa79ffc@codex",
+      "summary": "MECHANISMS AND MANIFESTATIONS OF DISEASES - APPELLO D'ESAME",
+      "start": "2027-02-05T09:00:00+01:00",
+      "end": "2027-02-05T11:00:00+01:00",
+      "location": "Giovanni XXIII - 2",
+      "description": "Course code: MR000015\nTeacher: MARINO MARIAPAOLA\nExam type: APPELLO D'ESAME\nSource date: 05/02/2027\nBuilding: Giovanni XXIII\nRoom: 2\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
+      "status": null,
+      "source_kind": "exam",
+      "source_record_id": "122316945",
+      "source_date": "05/02/2027",
+      "metadata": {
+        "codiceInsegnamento": "MR000015",
+        "codiceCorsoIntegrato": null,
+        "idEsame": 121776993,
+        "examType": "APPELLO D'ESAME"
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-04T12:41:56+00:00"
+    },
+    {
+      "uid": "unicatt-exam-occurrence-cf4c044801ac6b80a8425c5c0adc4ca98a2e23c7@codex",
+      "summary": "THEOLOGY 3: INTRODUCTION TO ETHICS AND CHRISTIAN ETHICS - APPELLO D'ESAME",
+      "start": "2027-02-05T09:00:00+01:00",
+      "end": "2027-02-05T12:00:00+01:00",
+      "location": "Giovanni XXIII - 5",
+      "description": "Course code: MR000044\nTeacher: CHOI HA NA\nExam type: APPELLO D'ESAME\nSource date: 05/02/2027\nBuilding: Giovanni XXIII\nRoom: 5\nDuration: 03:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
+      "status": null,
+      "source_kind": "exam",
+      "source_record_id": "122317223",
+      "source_date": "05/02/2027",
+      "metadata": {
+        "codiceInsegnamento": "MR000044",
+        "codiceCorsoIntegrato": null,
+        "idEsame": 121812663,
+        "examType": "APPELLO D'ESAME"
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-04T12:41:56+00:00"
+    },
+    {
+      "uid": "unicatt-exam-occurrence-5357c6fc20cefc47404ddcc96cb31828f640266b@codex",
+      "summary": "APPROACH TO DIAGNOSIS AND TREATMENT - APPELLO D'ESAME",
+      "start": "2027-02-17T09:00:00+01:00",
+      "end": "2027-02-17T12:00:00+01:00",
+      "location": "Giovanni XXIII - 2",
+      "description": "Course code: MR000016\nTeacher: RIA FRANCESCO\nExam type: APPELLO D'ESAME\nSource date: 17/02/2027\nBuilding: Giovanni XXIII\nRoom: 2\nDuration: 03:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
+      "status": null,
+      "source_kind": "exam",
+      "source_record_id": "122316902",
+      "source_date": "17/02/2027",
+      "metadata": {
+        "codiceInsegnamento": "MR000016",
+        "codiceCorsoIntegrato": null,
+        "idEsame": 121540334,
+        "examType": "APPELLO D'ESAME"
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-04T12:41:56+00:00"
+    },
+    {
+      "uid": "unicatt-exam-occurrence-0b98b7c390e01db803b61a35d3c5e76c42037a08@codex",
+      "summary": "THEOLOGY 3: INTRODUCTION TO ETHICS AND CHRISTIAN ETHICS - APPELLO D'ESAME",
+      "start": "2027-02-19T09:00:00+01:00",
+      "end": "2027-02-19T12:00:00+01:00",
+      "location": "Giovanni XXIII - 5",
+      "description": "Course code: MR000044\nTeacher: CHOI HA NA\nExam type: APPELLO D'ESAME\nSource date: 19/02/2027\nBuilding: Giovanni XXIII\nRoom: 5\nDuration: 03:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
+      "status": null,
+      "source_kind": "exam",
+      "source_record_id": "122317229",
+      "source_date": "19/02/2027",
+      "metadata": {
+        "codiceInsegnamento": "MR000044",
+        "codiceCorsoIntegrato": null,
+        "idEsame": 121812663,
+        "examType": "APPELLO D'ESAME"
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-04T12:41:56+00:00"
+    },
+    {
+      "uid": "unicatt-exam-occurrence-252e6565b4b9ae96ec044b41a196b3861397bbe2@codex",
+      "summary": "MECHANISMS AND MANIFESTATIONS OF DISEASES - APPELLO D'ESAME",
+      "start": "2027-02-24T11:00:00+01:00",
+      "end": "2027-02-24T13:00:00+01:00",
+      "location": "Giovanni XXIII - 2",
+      "description": "Course code: MR000015\nTeacher: MARINO MARIAPAOLA\nExam type: APPELLO D'ESAME\nSource date: 24/02/2027\nBuilding: Giovanni XXIII\nRoom: 2\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
+      "status": null,
+      "source_kind": "exam",
+      "source_record_id": "122316949",
+      "source_date": "24/02/2027",
+      "metadata": {
+        "codiceInsegnamento": "MR000015",
+        "codiceCorsoIntegrato": null,
+        "idEsame": 121776993,
+        "examType": "APPELLO D'ESAME"
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-04T12:41:56+00:00"
+    },
+    {
+      "uid": "unicatt-exam-occurrence-62e8f25808393a4929fd7108f5af300df3a2f6c5@codex",
+      "summary": "INTRODUCTION TO CLINICAL MEDICINE - APPELLO D'ESAME",
+      "start": "2027-02-26T09:00:00+01:00",
+      "end": "2027-02-26T12:00:00+01:00",
+      "location": "Giovanni XXIII - 5",
+      "description": "Course code: MR000018\nTeacher: POLA ROBERTO\nExam type: APPELLO D'ESAME\nSource date: 26/02/2027\nBuilding: Giovanni XXIII\nRoom: 5\nDuration: 03:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
+      "status": null,
+      "source_kind": "exam",
+      "source_record_id": "122317082",
+      "source_date": "26/02/2027",
+      "metadata": {
+        "codiceInsegnamento": "MR000018",
+        "codiceCorsoIntegrato": null,
+        "idEsame": 121533230,
+        "examType": "APPELLO D'ESAME"
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-04T12:41:56+00:00"
+    }
+  ]
 }
