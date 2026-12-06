@@ -1,53 +1,53 @@
 {
   "ok": true,
-  "checked_at_utc": "2026-12-06T03:32:37+00:00",
+  "checked_at_utc": "2026-12-06T04:05:58+00:00",
   "failures": [],
   "feeds": {
     "year2-lessons": {
-      "source_age_seconds": 19,
-      "publication_age_seconds": 19,
-      "health": "healthy",
-      "last_error": null
-    },
-    "year2-exams": {
       "source_age_seconds": 15,
       "publication_age_seconds": 15,
       "health": "healthy",
       "last_error": null
     },
-    "year1-exams": {
-      "source_age_seconds": 12,
-      "publication_age_seconds": 12,
+    "year2-exams": {
+      "source_age_seconds": 11,
+      "publication_age_seconds": 11,
       "health": "healthy",
       "last_error": null
     },
-    "year1-lessons": {
+    "year1-exams": {
       "source_age_seconds": 9,
       "publication_age_seconds": 9,
       "health": "healthy",
       "last_error": null
     },
+    "year1-lessons": {
+      "source_age_seconds": 8,
+      "publication_age_seconds": 8,
+      "health": "healthy",
+      "last_error": null
+    },
     "year3-lessons": {
-      "source_age_seconds": 6,
-      "publication_age_seconds": 6,
+      "source_age_seconds": 4,
+      "publication_age_seconds": 4,
       "health": "healthy",
       "last_error": null
     },
     "year3-exams": {
-      "source_age_seconds": 2,
-      "publication_age_seconds": 2,
+      "source_age_seconds": 1,
+      "publication_age_seconds": 1,
       "health": "healthy",
       "last_error": null
     },
     "italy-holidays": {
-      "source_age_seconds": 1,
-      "publication_age_seconds": 1,
+      "source_age_seconds": 0,
+      "publication_age_seconds": 0,
       "health": "healthy",
       "last_error": null
     },
     "tartu-y1-lessons": {
-      "source_age_seconds": 1,
-      "publication_age_seconds": 1,
+      "source_age_seconds": 0,
+      "publication_age_seconds": 0,
       "health": "healthy",
       "last_error": null
     }
