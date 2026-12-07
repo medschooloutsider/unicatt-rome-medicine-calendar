@@ -1,17 +1,17 @@
 {
   "ok": true,
-  "checked_at_utc": "2026-12-07T11:15:44+00:00",
+  "checked_at_utc": "2026-12-07T12:03:16+00:00",
   "failures": [],
   "feeds": {
     "year2-lessons": {
-      "source_age_seconds": 20,
-      "publication_age_seconds": 20,
+      "source_age_seconds": 15,
+      "publication_age_seconds": 15,
       "health": "healthy",
       "last_error": null
     },
     "year2-exams": {
-      "source_age_seconds": 12,
-      "publication_age_seconds": 12,
+      "source_age_seconds": 10,
+      "publication_age_seconds": 10,
       "health": "healthy",
       "last_error": null
     },
@@ -34,8 +34,8 @@
       "last_error": null
     },
     "year3-exams": {
-      "source_age_seconds": 1,
-      "publication_age_seconds": 1,
+      "source_age_seconds": 0,
+      "publication_age_seconds": 0,
       "health": "healthy",
       "last_error": null
     },
