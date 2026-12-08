@@ -39,15 +39,15 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set +e
+          # A recovery run can spend several minutes queued for a runner or
+          # waiting on the upstream source. Keep the wait bounded, but long
+          # enough to cover the observed five-minute recovery runs so a
+          # healthy publication does not create a false failure alert.
           python3 medical_curriculum_tooling/calendar_reliability/publisher_supervisor.py recover \
             --repo "$GITHUB_REPOSITORY" \
             --workflow calendar-publish.yml \
             --reason sentinel-stale-publication \
             --cooldown-seconds 1800 \
-            # A recovery run can spend several minutes queued for a runner or
-            # waiting on the upstream source. Keep the wait bounded, but long
-            # enough to cover the observed five-minute recovery runs so a
-            # healthy publication does not create a false failure alert.
             --timeout-seconds 600 > recovery-result.json
           recovery_code=$?
           cat recovery-result.json
