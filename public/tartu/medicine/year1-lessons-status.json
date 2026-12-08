@@ -1,13 +1,13 @@
 {
   "feed_id": "tartu-y1-lessons",
   "calendar_name": "University of Tartu Medicine Year 1 Lessons",
-  "generated_at_utc": "2026-12-08T11:36:00+00:00",
-  "last_successful_fetch_at_utc": "2026-12-08T11:36:00+00:00",
-  "last_publication_at_utc": "2026-12-08T11:36:00+00:00",
+  "generated_at_utc": "2026-12-08T12:26:27+00:00",
+  "last_successful_fetch_at_utc": "2026-12-08T12:26:27+00:00",
+  "last_publication_at_utc": "2026-12-08T12:26:27+00:00",
   "freshness_lease": {
     "max_age_seconds": 2700,
-    "issued_at_utc": "2026-12-08T11:36:00+00:00",
-    "expires_at_utc": "2026-12-08T12:21:00+00:00"
+    "issued_at_utc": "2026-12-08T12:26:27+00:00",
+    "expires_at_utc": "2026-12-08T13:11:27+00:00"
   },
   "generated_age_seconds": 0,
   "event_count": 58,
@@ -30,7 +30,7 @@
   ],
   "source_snapshot_hash": "124262f9d6eec235988d0b205045b247bb9d09501910927442c209828dc60691",
   "last_published_source_snapshot_hash": "124262f9d6eec235988d0b205045b247bb9d09501910927442c209828dc60691",
-  "content_hash": "024d37e42c4305f967c380ea63779135a389710c54096b4a7543837bf42b2bb4",
+  "content_hash": "9775fbd49cc820167336a8e6603b57cce3f6e053ac41129a765860bcea822328",
   "publication_mode": "github-pages-static",
   "dynamic_refresh": "GitHub Actions poller; no Vercel Blob dependency",
   "health": "healthy",
