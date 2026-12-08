@@ -44,7 +44,11 @@ jobs:
             --workflow calendar-publish.yml \
             --reason sentinel-stale-publication \
             --cooldown-seconds 1800 \
-            --timeout-seconds 240 > recovery-result.json
+            # A recovery run can spend several minutes queued for a runner or
+            # waiting on the upstream source. Keep the wait bounded, but long
+            # enough to cover the observed five-minute recovery runs so a
+            # healthy publication does not create a false failure alert.
+            --timeout-seconds 600 > recovery-result.json
           recovery_code=$?
           cat recovery-result.json
           if [ "$recovery_code" -eq 0 ]; then
