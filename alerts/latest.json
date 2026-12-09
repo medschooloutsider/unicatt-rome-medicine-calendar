@@ -1,40 +1,71 @@
 {
-  "feed_id": "year3-lessons",
+  "feed_id": "year3-exams",
   "timezone_id": "Europe/Rome",
-  "observed_at_utc": "2026-12-09T11:56:40+00:00",
-  "type": "confirmed_cancellation",
-  "uid": "unicatt-lesson-occurrence-122162422@codex",
-  "summary": "EMERGING TECHNOLOGIES IN MEDICINE",
+  "observed_at_utc": "2026-12-09T14:30:13+00:00",
+  "type": "event_updated",
+  "uid": "unicatt-exam-occurrence-cf4c044801ac6b80a8425c5c0adc4ca98a2e23c7@codex",
+  "summary": "THEOLOGY 3: INTRODUCTION TO ETHICS AND CHRISTIAN ETHICS - APPELLO D'ESAME",
   "event": {
-    "uid": "unicatt-lesson-occurrence-122162422@codex",
-    "summary": "EMERGING TECHNOLOGIES IN MEDICINE",
-    "start": "2026-12-11T14:15:00+01:00",
-    "end": "2026-12-11T17:15:00+01:00",
-    "location": "Giovanni XXIII - 2",
-    "description": "Course code: AS000009\nTeacher: CIASCA GABRIELE\nSource date: 11/12/2026\nBuilding: Giovanni XXIII\nRoom: 2\nDuration: 03:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nCalendar reliability note: cancelled after two consecutive valid upstream snapshots omitted this future event.",
-    "status": "CANCELLED",
-    "source_kind": "lesson",
-    "source_record_id": "122162422",
-    "source_date": "11/12/2026",
+    "uid": "unicatt-exam-occurrence-cf4c044801ac6b80a8425c5c0adc4ca98a2e23c7@codex",
+    "summary": "THEOLOGY 3: INTRODUCTION TO ETHICS AND CHRISTIAN ETHICS - APPELLO D'ESAME",
+    "start": "2027-02-05T09:00:00+01:00",
+    "end": "2027-02-05T12:00:00+01:00",
+    "location": "Giovanni XXIII - 5",
+    "description": "Course code: MR000044\nTeacher: CHOI HA NA\nExam type: APPELLO D'ESAME\nSource date: 05/02/2027\nBuilding: Giovanni XXIII\nRoom: 5\nDuration: 03:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
+    "status": null,
+    "source_kind": "exam",
+    "source_record_id": "122321945",
+    "source_date": "05/02/2027",
     "metadata": {
-      "codiceInsegnamento": "AS000009",
+      "codiceInsegnamento": "MR000044",
       "codiceCorsoIntegrato": null,
-      "idLezione": 122042955,
-      "idCalendarioAula": 122162422,
-      "matchKey": [
-        "AS000009",
-        "11/12/2026",
-        "14:15",
-        "17:15"
-      ],
-      "flags": {
-        "room_change": false,
-        "extra_lesson": false,
-        "suspension": false
-      }
+      "idEsame": 121812663,
+      "examType": "APPELLO D'ESAME",
+      "replaced_source_uid": "unicatt-exam-occurrence-9bf97334a9f865395aed3ecc1e79ee133ad4301c@codex"
     },
     "sequence": 1,
-    "last_modified_utc": "2026-12-09T10:06:23+00:00"
+    "last_modified_utc": "2026-12-09T14:30:12+00:00"
   },
-  "reason": "two consecutive valid upstream snapshots omitted this future event"
+  "previous_event": {
+    "uid": "unicatt-exam-occurrence-cf4c044801ac6b80a8425c5c0adc4ca98a2e23c7@codex",
+    "summary": "THEOLOGY 3: INTRODUCTION TO ETHICS AND CHRISTIAN ETHICS - APPELLO D'ESAME",
+    "start": "2027-02-05T09:00:00+01:00",
+    "end": "2027-02-05T12:00:00+01:00",
+    "location": "Giovanni XXIII - 5",
+    "description": "Course code: MR000044\nTeacher: CHOI HA NA\nExam type: APPELLO D'ESAME\nSource date: 05/02/2027\nBuilding: Giovanni XXIII\nRoom: 5\nDuration: 03:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
+    "status": null,
+    "source_kind": "exam",
+    "source_record_id": "122317223",
+    "source_date": "05/02/2027",
+    "metadata": {
+      "codiceInsegnamento": "MR000044",
+      "codiceCorsoIntegrato": null,
+      "idEsame": 121812663,
+      "examType": "APPELLO D'ESAME"
+    },
+    "sequence": 0,
+    "last_modified_utc": "2026-12-04T12:41:56+00:00"
+  },
+  "previous_events": [
+    {
+      "uid": "unicatt-exam-occurrence-cf4c044801ac6b80a8425c5c0adc4ca98a2e23c7@codex",
+      "summary": "THEOLOGY 3: INTRODUCTION TO ETHICS AND CHRISTIAN ETHICS - APPELLO D'ESAME",
+      "start": "2027-02-05T09:00:00+01:00",
+      "end": "2027-02-05T12:00:00+01:00",
+      "location": "Giovanni XXIII - 5",
+      "description": "Course code: MR000044\nTeacher: CHOI HA NA\nExam type: APPELLO D'ESAME\nSource date: 05/02/2027\nBuilding: Giovanni XXIII\nRoom: 5\nDuration: 03:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
+      "status": null,
+      "source_kind": "exam",
+      "source_record_id": "122317223",
+      "source_date": "05/02/2027",
+      "metadata": {
+        "codiceInsegnamento": "MR000044",
+        "codiceCorsoIntegrato": null,
+        "idEsame": 121812663,
+        "examType": "APPELLO D'ESAME"
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-04T12:41:56+00:00"
+    }
+  ]
 }

@@ -47,6 +47,13 @@
       "sent_at_utc": "2026-10-30T10:50:16+00:00",
       "type": "possible_cancellation"
     },
+    "calendar-349239ceb48b178377e418e1": {
+      "feed_id": "year3-exams",
+      "incident_key": null,
+      "message_id": 60,
+      "sent_at_utc": "2026-12-09T14:30:13+00:00",
+      "type": "event_updated"
+    },
     "calendar-351f4700700aaccc166dcca7": {
       "feed_id": "year3-lessons",
       "incident_key": null,
@@ -343,6 +350,6 @@
       "type": "publication_recovered"
     }
   },
-  "updated_at_utc": "2026-12-09T11:56:40+00:00",
+  "updated_at_utc": "2026-12-09T14:30:13+00:00",
   "version": 1
 }
