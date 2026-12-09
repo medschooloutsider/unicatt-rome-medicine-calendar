@@ -1,13 +1,13 @@
 {
   "feed_id": "year2-exams",
   "calendar_name": "UCSC Rome Medicine Year 2 Exams",
-  "generated_at_utc": "2026-12-08T23:15:28+00:00",
-  "last_successful_fetch_at_utc": "2026-12-08T23:15:28+00:00",
-  "last_publication_at_utc": "2026-12-08T23:15:28+00:00",
+  "generated_at_utc": "2026-12-09T00:03:50+00:00",
+  "last_successful_fetch_at_utc": "2026-12-09T00:03:50+00:00",
+  "last_publication_at_utc": "2026-12-09T00:03:50+00:00",
   "freshness_lease": {
     "max_age_seconds": 2700,
-    "issued_at_utc": "2026-12-08T23:15:28+00:00",
-    "expires_at_utc": "2026-12-09T00:00:28+00:00"
+    "issued_at_utc": "2026-12-09T00:03:50+00:00",
+    "expires_at_utc": "2026-12-09T00:48:50+00:00"
   },
   "generated_age_seconds": 0,
   "event_count": 98,
@@ -28,7 +28,7 @@
   ],
   "source_snapshot_hash": "b2dacf2300b95a955cc4170c8c8c8acdd53fc8c1568c1b5892159db1372e8092",
   "last_published_source_snapshot_hash": "b2dacf2300b95a955cc4170c8c8c8acdd53fc8c1568c1b5892159db1372e8092",
-  "content_hash": "895342407424e8f754e0f8fb0b2acf50af738e0cfb8d807d2958818043d78c55",
+  "content_hash": "f3dfacd64d354099380f2fe33ca961edb477b94e17ba51c67bb203125912057a",
   "publication_mode": "github-pages-static",
   "dynamic_refresh": "GitHub Actions poller; no Vercel Blob dependency",
   "health": "healthy",
