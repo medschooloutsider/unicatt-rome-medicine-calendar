@@ -1,7 +1,7 @@
 {
   "feed_id": "year3-exams",
   "timezone_id": "Europe/Rome",
-  "observed_at_utc": "2026-12-09T14:30:13+00:00",
+  "observed_at_utc": "2026-12-09T16:39:17+00:00",
   "type": "event_updated",
   "uid": "unicatt-exam-occurrence-cf4c044801ac6b80a8425c5c0adc4ca98a2e23c7@codex",
   "summary": "THEOLOGY 3: INTRODUCTION TO ETHICS AND CHRISTIAN ETHICS - APPELLO D'ESAME",
@@ -23,8 +23,8 @@
       "examType": "APPELLO D'ESAME",
       "replaced_source_uid": "unicatt-exam-occurrence-9bf97334a9f865395aed3ecc1e79ee133ad4301c@codex"
     },
-    "sequence": 1,
-    "last_modified_utc": "2026-12-09T14:30:12+00:00"
+    "sequence": 3,
+    "last_modified_utc": "2026-12-09T16:39:17+00:00"
   },
   "previous_event": {
     "uid": "unicatt-exam-occurrence-cf4c044801ac6b80a8425c5c0adc4ca98a2e23c7@codex",
@@ -43,8 +43,8 @@
       "idEsame": 121812663,
       "examType": "APPELLO D'ESAME"
     },
-    "sequence": 0,
-    "last_modified_utc": "2026-12-04T12:41:56+00:00"
+    "sequence": 2,
+    "last_modified_utc": "2026-12-09T15:27:41+00:00"
   },
   "previous_events": [
     {
@@ -64,8 +64,8 @@
         "idEsame": 121812663,
         "examType": "APPELLO D'ESAME"
       },
-      "sequence": 0,
-      "last_modified_utc": "2026-12-04T12:41:56+00:00"
+      "sequence": 2,
+      "last_modified_utc": "2026-12-09T15:27:41+00:00"
     }
   ]
 }

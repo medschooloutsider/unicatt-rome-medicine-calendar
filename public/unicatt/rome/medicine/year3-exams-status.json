@@ -1,13 +1,13 @@
 {
   "feed_id": "year3-exams",
   "calendar_name": "UCSC Rome Medicine Year 3 Exams",
-  "generated_at_utc": "2026-12-09T15:27:41+00:00",
-  "last_successful_fetch_at_utc": "2026-12-09T15:27:41+00:00",
-  "last_publication_at_utc": "2026-12-09T15:27:41+00:00",
+  "generated_at_utc": "2026-12-09T16:39:17+00:00",
+  "last_successful_fetch_at_utc": "2026-12-09T16:39:17+00:00",
+  "last_publication_at_utc": "2026-12-09T16:39:17+00:00",
   "freshness_lease": {
     "max_age_seconds": 2700,
-    "issued_at_utc": "2026-12-09T15:27:41+00:00",
-    "expires_at_utc": "2026-12-09T16:12:41+00:00"
+    "issued_at_utc": "2026-12-09T16:39:17+00:00",
+    "expires_at_utc": "2026-12-09T17:24:17+00:00"
   },
   "generated_age_seconds": 0,
   "event_count": 8,
@@ -26,9 +26,9 @@
   "source_urls": [
     "https://secure.unicatt.it/didatticaweb2/ps/esami/"
   ],
-  "source_snapshot_hash": "76a98bab42c5f3d809bcae2768c7a0a57c131fb94026efe20c753047ab3f2464",
-  "last_published_source_snapshot_hash": "76a98bab42c5f3d809bcae2768c7a0a57c131fb94026efe20c753047ab3f2464",
-  "content_hash": "42168d1cc882a528e883491feba90cfe3cd0ce38ce429f2039918f180ec15fd1",
+  "source_snapshot_hash": "a2f7f58852cd52c5d4e93c0e6202e3c437b789004c60fa2ec24178b87b332d5f",
+  "last_published_source_snapshot_hash": "a2f7f58852cd52c5d4e93c0e6202e3c437b789004c60fa2ec24178b87b332d5f",
+  "content_hash": "12ff6141ad1b3f95e1ae5d04083c0ae5fee26a87201e9e67cb7b45e98db526bf",
   "publication_mode": "github-pages-static",
   "dynamic_refresh": "GitHub Actions poller; no Vercel Blob dependency",
   "health": "healthy",
@@ -36,7 +36,54 @@
   "stale": false,
   "consecutive_failures": 0,
   "last_error": null,
-  "alerts": [],
+  "alerts": [
+    {
+      "type": "event_updated",
+      "uid": "unicatt-exam-occurrence-cf4c044801ac6b80a8425c5c0adc4ca98a2e23c7@codex",
+      "summary": "THEOLOGY 3: INTRODUCTION TO ETHICS AND CHRISTIAN ETHICS - APPELLO D'ESAME",
+      "event": {
+        "uid": "unicatt-exam-occurrence-cf4c044801ac6b80a8425c5c0adc4ca98a2e23c7@codex",
+        "summary": "THEOLOGY 3: INTRODUCTION TO ETHICS AND CHRISTIAN ETHICS - APPELLO D'ESAME",
+        "start": "2027-02-05T09:00:00+01:00",
+        "end": "2027-02-05T12:00:00+01:00",
+        "location": "Giovanni XXIII - 5",
+        "description": "Course code: MR000044\nTeacher: CHOI HA NA\nExam type: APPELLO D'ESAME\nSource date: 05/02/2027\nBuilding: Giovanni XXIII\nRoom: 5\nDuration: 03:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
+        "status": null,
+        "source_kind": "exam",
+        "source_record_id": "122321945",
+        "source_date": "05/02/2027",
+        "metadata": {
+          "codiceInsegnamento": "MR000044",
+          "codiceCorsoIntegrato": null,
+          "idEsame": 121812663,
+          "examType": "APPELLO D'ESAME",
+          "replaced_source_uid": "unicatt-exam-occurrence-9bf97334a9f865395aed3ecc1e79ee133ad4301c@codex"
+        },
+        "sequence": 3,
+        "last_modified_utc": "2026-12-09T16:39:17+00:00"
+      },
+      "previous_event": {
+        "uid": "unicatt-exam-occurrence-cf4c044801ac6b80a8425c5c0adc4ca98a2e23c7@codex",
+        "summary": "THEOLOGY 3: INTRODUCTION TO ETHICS AND CHRISTIAN ETHICS - APPELLO D'ESAME",
+        "start": "2027-02-05T09:00:00+01:00",
+        "end": "2027-02-05T12:00:00+01:00",
+        "location": "Giovanni XXIII - 5",
+        "description": "Course code: MR000044\nTeacher: CHOI HA NA\nExam type: APPELLO D'ESAME\nSource date: 05/02/2027\nBuilding: Giovanni XXIII\nRoom: 5\nDuration: 03:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
+        "status": null,
+        "source_kind": "exam",
+        "source_record_id": "122317223",
+        "source_date": "05/02/2027",
+        "metadata": {
+          "codiceInsegnamento": "MR000044",
+          "codiceCorsoIntegrato": null,
+          "idEsame": 121812663,
+          "examType": "APPELLO D'ESAME"
+        },
+        "sequence": 2,
+        "last_modified_utc": "2026-12-09T15:27:41+00:00"
+      }
+    }
+  ],
   "retention_policy": "Entries are NOT erased as days pass. Past entries remain in place indefinitely for future audit. Corrections and cancellations retain event identity; no rolling date cutoff is permitted for this or any future station.",
   "events": [
     {
@@ -108,16 +155,17 @@
       "description": "Course code: MR000044\nTeacher: CHOI HA NA\nExam type: APPELLO D'ESAME\nSource date: 05/02/2027\nBuilding: Giovanni XXIII\nRoom: 5\nDuration: 03:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
       "status": null,
       "source_kind": "exam",
-      "source_record_id": "122317223",
+      "source_record_id": "122321945",
       "source_date": "05/02/2027",
       "metadata": {
         "codiceInsegnamento": "MR000044",
         "codiceCorsoIntegrato": null,
         "idEsame": 121812663,
-        "examType": "APPELLO D'ESAME"
+        "examType": "APPELLO D'ESAME",
+        "replaced_source_uid": "unicatt-exam-occurrence-9bf97334a9f865395aed3ecc1e79ee133ad4301c@codex"
       },
-      "sequence": 2,
-      "last_modified_utc": "2026-12-09T15:27:41+00:00"
+      "sequence": 3,
+      "last_modified_utc": "2026-12-09T16:39:17+00:00"
     },
     {
       "uid": "unicatt-exam-occurrence-5357c6fc20cefc47404ddcc96cb31828f640266b@codex",
