@@ -1,20 +1,20 @@
 {
   "feed_id": "year2-exams",
   "calendar_name": "UCSC Rome Medicine Year 2 Exams",
-  "generated_at_utc": "2026-12-09T19:53:10+00:00",
-  "last_successful_fetch_at_utc": "2026-12-09T19:53:10+00:00",
-  "last_publication_at_utc": "2026-12-09T19:53:10+00:00",
+  "generated_at_utc": "2026-12-09T20:41:52+00:00",
+  "last_successful_fetch_at_utc": "2026-12-09T20:41:52+00:00",
+  "last_publication_at_utc": "2026-12-09T20:41:52+00:00",
   "freshness_lease": {
     "max_age_seconds": 2700,
-    "issued_at_utc": "2026-12-09T19:53:10+00:00",
-    "expires_at_utc": "2026-12-09T20:38:10+00:00"
+    "issued_at_utc": "2026-12-09T20:41:52+00:00",
+    "expires_at_utc": "2026-12-09T21:26:52+00:00"
   },
   "generated_age_seconds": 0,
   "event_count": 100,
   "cancelled_count": 14,
-  "tentative_count": 1,
+  "tentative_count": 0,
   "source_counts": {
-    "base_exams": 78
+    "base_exams": 79
   },
   "source_payload": {
     "codiceSede": "RM",
@@ -26,9 +26,9 @@
   "source_urls": [
     "https://secure.unicatt.it/didatticaweb2/ps/esami/"
   ],
-  "source_snapshot_hash": "b2dacf2300b95a955cc4170c8c8c8acdd53fc8c1568c1b5892159db1372e8092",
-  "last_published_source_snapshot_hash": "b2dacf2300b95a955cc4170c8c8c8acdd53fc8c1568c1b5892159db1372e8092",
-  "content_hash": "4a8cfd1f067e44cf56e7153728d6591c247f0fb2f79ef631e06fcf9be6c64f8a",
+  "source_snapshot_hash": "6ce888cb8cd79d8416c6bf990f0c71a97d6d1adcaab62b5f0494f99c3ec579bb",
+  "last_published_source_snapshot_hash": "6ce888cb8cd79d8416c6bf990f0c71a97d6d1adcaab62b5f0494f99c3ec579bb",
+  "content_hash": "84899f10d354841666c7d2ba23283ea706a5117637e2ca7bd03cbeffbcad962d",
   "publication_mode": "github-pages-static",
   "dynamic_refresh": "GitHub Actions poller; no Vercel Blob dependency",
   "health": "healthy",
@@ -36,60 +36,7 @@
   "stale": false,
   "consecutive_failures": 0,
   "last_error": null,
-  "alerts": [
-    {
-      "type": "possible_cancellation",
-      "uid": "unicatt-exam-occurrence-eaca307450f0967d2c6e71a71a78ec32d7ba8ff8@codex",
-      "summary": "ITALIAN LANGUAGE III - APPELLO D'ESAME",
-      "event": {
-        "uid": "unicatt-exam-occurrence-eaca307450f0967d2c6e71a71a78ec32d7ba8ff8@codex",
-        "summary": "ITALIAN LANGUAGE III - APPELLO D'ESAME",
-        "start": "2026-12-14T09:30:00+01:00",
-        "end": "2026-12-14T13:30:00+01:00",
-        "location": "Economia - 108",
-        "description": "Course code: MR000010\nTeacher: GILARDONI SILVIA\nExam type: APPELLO D'ESAME\nSource date: 14/12/2026\nBuilding: Economia\nRoom: 108\nDuration: 04:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/\n\nCalendar reliability note: tentative because one valid upstream snapshot omitted this future event; awaiting confirmation.",
-        "status": "TENTATIVE",
-        "source_kind": "exam",
-        "source_record_id": "122324124",
-        "source_date": "14/12/2026",
-        "metadata": {
-          "codiceInsegnamento": "MR000010",
-          "codiceCorsoIntegrato": null,
-          "idEsame": 120731880,
-          "examType": "APPELLO D'ESAME"
-        },
-        "sequence": 0,
-        "last_modified_utc": "2026-12-09T19:04:11+00:00"
-      },
-      "reason": "one valid upstream snapshot omitted this future event; awaiting confirmation"
-    },
-    {
-      "type": "confirmed_cancellation",
-      "uid": "unicatt-exam-d78476ea9702bfca1f222c3b8ccb068005a096ce@codex",
-      "summary": "ITALIAN LANGUAGE III - Exam",
-      "event": {
-        "uid": "unicatt-exam-d78476ea9702bfca1f222c3b8ccb068005a096ce@codex",
-        "summary": "ITALIAN LANGUAGE III - Exam",
-        "start": "2026-12-14T09:30:00+01:00",
-        "end": "2026-12-14T13:30:00+01:00",
-        "location": "",
-        "description": "Course code: MR000010\nTeacher: GILARDONI SILVIA\nSource date: 14/12/2026\nDuration: 04:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/\n\nCalendar reliability note: cancelled after two consecutive valid upstream snapshots omitted this future event.",
-        "status": "CANCELLED",
-        "source_kind": "exam",
-        "source_record_id": "120731880",
-        "source_date": "14/12/2026",
-        "metadata": {
-          "codiceInsegnamento": "MR000010",
-          "codiceCorsoIntegrato": null,
-          "idEsame": 120731880,
-          "examType": null
-        },
-        "sequence": 1,
-        "last_modified_utc": "2026-12-09T19:04:11+00:00"
-      },
-      "reason": "two consecutive valid upstream snapshots omitted this future event"
-    }
-  ],
+  "alerts": [],
   "retention_policy": "Entries are NOT erased as days pass. Past entries remain in place indefinitely for future audit. Corrections and cancellations retain event identity; no rolling date cutoff is permitted for this or any future station.",
   "events": [
     {
@@ -1838,8 +1785,8 @@
       "start": "2026-12-14T09:30:00+01:00",
       "end": "2026-12-14T13:30:00+01:00",
       "location": "Economia - 108",
-      "description": "Course code: MR000010\nTeacher: GILARDONI SILVIA\nExam type: APPELLO D'ESAME\nSource date: 14/12/2026\nBuilding: Economia\nRoom: 108\nDuration: 04:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/\n\nCalendar reliability note: tentative because one valid upstream snapshot omitted this future event; awaiting confirmation.",
-      "status": "TENTATIVE",
+      "description": "Course code: MR000010\nTeacher: GILARDONI SILVIA\nExam type: APPELLO D'ESAME\nSource date: 14/12/2026\nBuilding: Economia\nRoom: 108\nDuration: 04:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
+      "status": null,
       "source_kind": "exam",
       "source_record_id": "122324124",
       "source_date": "14/12/2026",
@@ -1849,8 +1796,8 @@
         "idEsame": 120731880,
         "examType": "APPELLO D'ESAME"
       },
-      "sequence": 1,
-      "last_modified_utc": "2026-12-09T19:53:10+00:00"
+      "sequence": 2,
+      "last_modified_utc": "2026-12-09T20:41:52+00:00"
     },
     {
       "uid": "unicatt-exam-d78476ea9702bfca1f222c3b8ccb068005a096ce@codex",
