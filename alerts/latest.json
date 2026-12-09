@@ -1,7 +1,7 @@
 {
   "feed_id": "year3-exams",
   "timezone_id": "Europe/Rome",
-  "observed_at_utc": "2026-12-09T16:39:17+00:00",
+  "observed_at_utc": "2026-12-09T18:08:22+00:00",
   "type": "event_updated",
   "uid": "unicatt-exam-occurrence-cf4c044801ac6b80a8425c5c0adc4ca98a2e23c7@codex",
   "summary": "THEOLOGY 3: INTRODUCTION TO ETHICS AND CHRISTIAN ETHICS - APPELLO D'ESAME",
@@ -35,16 +35,17 @@
     "description": "Course code: MR000044\nTeacher: CHOI HA NA\nExam type: APPELLO D'ESAME\nSource date: 05/02/2027\nBuilding: Giovanni XXIII\nRoom: 5\nDuration: 03:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
     "status": null,
     "source_kind": "exam",
-    "source_record_id": "122317223",
+    "source_record_id": "122321945",
     "source_date": "05/02/2027",
     "metadata": {
       "codiceInsegnamento": "MR000044",
       "codiceCorsoIntegrato": null,
       "idEsame": 121812663,
-      "examType": "APPELLO D'ESAME"
+      "examType": "APPELLO D'ESAME",
+      "replaced_source_uid": "unicatt-exam-occurrence-9bf97334a9f865395aed3ecc1e79ee133ad4301c@codex"
     },
-    "sequence": 2,
-    "last_modified_utc": "2026-12-09T15:27:41+00:00"
+    "sequence": 3,
+    "last_modified_utc": "2026-12-09T16:39:17+00:00"
   },
   "previous_events": [
     {
@@ -56,16 +57,17 @@
       "description": "Course code: MR000044\nTeacher: CHOI HA NA\nExam type: APPELLO D'ESAME\nSource date: 05/02/2027\nBuilding: Giovanni XXIII\nRoom: 5\nDuration: 03:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
       "status": null,
       "source_kind": "exam",
-      "source_record_id": "122317223",
+      "source_record_id": "122321945",
       "source_date": "05/02/2027",
       "metadata": {
         "codiceInsegnamento": "MR000044",
         "codiceCorsoIntegrato": null,
         "idEsame": 121812663,
-        "examType": "APPELLO D'ESAME"
+        "examType": "APPELLO D'ESAME",
+        "replaced_source_uid": "unicatt-exam-occurrence-9bf97334a9f865395aed3ecc1e79ee133ad4301c@codex"
       },
-      "sequence": 2,
-      "last_modified_utc": "2026-12-09T15:27:41+00:00"
+      "sequence": 3,
+      "last_modified_utc": "2026-12-09T16:39:17+00:00"
     }
   ]
 }
