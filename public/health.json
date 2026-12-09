@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "observed_at_utc": "2026-12-09T18:08:22+00:00",
+  "observed_at_utc": "2026-12-09T19:04:28+00:00",
   "freshness_lease": {
     "max_age_seconds": 2700,
-    "expires_at_utc": "2026-12-09T18:53:00+00:00",
+    "expires_at_utc": "2026-12-09T19:48:57+00:00",
     "feed_count": 8
   },
   "results": [
@@ -18,8 +18,35 @@
       "feed_id": "year2-exams",
       "ok": true,
       "health": "healthy",
-      "event_count": 99,
-      "alerts": []
+      "event_count": 100,
+      "alerts": [
+        {
+          "type": "possible_cancellation",
+          "uid": "unicatt-exam-d78476ea9702bfca1f222c3b8ccb068005a096ce@codex",
+          "summary": "ITALIAN LANGUAGE III - Exam",
+          "event": {
+            "uid": "unicatt-exam-d78476ea9702bfca1f222c3b8ccb068005a096ce@codex",
+            "summary": "ITALIAN LANGUAGE III - Exam",
+            "start": "2026-12-14T09:30:00+01:00",
+            "end": "2026-12-14T13:30:00+01:00",
+            "location": "",
+            "description": "Course code: MR000010\nTeacher: GILARDONI SILVIA\nSource date: 14/12/2026\nDuration: 04:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/\n\nCalendar reliability note: tentative because one valid upstream snapshot omitted this future event; awaiting confirmation.",
+            "status": "TENTATIVE",
+            "source_kind": "exam",
+            "source_record_id": "120731880",
+            "source_date": "14/12/2026",
+            "metadata": {
+              "codiceInsegnamento": "MR000010",
+              "codiceCorsoIntegrato": null,
+              "idEsame": 120731880,
+              "examType": null
+            },
+            "sequence": 0,
+            "last_modified_utc": "2026-12-09T16:39:09+00:00"
+          },
+          "reason": "one valid upstream snapshot omitted this future event; awaiting confirmation"
+        }
+      ]
     },
     {
       "feed_id": "year1-exams",
