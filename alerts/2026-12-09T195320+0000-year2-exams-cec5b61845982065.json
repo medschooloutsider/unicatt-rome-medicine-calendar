@@ -1,0 +1,29 @@
+{
+  "feed_id": "year2-exams",
+  "timezone_id": "Europe/Rome",
+  "observed_at_utc": "2026-12-09T19:53:20+00:00",
+  "type": "possible_cancellation",
+  "uid": "unicatt-exam-occurrence-eaca307450f0967d2c6e71a71a78ec32d7ba8ff8@codex",
+  "summary": "ITALIAN LANGUAGE III - APPELLO D'ESAME",
+  "event": {
+    "uid": "unicatt-exam-occurrence-eaca307450f0967d2c6e71a71a78ec32d7ba8ff8@codex",
+    "summary": "ITALIAN LANGUAGE III - APPELLO D'ESAME",
+    "start": "2026-12-14T09:30:00+01:00",
+    "end": "2026-12-14T13:30:00+01:00",
+    "location": "Economia - 108",
+    "description": "Course code: MR000010\nTeacher: GILARDONI SILVIA\nExam type: APPELLO D'ESAME\nSource date: 14/12/2026\nBuilding: Economia\nRoom: 108\nDuration: 04:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/\n\nCalendar reliability note: tentative because one valid upstream snapshot omitted this future event; awaiting confirmation.",
+    "status": "TENTATIVE",
+    "source_kind": "exam",
+    "source_record_id": "122324124",
+    "source_date": "14/12/2026",
+    "metadata": {
+      "codiceInsegnamento": "MR000010",
+      "codiceCorsoIntegrato": null,
+      "idEsame": 120731880,
+      "examType": "APPELLO D'ESAME"
+    },
+    "sequence": 0,
+    "last_modified_utc": "2026-12-09T19:04:11+00:00"
+  },
+  "reason": "one valid upstream snapshot omitted this future event; awaiting confirmation"
+}

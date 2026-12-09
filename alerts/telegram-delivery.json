@@ -102,6 +102,13 @@
       "sent_at_utc": "2026-11-06T15:32:36+00:00",
       "type": "confirmed_cancellation"
     },
+    "calendar-f0779dd0c87796764229820b": {
+      "feed_id": "year2-exams",
+      "incident_key": null,
+      "message_id": 61,
+      "sent_at_utc": "2026-12-09T19:53:21+00:00",
+      "type": "confirmed_cancellation"
+    },
     "heartbeat-2026-W44": {
       "feed_id": "all",
       "message_id": 3,
@@ -350,6 +357,6 @@
       "type": "publication_recovered"
     }
   },
-  "updated_at_utc": "2026-12-09T14:30:13+00:00",
+  "updated_at_utc": "2026-12-09T19:53:21+00:00",
   "version": 1
 }
