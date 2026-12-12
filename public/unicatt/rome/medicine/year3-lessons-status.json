@@ -1,20 +1,20 @@
 {
   "feed_id": "year3-lessons",
   "calendar_name": "UCSC Rome Medicine Year 3 Lessons",
-  "generated_at_utc": "2026-12-12T07:48:15+00:00",
-  "last_successful_fetch_at_utc": "2026-12-12T07:48:15+00:00",
-  "last_publication_at_utc": "2026-12-12T07:48:15+00:00",
+  "generated_at_utc": "2026-12-12T10:57:30+00:00",
+  "last_successful_fetch_at_utc": "2026-12-12T10:57:30+00:00",
+  "last_publication_at_utc": "2026-12-12T10:57:30+00:00",
   "freshness_lease": {
     "max_age_seconds": 2700,
-    "issued_at_utc": "2026-12-12T07:48:15+00:00",
-    "expires_at_utc": "2026-12-12T08:33:15+00:00"
+    "issued_at_utc": "2026-12-12T10:57:30+00:00",
+    "expires_at_utc": "2026-12-12T11:42:30+00:00"
   },
   "generated_age_seconds": 0,
   "event_count": 139,
   "cancelled_count": 10,
   "tentative_count": 0,
   "source_counts": {
-    "base_lessons": 21,
+    "base_lessons": 19,
     "room_changes": 0,
     "extra_lessons": 0,
     "suspensions": 0,
@@ -34,9 +34,9 @@
     "https://secure.unicatt.it/didatticaweb2/lezionistraordinarie/",
     "https://secure.unicatt.it/didatticaweb2/sospensioni/"
   ],
-  "source_snapshot_hash": "c7cd8893cb87f4f4074b97834ac1991ad32a247ebe5093cfc8b36db6ca32c8f0",
-  "last_published_source_snapshot_hash": "c7cd8893cb87f4f4074b97834ac1991ad32a247ebe5093cfc8b36db6ca32c8f0",
-  "content_hash": "cf316399d7b40a302026e0222da4be326671a7bc87ef1d39252995e38ede7a47",
+  "source_snapshot_hash": "81f1d782bc18236a6d7a3a655db7f2df5ac6db66bd632866e4824ad18904d544",
+  "last_published_source_snapshot_hash": "81f1d782bc18236a6d7a3a655db7f2df5ac6db66bd632866e4824ad18904d544",
+  "content_hash": "d3932e43002231ec9b0f391841d597c1e2d3aeb7b2d7fc503631484cd3c493ed",
   "publication_mode": "github-pages-static",
   "dynamic_refresh": "GitHub Actions poller; no Vercel Blob dependency",
   "health": "healthy",
@@ -3593,7 +3593,7 @@
       "start": "2026-12-11T08:30:00+01:00",
       "end": "2026-12-11T10:00:00+01:00",
       "location": "Giovanni XXIII - 2",
-      "description": "Course code: MR000126\nIntegrated course code: MR000015\nIntegrated course: MECHANISMS AND MANIFESTATIONS OF DISEASES\nTeacher: CARDILLO CARMINE\nSource date: 11/12/2026\nBuilding: Giovanni XXIII\nRoom: 2\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "description": "Course code: MR000126\nIntegrated course code: MR000015\nIntegrated course: MECHANISMS AND MANIFESTATIONS OF DISEASES\nTeacher: CARDILLO CARMINE\nSource date: 11/12/2026\nBuilding: Giovanni XXIII\nRoom: 2\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nCalendar reliability note: retained because the event is past and absent from the upstream snapshot.",
       "status": null,
       "source_kind": "lesson",
       "source_record_id": "121921745",
@@ -3615,8 +3615,8 @@
           "suspension": false
         }
       },
-      "sequence": 0,
-      "last_modified_utc": "2026-10-27T08:32:23+00:00"
+      "sequence": 1,
+      "last_modified_utc": "2026-12-12T10:57:30+00:00"
     },
     {
       "uid": "unicatt-lesson-occurrence-121942096@codex",
@@ -3624,7 +3624,7 @@
       "start": "2026-12-11T12:30:00+01:00",
       "end": "2026-12-11T13:15:00+01:00",
       "location": "Giovanni XXIII - 2",
-      "description": "Course code: MR000137\nIntegrated course code: MR000016\nIntegrated course: APPROACH TO DIAGNOSIS AND TREATMENT\nTeacher: LECCISOTTI LUCIA\nSource date: 11/12/2026\nBuilding: Giovanni XXIII\nRoom: 2\nDuration: 00:45\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "description": "Course code: MR000137\nIntegrated course code: MR000016\nIntegrated course: APPROACH TO DIAGNOSIS AND TREATMENT\nTeacher: LECCISOTTI LUCIA\nSource date: 11/12/2026\nBuilding: Giovanni XXIII\nRoom: 2\nDuration: 00:45\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nCalendar reliability note: retained because the event is past and absent from the upstream snapshot.",
       "status": null,
       "source_kind": "lesson",
       "source_record_id": "121942096",
@@ -3646,8 +3646,8 @@
           "suspension": false
         }
       },
-      "sequence": 0,
-      "last_modified_utc": "2026-10-27T08:32:23+00:00"
+      "sequence": 1,
+      "last_modified_utc": "2026-12-12T10:57:30+00:00"
     },
     {
       "uid": "unicatt-lesson-occurrence-122162422@codex",
