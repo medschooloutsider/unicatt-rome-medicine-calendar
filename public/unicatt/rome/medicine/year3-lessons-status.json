@@ -1,18 +1,18 @@
 {
   "feed_id": "year3-lessons",
   "calendar_name": "UCSC Rome Medicine Year 3 Lessons",
-  "generated_at_utc": "2026-12-14T09:56:20+00:00",
-  "last_successful_fetch_at_utc": "2026-12-14T09:56:20+00:00",
-  "last_publication_at_utc": "2026-12-14T09:56:20+00:00",
+  "generated_at_utc": "2026-12-14T10:17:36+00:00",
+  "last_successful_fetch_at_utc": "2026-12-14T10:17:36+00:00",
+  "last_publication_at_utc": "2026-12-14T10:17:36+00:00",
   "freshness_lease": {
     "max_age_seconds": 2700,
-    "issued_at_utc": "2026-12-14T09:56:20+00:00",
-    "expires_at_utc": "2026-12-14T10:41:20+00:00"
+    "issued_at_utc": "2026-12-14T10:17:36+00:00",
+    "expires_at_utc": "2026-12-14T11:02:36+00:00"
   },
   "generated_age_seconds": 0,
-  "event_count": 139,
+  "event_count": 140,
   "cancelled_count": 10,
-  "tentative_count": 0,
+  "tentative_count": 1,
   "source_counts": {
     "base_lessons": 19,
     "room_changes": 0,
@@ -34,9 +34,9 @@
     "https://secure.unicatt.it/didatticaweb2/lezionistraordinarie/",
     "https://secure.unicatt.it/didatticaweb2/sospensioni/"
   ],
-  "source_snapshot_hash": "81f1d782bc18236a6d7a3a655db7f2df5ac6db66bd632866e4824ad18904d544",
-  "last_published_source_snapshot_hash": "81f1d782bc18236a6d7a3a655db7f2df5ac6db66bd632866e4824ad18904d544",
-  "content_hash": "2d4494cf1150ff4a4476a40b4de22c7073781c0cc53c7c2dec7a8aecc5b0a453",
+  "source_snapshot_hash": "59140c31799e7f7713b1cdcc650a23a52da2df4c3a34cd78f9bd9493bbec17d8",
+  "last_published_source_snapshot_hash": "59140c31799e7f7713b1cdcc650a23a52da2df4c3a34cd78f9bd9493bbec17d8",
+  "content_hash": "288a1b298aff20d2fa62b4918a31fdcedb359d277a9b9e379de8c78629603e9e",
   "publication_mode": "github-pages-static",
   "dynamic_refresh": "GitHub Actions poller; no Vercel Blob dependency",
   "health": "healthy",
@@ -44,7 +44,45 @@
   "stale": false,
   "consecutive_failures": 0,
   "last_error": null,
-  "alerts": [],
+  "alerts": [
+    {
+      "type": "possible_cancellation",
+      "uid": "unicatt-lesson-occurrence-122259984@codex",
+      "summary": "HUMAN EMBRIOLOGY AND BIOETHICS",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-122259984@codex",
+        "summary": "HUMAN EMBRIOLOGY AND BIOETHICS",
+        "start": "2027-01-07T14:15:00+01:00",
+        "end": "2027-01-07T16:30:00+01:00",
+        "location": "Giovanni XXIII - 5",
+        "description": "Course code: AS000005\nTeacher: TAMAGNONE LUCA\nSource date: 07/01/2027\nBuilding: Giovanni XXIII\nRoom: 5\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nCalendar reliability note: tentative because one valid upstream snapshot omitted this future event; awaiting confirmation.",
+        "status": "TENTATIVE",
+        "source_kind": "lesson",
+        "source_record_id": "122259984",
+        "source_date": "07/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "AS000005",
+          "codiceCorsoIntegrato": null,
+          "idLezione": 122220815,
+          "idCalendarioAula": 122259984,
+          "matchKey": [
+            "AS000005",
+            "07/01/2027",
+            "14:15",
+            "16:30"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-11-27T10:32:21+00:00"
+      },
+      "reason": "one valid upstream snapshot omitted this future event; awaiting confirmation"
+    }
+  ],
   "retention_policy": "Entries are NOT erased as days pass. Past entries remain in place indefinitely for future audit. Corrections and cancellations retain event identity; no rolling date cutoff is permitted for this or any future station.",
   "events": [
     {
@@ -3717,8 +3755,8 @@
       "start": "2027-01-07T14:15:00+01:00",
       "end": "2027-01-07T16:30:00+01:00",
       "location": "Giovanni XXIII - 5",
-      "description": "Course code: AS000005\nTeacher: TAMAGNONE LUCA\nSource date: 07/01/2027\nBuilding: Giovanni XXIII\nRoom: 5\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
-      "status": null,
+      "description": "Course code: AS000005\nTeacher: TAMAGNONE LUCA\nSource date: 07/01/2027\nBuilding: Giovanni XXIII\nRoom: 5\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nCalendar reliability note: tentative because one valid upstream snapshot omitted this future event; awaiting confirmation.",
+      "status": "TENTATIVE",
       "source_kind": "lesson",
       "source_record_id": "122259984",
       "source_date": "07/01/2027",
@@ -3739,8 +3777,8 @@
           "suspension": false
         }
       },
-      "sequence": 0,
-      "last_modified_utc": "2026-11-27T10:32:21+00:00"
+      "sequence": 1,
+      "last_modified_utc": "2026-12-14T10:17:36+00:00"
     },
     {
       "uid": "unicatt-lesson-occurrence-121921765@codex",
@@ -4237,6 +4275,37 @@
       },
       "sequence": 0,
       "last_modified_utc": "2026-10-27T08:32:23+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122360143@codex",
+      "summary": "HUMAN EMBRIOLOGY AND BIOETHICS",
+      "start": "2027-01-18T15:00:00+01:00",
+      "end": "2027-01-18T17:15:00+01:00",
+      "location": "Giovanni XXIII - 2",
+      "description": "Course code: AS000005\nTeacher: TAMAGNONE LUCA\nSource date: 18/01/2027\nBuilding: Giovanni XXIII\nRoom: 2\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122360143",
+      "source_date": "18/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "AS000005",
+        "codiceCorsoIntegrato": null,
+        "idLezione": 122220815,
+        "idCalendarioAula": 122360143,
+        "matchKey": [
+          "AS000005",
+          "18/01/2027",
+          "15:00",
+          "17:15"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-14T10:17:36+00:00"
     },
     {
       "uid": "unicatt-lesson-occurrence-121921097@codex",
