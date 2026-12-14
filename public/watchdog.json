@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "checked_at_utc": "2026-12-14T08:22:01+00:00",
+  "checked_at_utc": "2026-12-14T09:09:13+00:00",
   "failures": [],
   "feeds": {
     "year2-lessons": {
-      "source_age_seconds": 18,
-      "publication_age_seconds": 18,
+      "source_age_seconds": 15,
+      "publication_age_seconds": 15,
       "health": "healthy",
       "last_error": null
     },
@@ -22,14 +22,14 @@
       "last_error": null
     },
     "year1-lessons": {
-      "source_age_seconds": 8,
-      "publication_age_seconds": 8,
+      "source_age_seconds": 7,
+      "publication_age_seconds": 7,
       "health": "healthy",
       "last_error": null
     },
     "year3-lessons": {
-      "source_age_seconds": 3,
-      "publication_age_seconds": 3,
+      "source_age_seconds": 4,
+      "publication_age_seconds": 4,
       "health": "healthy",
       "last_error": null
     },
