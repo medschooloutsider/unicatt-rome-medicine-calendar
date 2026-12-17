@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "observed_at_utc": "2026-12-17T14:06:19+00:00",
+  "observed_at_utc": "2026-12-17T15:45:26+00:00",
   "freshness_lease": {
     "max_age_seconds": 2700,
-    "expires_at_utc": "2026-12-17T14:50:54+00:00",
+    "expires_at_utc": "2026-12-17T16:30:08+00:00",
     "feed_count": 8
   },
   "results": [
@@ -25,8 +25,35 @@
       "feed_id": "year1-exams",
       "ok": true,
       "health": "healthy",
-      "event_count": 103,
-      "alerts": []
+      "event_count": 104,
+      "alerts": [
+        {
+          "type": "possible_cancellation",
+          "uid": "unicatt-exam-occurrence-d492681af19084e2b2b9f1aee7dea8635dff935c@codex",
+          "summary": "FUNCTIONAL ARCHITECTURE OF THE HUMAN BODY (MSK/HEART/VASCULAR SYSTEM) - APPELLO D'ESAME",
+          "event": {
+            "uid": "unicatt-exam-occurrence-d492681af19084e2b2b9f1aee7dea8635dff935c@codex",
+            "summary": "FUNCTIONAL ARCHITECTURE OF THE HUMAN BODY (MSK/HEART/VASCULAR SYSTEM) - APPELLO D'ESAME",
+            "start": "2026-12-18T09:00:00+01:00",
+            "end": "2026-12-18T11:00:00+01:00",
+            "location": "Giovanni XXIII - Laboratorio informatica",
+            "description": "Course code: A002232\nTeacher: TAMAGNONE LUCA\nExam type: APPELLO D'ESAME\nSource date: 18/12/2026\nBuilding: Giovanni XXIII\nRoom: Laboratorio informatica\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/\n\nCalendar reliability note: tentative because one valid upstream snapshot omitted this future event; awaiting confirmation.",
+            "status": "TENTATIVE",
+            "source_kind": "exam",
+            "source_record_id": "122220877",
+            "source_date": "18/12/2026",
+            "metadata": {
+              "codiceInsegnamento": "A002232",
+              "codiceCorsoIntegrato": null,
+              "idEsame": 120043392,
+              "examType": "APPELLO D'ESAME"
+            },
+            "sequence": 4,
+            "last_modified_utc": "2026-11-13T12:55:33+00:00"
+          },
+          "reason": "one valid upstream snapshot omitted this future event; awaiting confirmation"
+        }
+      ]
     },
     {
       "feed_id": "year1-lessons",
