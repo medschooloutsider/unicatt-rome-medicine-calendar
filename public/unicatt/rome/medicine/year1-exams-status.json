@@ -1,18 +1,18 @@
 {
   "feed_id": "year1-exams",
   "calendar_name": "UCSC Rome Medicine Year 1 Exams",
-  "generated_at_utc": "2026-12-17T18:57:07+00:00",
-  "last_successful_fetch_at_utc": "2026-12-17T18:57:07+00:00",
-  "last_publication_at_utc": "2026-12-17T18:57:07+00:00",
+  "generated_at_utc": "2026-12-17T19:45:03+00:00",
+  "last_successful_fetch_at_utc": "2026-12-17T19:45:03+00:00",
+  "last_publication_at_utc": "2026-12-17T19:45:03+00:00",
   "freshness_lease": {
     "max_age_seconds": 2700,
-    "issued_at_utc": "2026-12-17T18:57:07+00:00",
-    "expires_at_utc": "2026-12-17T19:42:07+00:00"
+    "issued_at_utc": "2026-12-17T19:45:03+00:00",
+    "expires_at_utc": "2026-12-17T20:30:03+00:00"
   },
   "generated_age_seconds": 0,
   "event_count": 104,
-  "cancelled_count": 6,
-  "tentative_count": 0,
+  "cancelled_count": 5,
+  "tentative_count": 1,
   "source_counts": {
     "base_exams": 89
   },
@@ -26,9 +26,9 @@
   "source_urls": [
     "https://secure.unicatt.it/didatticaweb2/ps/esami/"
   ],
-  "source_snapshot_hash": "efa37592312267f8a5d2223b6582002a36e2c2846114cb4a9f0a73de16497ebe",
-  "last_published_source_snapshot_hash": "efa37592312267f8a5d2223b6582002a36e2c2846114cb4a9f0a73de16497ebe",
-  "content_hash": "be52b30966b10e1a3c9433b94324a8a5d621715c9e473650ef396661a192ba9b",
+  "source_snapshot_hash": "2a94164e53aada60670581e3326a5d4b95dce6deee2321b68136b52f18a686e8",
+  "last_published_source_snapshot_hash": "2a94164e53aada60670581e3326a5d4b95dce6deee2321b68136b52f18a686e8",
+  "content_hash": "82dd97200723073a36f9b5a7b5a169e633e19cbf036392a3f6db140661eaf327",
   "publication_mode": "github-pages-static",
   "dynamic_refresh": "GitHub Actions poller; no Vercel Blob dependency",
   "health": "healthy",
@@ -36,7 +36,34 @@
   "stale": false,
   "consecutive_failures": 0,
   "last_error": null,
-  "alerts": [],
+  "alerts": [
+    {
+      "type": "possible_cancellation",
+      "uid": "unicatt-exam-occurrence-d492681af19084e2b2b9f1aee7dea8635dff935c@codex",
+      "summary": "FUNCTIONAL ARCHITECTURE OF THE HUMAN BODY (MSK/HEART/VASCULAR SYSTEM) - APPELLO D'ESAME",
+      "event": {
+        "uid": "unicatt-exam-occurrence-d492681af19084e2b2b9f1aee7dea8635dff935c@codex",
+        "summary": "FUNCTIONAL ARCHITECTURE OF THE HUMAN BODY (MSK/HEART/VASCULAR SYSTEM) - APPELLO D'ESAME",
+        "start": "2026-12-18T09:00:00+01:00",
+        "end": "2026-12-18T11:00:00+01:00",
+        "location": "Giovanni XXIII - Laboratorio informatica",
+        "description": "Course code: A002232\nTeacher: TAMAGNONE LUCA\nExam type: APPELLO D'ESAME\nSource date: 18/12/2026\nBuilding: Giovanni XXIII\nRoom: Laboratorio informatica\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/\n\nCalendar reliability note: tentative because one valid upstream snapshot omitted this future event; awaiting confirmation.",
+        "status": "TENTATIVE",
+        "source_kind": "exam",
+        "source_record_id": "122220877",
+        "source_date": "18/12/2026",
+        "metadata": {
+          "codiceInsegnamento": "A002232",
+          "codiceCorsoIntegrato": null,
+          "idEsame": 120043392,
+          "examType": "APPELLO D'ESAME"
+        },
+        "sequence": 7,
+        "last_modified_utc": "2026-12-17T17:21:00+00:00"
+      },
+      "reason": "one valid upstream snapshot omitted this future event; awaiting confirmation"
+    }
+  ],
   "retention_policy": "Entries are NOT erased as days pass. Past entries remain in place indefinitely for future audit. Corrections and cancellations retain event identity; no rolling date cutoff is permitted for this or any future station.",
   "events": [
     {
@@ -2045,8 +2072,8 @@
       "start": "2026-12-18T09:00:00+01:00",
       "end": "2026-12-18T11:00:00+01:00",
       "location": "Giovanni XXIII - 2",
-      "description": "Course code: A002232\nTeacher: TAMAGNONE LUCA\nExam type: APPELLO D'ESAME\nSource date: 18/12/2026\nBuilding: Giovanni XXIII\nRoom: 2\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/\n\nCalendar reliability note: cancelled after two consecutive valid upstream snapshots omitted this future event.",
-      "status": "CANCELLED",
+      "description": "Course code: A002232\nTeacher: TAMAGNONE LUCA\nExam type: APPELLO D'ESAME\nSource date: 18/12/2026\nBuilding: Giovanni XXIII\nRoom: 2\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
+      "status": null,
       "source_kind": "exam",
       "source_record_id": "122369805",
       "source_date": "18/12/2026",
@@ -2056,8 +2083,8 @@
         "idEsame": 120043392,
         "examType": "APPELLO D'ESAME"
       },
-      "sequence": 2,
-      "last_modified_utc": "2026-12-17T18:08:56+00:00"
+      "sequence": 3,
+      "last_modified_utc": "2026-12-17T19:45:03+00:00"
     },
     {
       "uid": "unicatt-exam-occurrence-d492681af19084e2b2b9f1aee7dea8635dff935c@codex",
@@ -2065,8 +2092,8 @@
       "start": "2026-12-18T09:00:00+01:00",
       "end": "2026-12-18T11:00:00+01:00",
       "location": "Giovanni XXIII - Laboratorio informatica",
-      "description": "Course code: A002232\nTeacher: TAMAGNONE LUCA\nExam type: APPELLO D'ESAME\nSource date: 18/12/2026\nBuilding: Giovanni XXIII\nRoom: Laboratorio informatica\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
-      "status": null,
+      "description": "Course code: A002232\nTeacher: TAMAGNONE LUCA\nExam type: APPELLO D'ESAME\nSource date: 18/12/2026\nBuilding: Giovanni XXIII\nRoom: Laboratorio informatica\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/\n\nCalendar reliability note: tentative because one valid upstream snapshot omitted this future event; awaiting confirmation.",
+      "status": "TENTATIVE",
       "source_kind": "exam",
       "source_record_id": "122220877",
       "source_date": "18/12/2026",
@@ -2076,8 +2103,8 @@
         "idEsame": 120043392,
         "examType": "APPELLO D'ESAME"
       },
-      "sequence": 7,
-      "last_modified_utc": "2026-12-17T17:21:00+00:00"
+      "sequence": 8,
+      "last_modified_utc": "2026-12-17T19:45:03+00:00"
     },
     {
       "uid": "unicatt-exam-occurrence-fc8f0538ff012764c783c06ff1f5ae2d2d633856@codex",
