@@ -330,6 +330,13 @@
       "sent_at_utc": "2026-12-17T10:44:26+00:00",
       "type": "watchdog_failure"
     },
+    "sentinel-issue-19-recovered": {
+      "feed_id": "all",
+      "incident_key": null,
+      "message_id": 72,
+      "sent_at_utc": "2026-12-17T16:56:42+00:00",
+      "type": "publication_recovered"
+    },
     "sentinel-issue-3": {
       "feed_id": "all",
       "message_id": 11,
@@ -427,6 +434,6 @@
       "type": "publication_recovered"
     }
   },
-  "updated_at_utc": "2026-12-17T16:33:14+00:00",
+  "updated_at_utc": "2026-12-17T16:56:42+00:00",
   "version": 1
 }
