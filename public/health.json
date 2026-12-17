@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "observed_at_utc": "2026-12-17T17:21:11+00:00",
+  "observed_at_utc": "2026-12-17T18:09:04+00:00",
   "freshness_lease": {
     "max_age_seconds": 2700,
-    "expires_at_utc": "2026-12-17T18:05:46+00:00",
+    "expires_at_utc": "2026-12-17T18:53:46+00:00",
     "feed_count": 8
   },
   "results": [
@@ -28,7 +28,7 @@
       "event_count": 104,
       "alerts": [
         {
-          "type": "possible_cancellation",
+          "type": "confirmed_cancellation",
           "uid": "unicatt-exam-occurrence-5d866e00becc6215805f276141b398541749a999@codex",
           "summary": "FUNCTIONAL ARCHITECTURE OF THE HUMAN BODY (MSK/HEART/VASCULAR SYSTEM) - APPELLO D'ESAME",
           "event": {
@@ -37,8 +37,8 @@
             "start": "2026-12-18T09:00:00+01:00",
             "end": "2026-12-18T11:00:00+01:00",
             "location": "Giovanni XXIII - 2",
-            "description": "Course code: A002232\nTeacher: TAMAGNONE LUCA\nExam type: APPELLO D'ESAME\nSource date: 18/12/2026\nBuilding: Giovanni XXIII\nRoom: 2\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/\n\nCalendar reliability note: tentative because one valid upstream snapshot omitted this future event; awaiting confirmation.",
-            "status": "TENTATIVE",
+            "description": "Course code: A002232\nTeacher: TAMAGNONE LUCA\nExam type: APPELLO D'ESAME\nSource date: 18/12/2026\nBuilding: Giovanni XXIII\nRoom: 2\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/\n\nCalendar reliability note: cancelled after two consecutive valid upstream snapshots omitted this future event.",
+            "status": "CANCELLED",
             "source_kind": "exam",
             "source_record_id": "122369805",
             "source_date": "18/12/2026",
@@ -48,10 +48,10 @@
               "idEsame": 120043392,
               "examType": "APPELLO D'ESAME"
             },
-            "sequence": 0,
-            "last_modified_utc": "2026-12-17T15:45:14+00:00"
+            "sequence": 1,
+            "last_modified_utc": "2026-12-17T17:21:00+00:00"
           },
-          "reason": "one valid upstream snapshot omitted this future event; awaiting confirmation"
+          "reason": "two consecutive valid upstream snapshots omitted this future event"
         }
       ]
     },
