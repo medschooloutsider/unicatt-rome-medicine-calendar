@@ -1,0 +1,321 @@
+{
+  "version": 1,
+  "feed_id": "year6-exams",
+  "updated_at_utc": "2026-12-19T13:00:39+00:00",
+  "last_successful_fetch_at_utc": "2026-12-19T13:00:39+00:00",
+  "last_publication_at_utc": "2026-12-19T13:00:39+00:00",
+  "last_failed_at_utc": null,
+  "last_error": null,
+  "consecutive_failures": 0,
+  "health": "healthy",
+  "stale": false,
+  "source_snapshot_hash": "b894f928caca4c0c69f15e5d794d07febd2359dbeb67ad33f0c0ddaffab44ca3",
+  "last_published_source_snapshot_hash": "b894f928caca4c0c69f15e5d794d07febd2359dbeb67ad33f0c0ddaffab44ca3",
+  "published_ics_hash": "d02448fe5808990fcd540daf43bdcb4bc0e7d1449f6f41bf045548743c734f08",
+  "published_event_count": 6,
+  "published_events": [
+    {
+      "uid": "unicatt-exam-occurrence-433ae72452c86c62884822a9b42363add30f30d6@codex",
+      "summary": "HOSPITAL RESIDENCY - FINAL TRAINING - APPELLO D'ESAME",
+      "start": "2027-02-08T09:00:00+01:00",
+      "end": "2027-02-08T11:00:00+01:00",
+      "location": "Policlinico - 994",
+      "description": "Course code: ML0282\nTeacher: GAMBASSI GIOVANNI\nExam type: APPELLO D'ESAME\nSource date: 08/02/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
+      "status": null,
+      "source_kind": "exam",
+      "source_record_id": "122314374",
+      "source_date": "08/02/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0282",
+        "codiceCorsoIntegrato": null,
+        "idEsame": 121103328,
+        "examType": "APPELLO D'ESAME"
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-19T13:00:39+00:00"
+    },
+    {
+      "uid": "unicatt-exam-occurrence-7ec8ecbe5196397d7fcd49bcf5e55970dbe51d1b@codex",
+      "summary": "HEALTH CENTER RESIDENCY - FINAL TRAINING - APPELLO D'ESAME",
+      "start": "2027-02-12T09:00:00+01:00",
+      "end": "2027-02-12T11:00:00+01:00",
+      "location": "Policlinico - 994",
+      "description": "Course code: ML0269\nTeacher: PACELLI FABIO\nExam type: APPELLO D'ESAME\nSource date: 12/02/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
+      "status": null,
+      "source_kind": "exam",
+      "source_record_id": "122314465",
+      "source_date": "12/02/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0269",
+        "codiceCorsoIntegrato": null,
+        "idEsame": 121103330,
+        "examType": "APPELLO D'ESAME"
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-19T13:00:39+00:00"
+    },
+    {
+      "uid": "unicatt-exam-occurrence-0a07dd133339c15bf984c5acab79ec56bc749b49@codex",
+      "summary": "FROM CLINICAL TO MOLECULAR BIOLOGY III - APPELLO D'ESAME",
+      "start": "2027-02-15T09:00:00+01:00",
+      "end": "2027-02-15T11:00:00+01:00",
+      "location": "Policlinico - 994",
+      "description": "Course code: ML0276\nTeacher: MANCUSO CESARE\nExam type: APPELLO D'ESAME\nSource date: 15/02/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
+      "status": null,
+      "source_kind": "exam",
+      "source_record_id": "122314593",
+      "source_date": "15/02/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0276",
+        "codiceCorsoIntegrato": null,
+        "idEsame": 121103353,
+        "examType": "APPELLO D'ESAME"
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-19T13:00:39+00:00"
+    },
+    {
+      "uid": "unicatt-exam-occurrence-e5468c47a778a29a49816516b0751651a650f1a9@codex",
+      "summary": "HOSPITAL RESIDENCY - FINAL TRAINING - APPELLO D'ESAME",
+      "start": "2027-02-22T09:00:00+01:00",
+      "end": "2027-02-22T11:00:00+01:00",
+      "location": "Policlinico - 994",
+      "description": "Course code: ML0282\nTeacher: GAMBASSI GIOVANNI\nExam type: APPELLO D'ESAME\nSource date: 22/02/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
+      "status": null,
+      "source_kind": "exam",
+      "source_record_id": "122314377",
+      "source_date": "22/02/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0282",
+        "codiceCorsoIntegrato": null,
+        "idEsame": 121103328,
+        "examType": "APPELLO D'ESAME"
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-19T13:00:39+00:00"
+    },
+    {
+      "uid": "unicatt-exam-occurrence-1e8ee47a965e2110e81771649e52b6af07f0792e@codex",
+      "summary": "HEALTH CENTER RESIDENCY - FINAL TRAINING - APPELLO D'ESAME",
+      "start": "2027-02-26T09:00:00+01:00",
+      "end": "2027-02-26T11:00:00+01:00",
+      "location": "Policlinico - 994",
+      "description": "Course code: ML0269\nTeacher: PACELLI FABIO\nExam type: APPELLO D'ESAME\nSource date: 26/02/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
+      "status": null,
+      "source_kind": "exam",
+      "source_record_id": "122314472",
+      "source_date": "26/02/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0269",
+        "codiceCorsoIntegrato": null,
+        "idEsame": 121103330,
+        "examType": "APPELLO D'ESAME"
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-19T13:00:39+00:00"
+    },
+    {
+      "uid": "unicatt-exam-occurrence-0f44aecb32476e3cfa5cd58784b34a55b472bef5@codex",
+      "summary": "FROM CLINICAL TO MOLECULAR BIOLOGY III - APPELLO D'ESAME",
+      "start": "2027-03-01T09:00:00+01:00",
+      "end": "2027-03-01T11:00:00+01:00",
+      "location": "Policlinico - 994",
+      "description": "Course code: ML0276\nTeacher: MANCUSO CESARE\nExam type: APPELLO D'ESAME\nSource date: 01/03/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
+      "status": null,
+      "source_kind": "exam",
+      "source_record_id": "122314600",
+      "source_date": "01/03/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0276",
+        "codiceCorsoIntegrato": null,
+        "idEsame": 121103353,
+        "examType": "APPELLO D'ESAME"
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-19T13:00:39+00:00"
+    }
+  ],
+  "ledger": {
+    "unicatt-exam-occurrence-0f44aecb32476e3cfa5cd58784b34a55b472bef5@codex": {
+      "uid": "unicatt-exam-occurrence-0f44aecb32476e3cfa5cd58784b34a55b472bef5@codex",
+      "event": {
+        "uid": "unicatt-exam-occurrence-0f44aecb32476e3cfa5cd58784b34a55b472bef5@codex",
+        "summary": "FROM CLINICAL TO MOLECULAR BIOLOGY III - APPELLO D'ESAME",
+        "start": "2027-03-01T09:00:00+01:00",
+        "end": "2027-03-01T11:00:00+01:00",
+        "location": "Policlinico - 994",
+        "description": "Course code: ML0276\nTeacher: MANCUSO CESARE\nExam type: APPELLO D'ESAME\nSource date: 01/03/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
+        "status": null,
+        "source_kind": "exam",
+        "source_record_id": "122314600",
+        "source_date": "01/03/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0276",
+          "codiceCorsoIntegrato": null,
+          "idEsame": 121103353,
+          "examType": "APPELLO D'ESAME"
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-19T13:00:39+00:00"
+      },
+      "event_signature": "e584322193ac7c17e757a46b920be4f8c4457fbb643bcf9656c28039fa830546",
+      "first_seen_at_utc": "2026-12-19T13:00:39+00:00",
+      "last_seen_at_utc": "2026-12-19T13:00:39+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-exam-occurrence-433ae72452c86c62884822a9b42363add30f30d6@codex": {
+      "uid": "unicatt-exam-occurrence-433ae72452c86c62884822a9b42363add30f30d6@codex",
+      "event": {
+        "uid": "unicatt-exam-occurrence-433ae72452c86c62884822a9b42363add30f30d6@codex",
+        "summary": "HOSPITAL RESIDENCY - FINAL TRAINING - APPELLO D'ESAME",
+        "start": "2027-02-08T09:00:00+01:00",
+        "end": "2027-02-08T11:00:00+01:00",
+        "location": "Policlinico - 994",
+        "description": "Course code: ML0282\nTeacher: GAMBASSI GIOVANNI\nExam type: APPELLO D'ESAME\nSource date: 08/02/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
+        "status": null,
+        "source_kind": "exam",
+        "source_record_id": "122314374",
+        "source_date": "08/02/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0282",
+          "codiceCorsoIntegrato": null,
+          "idEsame": 121103328,
+          "examType": "APPELLO D'ESAME"
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-19T13:00:39+00:00"
+      },
+      "event_signature": "a1ed3b021975517b24cc35418abe6f8bbec294a4cc858dc98c40c0f84b1a0ff6",
+      "first_seen_at_utc": "2026-12-19T13:00:39+00:00",
+      "last_seen_at_utc": "2026-12-19T13:00:39+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-exam-occurrence-7ec8ecbe5196397d7fcd49bcf5e55970dbe51d1b@codex": {
+      "uid": "unicatt-exam-occurrence-7ec8ecbe5196397d7fcd49bcf5e55970dbe51d1b@codex",
+      "event": {
+        "uid": "unicatt-exam-occurrence-7ec8ecbe5196397d7fcd49bcf5e55970dbe51d1b@codex",
+        "summary": "HEALTH CENTER RESIDENCY - FINAL TRAINING - APPELLO D'ESAME",
+        "start": "2027-02-12T09:00:00+01:00",
+        "end": "2027-02-12T11:00:00+01:00",
+        "location": "Policlinico - 994",
+        "description": "Course code: ML0269\nTeacher: PACELLI FABIO\nExam type: APPELLO D'ESAME\nSource date: 12/02/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
+        "status": null,
+        "source_kind": "exam",
+        "source_record_id": "122314465",
+        "source_date": "12/02/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0269",
+          "codiceCorsoIntegrato": null,
+          "idEsame": 121103330,
+          "examType": "APPELLO D'ESAME"
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-19T13:00:39+00:00"
+      },
+      "event_signature": "94f6f00206e95b007ca736a453c1fc4a4a500213d7f1cb53aaaf466e9239104c",
+      "first_seen_at_utc": "2026-12-19T13:00:39+00:00",
+      "last_seen_at_utc": "2026-12-19T13:00:39+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-exam-occurrence-0a07dd133339c15bf984c5acab79ec56bc749b49@codex": {
+      "uid": "unicatt-exam-occurrence-0a07dd133339c15bf984c5acab79ec56bc749b49@codex",
+      "event": {
+        "uid": "unicatt-exam-occurrence-0a07dd133339c15bf984c5acab79ec56bc749b49@codex",
+        "summary": "FROM CLINICAL TO MOLECULAR BIOLOGY III - APPELLO D'ESAME",
+        "start": "2027-02-15T09:00:00+01:00",
+        "end": "2027-02-15T11:00:00+01:00",
+        "location": "Policlinico - 994",
+        "description": "Course code: ML0276\nTeacher: MANCUSO CESARE\nExam type: APPELLO D'ESAME\nSource date: 15/02/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
+        "status": null,
+        "source_kind": "exam",
+        "source_record_id": "122314593",
+        "source_date": "15/02/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0276",
+          "codiceCorsoIntegrato": null,
+          "idEsame": 121103353,
+          "examType": "APPELLO D'ESAME"
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-19T13:00:39+00:00"
+      },
+      "event_signature": "37cc859ea2c68b74f8caca617b72098cc165da25bc5f8146d13914e10797e748",
+      "first_seen_at_utc": "2026-12-19T13:00:39+00:00",
+      "last_seen_at_utc": "2026-12-19T13:00:39+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-exam-occurrence-e5468c47a778a29a49816516b0751651a650f1a9@codex": {
+      "uid": "unicatt-exam-occurrence-e5468c47a778a29a49816516b0751651a650f1a9@codex",
+      "event": {
+        "uid": "unicatt-exam-occurrence-e5468c47a778a29a49816516b0751651a650f1a9@codex",
+        "summary": "HOSPITAL RESIDENCY - FINAL TRAINING - APPELLO D'ESAME",
+        "start": "2027-02-22T09:00:00+01:00",
+        "end": "2027-02-22T11:00:00+01:00",
+        "location": "Policlinico - 994",
+        "description": "Course code: ML0282\nTeacher: GAMBASSI GIOVANNI\nExam type: APPELLO D'ESAME\nSource date: 22/02/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
+        "status": null,
+        "source_kind": "exam",
+        "source_record_id": "122314377",
+        "source_date": "22/02/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0282",
+          "codiceCorsoIntegrato": null,
+          "idEsame": 121103328,
+          "examType": "APPELLO D'ESAME"
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-19T13:00:39+00:00"
+      },
+      "event_signature": "2fac5e85a77c783e904ac43ce0baf1a2acf79681c2bd6ecaea27ffd9fa0a1cb6",
+      "first_seen_at_utc": "2026-12-19T13:00:39+00:00",
+      "last_seen_at_utc": "2026-12-19T13:00:39+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-exam-occurrence-1e8ee47a965e2110e81771649e52b6af07f0792e@codex": {
+      "uid": "unicatt-exam-occurrence-1e8ee47a965e2110e81771649e52b6af07f0792e@codex",
+      "event": {
+        "uid": "unicatt-exam-occurrence-1e8ee47a965e2110e81771649e52b6af07f0792e@codex",
+        "summary": "HEALTH CENTER RESIDENCY - FINAL TRAINING - APPELLO D'ESAME",
+        "start": "2027-02-26T09:00:00+01:00",
+        "end": "2027-02-26T11:00:00+01:00",
+        "location": "Policlinico - 994",
+        "description": "Course code: ML0269\nTeacher: PACELLI FABIO\nExam type: APPELLO D'ESAME\nSource date: 26/02/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
+        "status": null,
+        "source_kind": "exam",
+        "source_record_id": "122314472",
+        "source_date": "26/02/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0269",
+          "codiceCorsoIntegrato": null,
+          "idEsame": 121103330,
+          "examType": "APPELLO D'ESAME"
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-19T13:00:39+00:00"
+      },
+      "event_signature": "297b4b7ce648e7e0ad3edb649b4ccc7b8e8b077b46edef87f3f933d68f810eda",
+      "first_seen_at_utc": "2026-12-19T13:00:39+00:00",
+      "last_seen_at_utc": "2026-12-19T13:00:39+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    }
+  },
+  "last_alerts": []
+}

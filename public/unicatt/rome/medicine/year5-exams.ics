@@ -1,0 +1,272 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Codex Automation//UCSC Unicatt Calendar Broadcast//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UCSC Rome Medicine Year 5 Exams
+X-WR-CALDESC:2024-2030 cohort\; academic year 2026-2027. Official publish
+ ed timetable\; empty means no dates currently published\, not no lessons
+  or exams. Entries are NOT erased as days pass. Past entries remain in p
+ lace indefinitely for future audit. Corrections and cancellations retain
+  event identity\; no rolling date cutoff is permitted for this or any fu
+ ture station.
+X-WR-TIMEZONE:Europe/Rome
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+X-LIC-LOCATION:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:unicatt-exam-occurrence-8f2aa59ba027294ff6fa9875bd292895ed2fc5f0@code
+ x
+DTSTAMP:20261219T130039Z
+LAST-MODIFIED:20261219T130039Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270126T110000
+DTEND;TZID=Europe/Rome:20270126T130000
+SUMMARY:MEDICINE RESIDENCY II - APPELLO D'ESAME
+LOCATION:Giovanni XXIII - 2
+DESCRIPTION:Course code: ML0194\nTeacher: LANZA GAETANO ANTONIO\nExam typ
+ e: APPELLO D'ESAME\nSource date: 26/01/2027\nBuilding: Giovanni XXIII\nR
+ oom: 2\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2
+ /ps/esami/\n\nEntries are NOT erased as days pass. Past entries remain i
+ n place indefinitely for future audit. Corrections and cancellations ret
+ ain event identity\; no rolling date cutoff is permitted for this or any
+  future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-exam-occurrence-f2f8aff3f4a755acf81ffd3f8574e99f1b29ca95@code
+ x
+DTSTAMP:20261219T130039Z
+LAST-MODIFIED:20261219T130039Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270201T090000
+DTEND;TZID=Europe/Rome:20270201T110000
+SUMMARY:CLINICAL CENTER RESIDENCY II - APPELLO D'ESAME
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0178\nTeacher: FAMILIARI PIETRO\nExam type: AP
+ PELLO D'ESAME\nSource date: 01/02/2027\nBuilding: Policlinico\nRoom: 616
+ \nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/es
+ ami/\n\nEntries are NOT erased as days pass. Past entries remain in plac
+ e indefinitely for future audit. Corrections and cancellations retain ev
+ ent identity\; no rolling date cutoff is permitted for this or any futur
+ e station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-exam-occurrence-0ab4c063cfecffb736c65f80e1789ece1bf36a67@code
+ x
+DTSTAMP:20261219T130039Z
+LAST-MODIFIED:20261219T130039Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270202T090000
+DTEND;TZID=Europe/Rome:20270202T110000
+SUMMARY:PUBLIC HEALTH RESIDENCY - APPELLO D'ESAME
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0186\nTeacher: OLIVA ANTONIO\nExam type: APPEL
+ LO D'ESAME\nSource date: 02/02/2027\nBuilding: Policlinico\nRoom: 616\nD
+ uration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami
+ /\n\nEntries are NOT erased as days pass. Past entries remain in place i
+ ndefinitely for future audit. Corrections and cancellations retain event
+  identity\; no rolling date cutoff is permitted for this or any future s
+ tation.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-exam-occurrence-0f060567133e76c9725703e8122fd2d55c2cabc7@code
+ x
+DTSTAMP:20261219T130039Z
+LAST-MODIFIED:20261219T130039Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270203T090000
+DTEND;TZID=Europe/Rome:20270203T110000
+SUMMARY:FROM CLINICAL TO MOLECULAR BIOLOGY II - APPELLO D'ESAME
+LOCATION:Giovanni XXIII - 2
+DESCRIPTION:Course code: ML5202\nTeacher: DELLO RUSSO CINZIA\nExam type: 
+ APPELLO D'ESAME\nSource date: 03/02/2027\nBuilding: Giovanni XXIII\nRoom
+ : 2\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps
+ /esami/\n\nEntries are NOT erased as days pass. Past entries remain in p
+ lace indefinitely for future audit. Corrections and cancellations retain
+  event identity\; no rolling date cutoff is permitted for this or any fu
+ ture station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-exam-occurrence-930345268f3933f60c41b33d3af274619934f2c9@code
+ x
+DTSTAMP:20261219T130039Z
+LAST-MODIFIED:20261219T130039Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270205T090000
+DTEND;TZID=Europe/Rome:20270205T110000
+SUMMARY:SURGERY RESIDENCY I - APPELLO D'ESAME
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0297\nTeacher: MORO ALESSANDRO\nExam type: APP
+ ELLO D'ESAME\nSource date: 05/02/2027\nBuilding: Policlinico\nRoom: 616\
+ nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esa
+ mi/\n\nEntries are NOT erased as days pass. Past entries remain in place
+  indefinitely for future audit. Corrections and cancellations retain eve
+ nt identity\; no rolling date cutoff is permitted for this or any future
+  station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-exam-occurrence-bba1c0b03e1395f10ad228ab85e362f512f88f2c@code
+ x
+DTSTAMP:20261219T130039Z
+LAST-MODIFIED:20261219T130039Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270209T090000
+DTEND;TZID=Europe/Rome:20270209T110000
+SUMMARY:SURGERY RESIDENCY II - APPELLO D'ESAME
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0212\nTeacher: MARGARITORA STEFANO\nExam type:
+  APPELLO D'ESAME\nSource date: 09/02/2027\nBuilding: Policlinico\nRoom: 
+ 616\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps
+ /esami/\n\nEntries are NOT erased as days pass. Past entries remain in p
+ lace indefinitely for future audit. Corrections and cancellations retain
+  event identity\; no rolling date cutoff is permitted for this or any fu
+ ture station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-exam-occurrence-6c0293aff77547da4e0392d7b1a2aa6035da600e@code
+ x
+DTSTAMP:20261219T130039Z
+LAST-MODIFIED:20261219T130039Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270212T090000
+DTEND;TZID=Europe/Rome:20270212T110000
+SUMMARY:MEDICINE RESIDENCY II - APPELLO D'ESAME
+LOCATION:Giovanni XXIII - 2
+DESCRIPTION:Course code: ML0194\nTeacher: LANZA GAETANO ANTONIO\nExam typ
+ e: APPELLO D'ESAME\nSource date: 12/02/2027\nBuilding: Giovanni XXIII\nR
+ oom: 2\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2
+ /ps/esami/\n\nEntries are NOT erased as days pass. Past entries remain i
+ n place indefinitely for future audit. Corrections and cancellations ret
+ ain event identity\; no rolling date cutoff is permitted for this or any
+  future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-exam-occurrence-70408151af993211f689ffd3f3a19ef0791cc395@code
+ x
+DTSTAMP:20261219T130039Z
+LAST-MODIFIED:20261219T130039Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270222T090000
+DTEND;TZID=Europe/Rome:20270222T110000
+SUMMARY:SURGERY RESIDENCY I - APPELLO D'ESAME
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0297\nTeacher: MORO ALESSANDRO\nExam type: APP
+ ELLO D'ESAME\nSource date: 22/02/2027\nBuilding: Policlinico\nRoom: 616\
+ nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esa
+ mi/\n\nEntries are NOT erased as days pass. Past entries remain in place
+  indefinitely for future audit. Corrections and cancellations retain eve
+ nt identity\; no rolling date cutoff is permitted for this or any future
+  station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-exam-occurrence-7500d278dd435cbb15e22f2e4a153ba85f33f588@code
+ x
+DTSTAMP:20261219T130039Z
+LAST-MODIFIED:20261219T130039Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270223T090000
+DTEND;TZID=Europe/Rome:20270223T110000
+SUMMARY:CLINICAL CENTER RESIDENCY II - APPELLO D'ESAME
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0178\nTeacher: FAMILIARI PIETRO\nExam type: AP
+ PELLO D'ESAME\nSource date: 23/02/2027\nBuilding: Policlinico\nRoom: 616
+ \nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/es
+ ami/\n\nEntries are NOT erased as days pass. Past entries remain in plac
+ e indefinitely for future audit. Corrections and cancellations retain ev
+ ent identity\; no rolling date cutoff is permitted for this or any futur
+ e station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-exam-occurrence-711712220aa0e83dd9b24aab9f0dc5cd937f0b08@code
+ x
+DTSTAMP:20261219T130039Z
+LAST-MODIFIED:20261219T130039Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270223T140000
+DTEND;TZID=Europe/Rome:20270223T160000
+SUMMARY:PUBLIC HEALTH RESIDENCY - APPELLO D'ESAME
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0186\nTeacher: OLIVA ANTONIO\nExam type: APPEL
+ LO D'ESAME\nSource date: 23/02/2027\nBuilding: Policlinico\nRoom: 616\nD
+ uration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami
+ /\n\nEntries are NOT erased as days pass. Past entries remain in place i
+ ndefinitely for future audit. Corrections and cancellations retain event
+  identity\; no rolling date cutoff is permitted for this or any future s
+ tation.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-exam-occurrence-ecb7bdf5eff5d10a7d2c64945ef23f44addcdd06@code
+ x
+DTSTAMP:20261219T130039Z
+LAST-MODIFIED:20261219T130039Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270224T140000
+DTEND;TZID=Europe/Rome:20270224T160000
+SUMMARY:FROM CLINICAL TO MOLECULAR BIOLOGY II - APPELLO D'ESAME
+LOCATION:Giovanni XXIII - 2
+DESCRIPTION:Course code: ML5202\nTeacher: DELLO RUSSO CINZIA\nExam type: 
+ APPELLO D'ESAME\nSource date: 24/02/2027\nBuilding: Giovanni XXIII\nRoom
+ : 2\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps
+ /esami/\n\nEntries are NOT erased as days pass. Past entries remain in p
+ lace indefinitely for future audit. Corrections and cancellations retain
+  event identity\; no rolling date cutoff is permitted for this or any fu
+ ture station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-exam-occurrence-5a94876a3a1443aab146b5894c7c9c71fe4f79fc@code
+ x
+DTSTAMP:20261219T130039Z
+LAST-MODIFIED:20261219T130039Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270226T090000
+DTEND;TZID=Europe/Rome:20270226T110000
+SUMMARY:SURGERY RESIDENCY II - APPELLO D'ESAME
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0212\nTeacher: MARGARITORA STEFANO\nExam type:
+  APPELLO D'ESAME\nSource date: 26/02/2027\nBuilding: Policlinico\nRoom: 
+ 616\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps
+ /esami/\n\nEntries are NOT erased as days pass. Past entries remain in p
+ lace indefinitely for future audit. Corrections and cancellations retain
+  event identity\; no rolling date cutoff is permitted for this or any fu
+ ture station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

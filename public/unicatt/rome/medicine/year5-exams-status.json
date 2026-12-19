@@ -1,0 +1,283 @@
+{
+  "feed_id": "year5-exams",
+  "calendar_name": "UCSC Rome Medicine Year 5 Exams",
+  "generated_at_utc": "2026-12-19T13:00:39+00:00",
+  "last_successful_fetch_at_utc": "2026-12-19T13:00:39+00:00",
+  "last_publication_at_utc": "2026-12-19T13:00:39+00:00",
+  "freshness_lease": {
+    "max_age_seconds": 2700,
+    "issued_at_utc": "2026-12-19T13:00:39+00:00",
+    "expires_at_utc": "2026-12-19T13:45:39+00:00"
+  },
+  "generated_age_seconds": 0,
+  "event_count": 12,
+  "cancelled_count": 0,
+  "tentative_count": 0,
+  "source_counts": {
+    "base_exams": 12
+  },
+  "source_payload": {
+    "codiceSede": "RM",
+    "annoAccademico": "2026",
+    "codiceFacolta": "75012",
+    "codiceCorsoDiLaurea": "0H0B",
+    "annoDiCorso": "5"
+  },
+  "source_urls": [
+    "https://secure.unicatt.it/didatticaweb2/ps/esami/"
+  ],
+  "source_snapshot_hash": "a37484a4fc8d66c082fc47f54de560ce302f48cc7a346a036ef1bf60c0ccd4eb",
+  "last_published_source_snapshot_hash": "a37484a4fc8d66c082fc47f54de560ce302f48cc7a346a036ef1bf60c0ccd4eb",
+  "content_hash": "6893808d580003b1766a4a645c89f933352312d0eca2066abc1b7c409c2573a7",
+  "publication_mode": "github-pages-static",
+  "dynamic_refresh": "GitHub Actions poller; no Vercel Blob dependency",
+  "health": "healthy",
+  "healthy": true,
+  "stale": false,
+  "consecutive_failures": 0,
+  "last_error": null,
+  "alerts": [],
+  "retention_policy": "Entries are NOT erased as days pass. Past entries remain in place indefinitely for future audit. Corrections and cancellations retain event identity; no rolling date cutoff is permitted for this or any future station.",
+  "events": [
+    {
+      "uid": "unicatt-exam-occurrence-8f2aa59ba027294ff6fa9875bd292895ed2fc5f0@codex",
+      "summary": "MEDICINE RESIDENCY II - APPELLO D'ESAME",
+      "start": "2027-01-26T11:00:00+01:00",
+      "end": "2027-01-26T13:00:00+01:00",
+      "location": "Giovanni XXIII - 2",
+      "description": "Course code: ML0194\nTeacher: LANZA GAETANO ANTONIO\nExam type: APPELLO D'ESAME\nSource date: 26/01/2027\nBuilding: Giovanni XXIII\nRoom: 2\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
+      "status": null,
+      "source_kind": "exam",
+      "source_record_id": "122314730",
+      "source_date": "26/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0194",
+        "codiceCorsoIntegrato": null,
+        "idEsame": 121103484,
+        "examType": "APPELLO D'ESAME"
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-19T13:00:39+00:00"
+    },
+    {
+      "uid": "unicatt-exam-occurrence-f2f8aff3f4a755acf81ffd3f8574e99f1b29ca95@codex",
+      "summary": "CLINICAL CENTER RESIDENCY II - APPELLO D'ESAME",
+      "start": "2027-02-01T09:00:00+01:00",
+      "end": "2027-02-01T11:00:00+01:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0178\nTeacher: FAMILIARI PIETRO\nExam type: APPELLO D'ESAME\nSource date: 01/02/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
+      "status": null,
+      "source_kind": "exam",
+      "source_record_id": "122314950",
+      "source_date": "01/02/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0178",
+        "codiceCorsoIntegrato": null,
+        "idEsame": 121103447,
+        "examType": "APPELLO D'ESAME"
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-19T13:00:39+00:00"
+    },
+    {
+      "uid": "unicatt-exam-occurrence-0ab4c063cfecffb736c65f80e1789ece1bf36a67@codex",
+      "summary": "PUBLIC HEALTH RESIDENCY - APPELLO D'ESAME",
+      "start": "2027-02-02T09:00:00+01:00",
+      "end": "2027-02-02T11:00:00+01:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0186\nTeacher: OLIVA ANTONIO\nExam type: APPELLO D'ESAME\nSource date: 02/02/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
+      "status": null,
+      "source_kind": "exam",
+      "source_record_id": "122314876",
+      "source_date": "02/02/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0186",
+        "codiceCorsoIntegrato": null,
+        "idEsame": 121103452,
+        "examType": "APPELLO D'ESAME"
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-19T13:00:39+00:00"
+    },
+    {
+      "uid": "unicatt-exam-occurrence-0f060567133e76c9725703e8122fd2d55c2cabc7@codex",
+      "summary": "FROM CLINICAL TO MOLECULAR BIOLOGY II - APPELLO D'ESAME",
+      "start": "2027-02-03T09:00:00+01:00",
+      "end": "2027-02-03T11:00:00+01:00",
+      "location": "Giovanni XXIII - 2",
+      "description": "Course code: ML5202\nTeacher: DELLO RUSSO CINZIA\nExam type: APPELLO D'ESAME\nSource date: 03/02/2027\nBuilding: Giovanni XXIII\nRoom: 2\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
+      "status": null,
+      "source_kind": "exam",
+      "source_record_id": "122314923",
+      "source_date": "03/02/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML5202",
+        "codiceCorsoIntegrato": null,
+        "idEsame": 121103469,
+        "examType": "APPELLO D'ESAME"
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-19T13:00:39+00:00"
+    },
+    {
+      "uid": "unicatt-exam-occurrence-930345268f3933f60c41b33d3af274619934f2c9@codex",
+      "summary": "SURGERY RESIDENCY I - APPELLO D'ESAME",
+      "start": "2027-02-05T09:00:00+01:00",
+      "end": "2027-02-05T11:00:00+01:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0297\nTeacher: MORO ALESSANDRO\nExam type: APPELLO D'ESAME\nSource date: 05/02/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
+      "status": null,
+      "source_kind": "exam",
+      "source_record_id": "122314911",
+      "source_date": "05/02/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0297",
+        "codiceCorsoIntegrato": null,
+        "idEsame": 121103463,
+        "examType": "APPELLO D'ESAME"
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-19T13:00:39+00:00"
+    },
+    {
+      "uid": "unicatt-exam-occurrence-bba1c0b03e1395f10ad228ab85e362f512f88f2c@codex",
+      "summary": "SURGERY RESIDENCY II - APPELLO D'ESAME",
+      "start": "2027-02-09T09:00:00+01:00",
+      "end": "2027-02-09T11:00:00+01:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0212\nTeacher: MARGARITORA STEFANO\nExam type: APPELLO D'ESAME\nSource date: 09/02/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
+      "status": null,
+      "source_kind": "exam",
+      "source_record_id": "122314782",
+      "source_date": "09/02/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0212",
+        "codiceCorsoIntegrato": null,
+        "idEsame": 121103457,
+        "examType": "APPELLO D'ESAME"
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-19T13:00:39+00:00"
+    },
+    {
+      "uid": "unicatt-exam-occurrence-6c0293aff77547da4e0392d7b1a2aa6035da600e@codex",
+      "summary": "MEDICINE RESIDENCY II - APPELLO D'ESAME",
+      "start": "2027-02-12T09:00:00+01:00",
+      "end": "2027-02-12T11:00:00+01:00",
+      "location": "Giovanni XXIII - 2",
+      "description": "Course code: ML0194\nTeacher: LANZA GAETANO ANTONIO\nExam type: APPELLO D'ESAME\nSource date: 12/02/2027\nBuilding: Giovanni XXIII\nRoom: 2\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
+      "status": null,
+      "source_kind": "exam",
+      "source_record_id": "122314733",
+      "source_date": "12/02/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0194",
+        "codiceCorsoIntegrato": null,
+        "idEsame": 121103484,
+        "examType": "APPELLO D'ESAME"
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-19T13:00:39+00:00"
+    },
+    {
+      "uid": "unicatt-exam-occurrence-70408151af993211f689ffd3f3a19ef0791cc395@codex",
+      "summary": "SURGERY RESIDENCY I - APPELLO D'ESAME",
+      "start": "2027-02-22T09:00:00+01:00",
+      "end": "2027-02-22T11:00:00+01:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0297\nTeacher: MORO ALESSANDRO\nExam type: APPELLO D'ESAME\nSource date: 22/02/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
+      "status": null,
+      "source_kind": "exam",
+      "source_record_id": "122314914",
+      "source_date": "22/02/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0297",
+        "codiceCorsoIntegrato": null,
+        "idEsame": 121103463,
+        "examType": "APPELLO D'ESAME"
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-19T13:00:39+00:00"
+    },
+    {
+      "uid": "unicatt-exam-occurrence-7500d278dd435cbb15e22f2e4a153ba85f33f588@codex",
+      "summary": "CLINICAL CENTER RESIDENCY II - APPELLO D'ESAME",
+      "start": "2027-02-23T09:00:00+01:00",
+      "end": "2027-02-23T11:00:00+01:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0178\nTeacher: FAMILIARI PIETRO\nExam type: APPELLO D'ESAME\nSource date: 23/02/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
+      "status": null,
+      "source_kind": "exam",
+      "source_record_id": "122314954",
+      "source_date": "23/02/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0178",
+        "codiceCorsoIntegrato": null,
+        "idEsame": 121103447,
+        "examType": "APPELLO D'ESAME"
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-19T13:00:39+00:00"
+    },
+    {
+      "uid": "unicatt-exam-occurrence-711712220aa0e83dd9b24aab9f0dc5cd937f0b08@codex",
+      "summary": "PUBLIC HEALTH RESIDENCY - APPELLO D'ESAME",
+      "start": "2027-02-23T14:00:00+01:00",
+      "end": "2027-02-23T16:00:00+01:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0186\nTeacher: OLIVA ANTONIO\nExam type: APPELLO D'ESAME\nSource date: 23/02/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
+      "status": null,
+      "source_kind": "exam",
+      "source_record_id": "122314879",
+      "source_date": "23/02/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0186",
+        "codiceCorsoIntegrato": null,
+        "idEsame": 121103452,
+        "examType": "APPELLO D'ESAME"
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-19T13:00:39+00:00"
+    },
+    {
+      "uid": "unicatt-exam-occurrence-ecb7bdf5eff5d10a7d2c64945ef23f44addcdd06@codex",
+      "summary": "FROM CLINICAL TO MOLECULAR BIOLOGY II - APPELLO D'ESAME",
+      "start": "2027-02-24T14:00:00+01:00",
+      "end": "2027-02-24T16:00:00+01:00",
+      "location": "Giovanni XXIII - 2",
+      "description": "Course code: ML5202\nTeacher: DELLO RUSSO CINZIA\nExam type: APPELLO D'ESAME\nSource date: 24/02/2027\nBuilding: Giovanni XXIII\nRoom: 2\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
+      "status": null,
+      "source_kind": "exam",
+      "source_record_id": "122314926",
+      "source_date": "24/02/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML5202",
+        "codiceCorsoIntegrato": null,
+        "idEsame": 121103469,
+        "examType": "APPELLO D'ESAME"
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-19T13:00:39+00:00"
+    },
+    {
+      "uid": "unicatt-exam-occurrence-5a94876a3a1443aab146b5894c7c9c71fe4f79fc@codex",
+      "summary": "SURGERY RESIDENCY II - APPELLO D'ESAME",
+      "start": "2027-02-26T09:00:00+01:00",
+      "end": "2027-02-26T11:00:00+01:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0212\nTeacher: MARGARITORA STEFANO\nExam type: APPELLO D'ESAME\nSource date: 26/02/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
+      "status": null,
+      "source_kind": "exam",
+      "source_record_id": "122314789",
+      "source_date": "26/02/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0212",
+        "codiceCorsoIntegrato": null,
+        "idEsame": 121103457,
+        "examType": "APPELLO D'ESAME"
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-19T13:00:39+00:00"
+    }
+  ]
+}

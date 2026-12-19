@@ -1,0 +1,283 @@
+{
+  "feed_id": "year4-exams",
+  "calendar_name": "UCSC Rome Medicine Year 4 Exams",
+  "generated_at_utc": "2026-12-19T13:00:38+00:00",
+  "last_successful_fetch_at_utc": "2026-12-19T13:00:38+00:00",
+  "last_publication_at_utc": "2026-12-19T13:00:38+00:00",
+  "freshness_lease": {
+    "max_age_seconds": 2700,
+    "issued_at_utc": "2026-12-19T13:00:38+00:00",
+    "expires_at_utc": "2026-12-19T13:45:38+00:00"
+  },
+  "generated_age_seconds": 0,
+  "event_count": 12,
+  "cancelled_count": 0,
+  "tentative_count": 0,
+  "source_counts": {
+    "base_exams": 12
+  },
+  "source_payload": {
+    "codiceSede": "RM",
+    "annoAccademico": "2026",
+    "codiceFacolta": "75012",
+    "codiceCorsoDiLaurea": "0H0B",
+    "annoDiCorso": "4"
+  },
+  "source_urls": [
+    "https://secure.unicatt.it/didatticaweb2/ps/esami/"
+  ],
+  "source_snapshot_hash": "68eac1a83f6e2fadbc5c4ba81000749e0b1a109e62b9b923c04de5b96808dc1f",
+  "last_published_source_snapshot_hash": "68eac1a83f6e2fadbc5c4ba81000749e0b1a109e62b9b923c04de5b96808dc1f",
+  "content_hash": "537b912bb98bfe04c8a460cb84e8c3e46b9ca6f653c69701129d0d29d1c6cdbe",
+  "publication_mode": "github-pages-static",
+  "dynamic_refresh": "GitHub Actions poller; no Vercel Blob dependency",
+  "health": "healthy",
+  "healthy": true,
+  "stale": false,
+  "consecutive_failures": 0,
+  "last_error": null,
+  "alerts": [],
+  "retention_policy": "Entries are NOT erased as days pass. Past entries remain in place indefinitely for future audit. Corrections and cancellations retain event identity; no rolling date cutoff is permitted for this or any future station.",
+  "events": [
+    {
+      "uid": "unicatt-exam-occurrence-ec8b87122faab8df6f694faf0b64c4c12797f91d@codex",
+      "summary": "THEOLOGY (SEMINARIAL COURSE) - APPELLO D'ESAME",
+      "start": "2027-01-25T09:00:00+01:00",
+      "end": "2027-01-25T11:00:00+01:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: ML4501\nTeacher: IODICE FABIO\nExam type: APPELLO D'ESAME\nSource date: 25/01/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
+      "status": null,
+      "source_kind": "exam",
+      "source_record_id": "122316828",
+      "source_date": "25/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML4501",
+        "codiceCorsoIntegrato": null,
+        "idEsame": 121102905,
+        "examType": "APPELLO D'ESAME"
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-19T13:00:38+00:00"
+    },
+    {
+      "uid": "unicatt-exam-occurrence-8187d25eeb37f778ab3a288c9cb526c456bc9e95@codex",
+      "summary": "MEDICINE RESIDENCY I - APPELLO D'ESAME",
+      "start": "2027-01-26T09:00:00+01:00",
+      "end": "2027-01-26T12:00:00+01:00",
+      "location": "Policlinico - 615",
+      "description": "Course code: ML0146\nTeacher: GIACCARI ANDREA\nExam type: APPELLO D'ESAME\nSource date: 26/01/2027\nBuilding: Policlinico\nRoom: 615\nDuration: 03:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
+      "status": null,
+      "source_kind": "exam",
+      "source_record_id": "122316154",
+      "source_date": "26/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0146",
+        "codiceCorsoIntegrato": null,
+        "idEsame": 121102872,
+        "examType": "APPELLO D'ESAME"
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-19T13:00:38+00:00"
+    },
+    {
+      "uid": "unicatt-exam-occurrence-fd19f4bf9ce82d776e51e7b301a45e409976638a@codex",
+      "summary": "FROM CLINICAL TO MOLECULAR BIOLOGY I - APPELLO D'ESAME",
+      "start": "2027-01-27T09:00:00+01:00",
+      "end": "2027-01-27T11:00:00+01:00",
+      "location": "Giovanni XXIII - 2",
+      "description": "Course code: ML0171\nTeacher: RIA FRANCESCO\nExam type: APPELLO D'ESAME\nSource date: 27/01/2027\nBuilding: Giovanni XXIII\nRoom: 2\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
+      "status": null,
+      "source_kind": "exam",
+      "source_record_id": "122316092",
+      "source_date": "27/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0171",
+        "codiceCorsoIntegrato": null,
+        "idEsame": 121102868,
+        "examType": "APPELLO D'ESAME"
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-19T13:00:38+00:00"
+    },
+    {
+      "uid": "unicatt-exam-occurrence-afdef9d50e2079a2010858d0c7e423a699a1b925@codex",
+      "summary": "MATERNAL AND CHILD HEALTH RESIDENCY - APPELLO D'ESAME",
+      "start": "2027-02-01T09:00:00+01:00",
+      "end": "2027-02-01T12:00:00+01:00",
+      "location": "Giovanni XXIII - Laboratorio linguistico",
+      "description": "Course code: ML0153\nTeacher: D'ALESSIO ALESSIO\nExam type: APPELLO D'ESAME\nSource date: 01/02/2027\nBuilding: Giovanni XXIII\nRoom: Laboratorio linguistico\nDuration: 03:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
+      "status": null,
+      "source_kind": "exam",
+      "source_record_id": "122316817",
+      "source_date": "01/02/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0153",
+        "codiceCorsoIntegrato": null,
+        "idEsame": 121102885,
+        "examType": "APPELLO D'ESAME"
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-19T13:00:38+00:00"
+    },
+    {
+      "uid": "unicatt-exam-occurrence-98ddf6f1d26c123bf1a22d4db2f7994cbe9ed9b8@codex",
+      "summary": "CLINICAL CENTER RESIDENCY I - APPELLO D'ESAME",
+      "start": "2027-02-02T09:00:00+01:00",
+      "end": "2027-02-02T12:00:00+01:00",
+      "location": "Policlinico - 615",
+      "description": "Course code: ML0135\nTeacher: RAFFAELLI MARCO\nExam type: APPELLO D'ESAME\nSource date: 02/02/2027\nBuilding: Policlinico\nRoom: 615\nDuration: 03:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
+      "status": null,
+      "source_kind": "exam",
+      "source_record_id": "122315920",
+      "source_date": "02/02/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0135",
+        "codiceCorsoIntegrato": null,
+        "idEsame": 121102864,
+        "examType": "APPELLO D'ESAME"
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-19T13:00:38+00:00"
+    },
+    {
+      "uid": "unicatt-exam-occurrence-bf572b3a26e3de985e16e218abe134ac20590c9b@codex",
+      "summary": "CLINICAL NEUROSCIENCES - APPELLO D'ESAME",
+      "start": "2027-02-05T09:00:00+01:00",
+      "end": "2027-02-05T13:00:00+01:00",
+      "location": "Policlinico - 615",
+      "description": "Course code: ML0162\nTeacher: SERVIDEI SERENELLA\nExam type: APPELLO D'ESAME\nSource date: 05/02/2027\nBuilding: Policlinico\nRoom: 615\nDuration: 04:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
+      "status": null,
+      "source_kind": "exam",
+      "source_record_id": "122316769",
+      "source_date": "05/02/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0162",
+        "codiceCorsoIntegrato": null,
+        "idEsame": 121102896,
+        "examType": "APPELLO D'ESAME"
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-19T13:00:38+00:00"
+    },
+    {
+      "uid": "unicatt-exam-occurrence-ef3fbf4b0d83e6c02e095fdcb5499c4fb6743ac8@codex",
+      "summary": "CLINICAL CENTER RESIDENCY I - APPELLO D'ESAME",
+      "start": "2027-02-18T09:00:00+01:00",
+      "end": "2027-02-18T12:00:00+01:00",
+      "location": "Policlinico - 615",
+      "description": "Course code: ML0135\nTeacher: RAFFAELLI MARCO\nExam type: APPELLO D'ESAME\nSource date: 18/02/2027\nBuilding: Policlinico\nRoom: 615\nDuration: 03:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
+      "status": null,
+      "source_kind": "exam",
+      "source_record_id": "122315927",
+      "source_date": "18/02/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0135",
+        "codiceCorsoIntegrato": null,
+        "idEsame": 121102864,
+        "examType": "APPELLO D'ESAME"
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-19T13:00:38+00:00"
+    },
+    {
+      "uid": "unicatt-exam-occurrence-6de9f52b7543284c83a9484365ff315428cc65cc@codex",
+      "summary": "THEOLOGY (SEMINARIAL COURSE) - APPELLO D'ESAME",
+      "start": "2027-02-18T09:00:00+01:00",
+      "end": "2027-02-18T11:00:00+01:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: ML4501\nTeacher: IODICE FABIO\nExam type: APPELLO D'ESAME\nSource date: 18/02/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
+      "status": null,
+      "source_kind": "exam",
+      "source_record_id": "122316831",
+      "source_date": "18/02/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML4501",
+        "codiceCorsoIntegrato": null,
+        "idEsame": 121102905,
+        "examType": "APPELLO D'ESAME"
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-19T13:00:38+00:00"
+    },
+    {
+      "uid": "unicatt-exam-occurrence-9b6b7971291614e96778fed4b025a53ca4cd83c8@codex",
+      "summary": "MEDICINE RESIDENCY I - APPELLO D'ESAME",
+      "start": "2027-02-19T09:00:00+01:00",
+      "end": "2027-02-19T12:00:00+01:00",
+      "location": "Policlinico - 615",
+      "description": "Course code: ML0146\nTeacher: GIACCARI ANDREA\nExam type: APPELLO D'ESAME\nSource date: 19/02/2027\nBuilding: Policlinico\nRoom: 615\nDuration: 03:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
+      "status": null,
+      "source_kind": "exam",
+      "source_record_id": "122316157",
+      "source_date": "19/02/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0146",
+        "codiceCorsoIntegrato": null,
+        "idEsame": 121102872,
+        "examType": "APPELLO D'ESAME"
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-19T13:00:38+00:00"
+    },
+    {
+      "uid": "unicatt-exam-occurrence-8ca05c2baa190b1c7f752a07909b714022ef7a85@codex",
+      "summary": "CLINICAL NEUROSCIENCES - APPELLO D'ESAME",
+      "start": "2027-02-22T09:00:00+01:00",
+      "end": "2027-02-22T13:00:00+01:00",
+      "location": "Policlinico - 615",
+      "description": "Course code: ML0162\nTeacher: SERVIDEI SERENELLA\nExam type: APPELLO D'ESAME\nSource date: 22/02/2027\nBuilding: Policlinico\nRoom: 615\nDuration: 04:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
+      "status": null,
+      "source_kind": "exam",
+      "source_record_id": "122316773",
+      "source_date": "22/02/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0162",
+        "codiceCorsoIntegrato": null,
+        "idEsame": 121102896,
+        "examType": "APPELLO D'ESAME"
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-19T13:00:38+00:00"
+    },
+    {
+      "uid": "unicatt-exam-occurrence-b05c7091c7c9e36ce0975a324218fc082497de4a@codex",
+      "summary": "FROM CLINICAL TO MOLECULAR BIOLOGY I - APPELLO D'ESAME",
+      "start": "2027-02-24T11:00:00+01:00",
+      "end": "2027-02-24T13:00:00+01:00",
+      "location": "Giovanni XXIII - Laboratorio linguistico",
+      "description": "Course code: ML0171\nTeacher: RIA FRANCESCO\nExam type: APPELLO D'ESAME\nSource date: 24/02/2027\nBuilding: Giovanni XXIII\nRoom: Laboratorio linguistico\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
+      "status": null,
+      "source_kind": "exam",
+      "source_record_id": "122317504",
+      "source_date": "24/02/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0171",
+        "codiceCorsoIntegrato": null,
+        "idEsame": 121102868,
+        "examType": "APPELLO D'ESAME"
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-19T13:00:38+00:00"
+    },
+    {
+      "uid": "unicatt-exam-occurrence-8d86b909d1bfd7fcb8e691472c97a87531f277b9@codex",
+      "summary": "MATERNAL AND CHILD HEALTH RESIDENCY - APPELLO D'ESAME",
+      "start": "2027-02-25T11:00:00+01:00",
+      "end": "2027-02-25T13:00:00+01:00",
+      "location": "Giovanni XXIII - Laboratorio linguistico",
+      "description": "Course code: ML0153\nTeacher: D'ALESSIO ALESSIO\nExam type: APPELLO D'ESAME\nSource date: 25/02/2027\nBuilding: Giovanni XXIII\nRoom: Laboratorio linguistico\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
+      "status": null,
+      "source_kind": "exam",
+      "source_record_id": "122316820",
+      "source_date": "25/02/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0153",
+        "codiceCorsoIntegrato": null,
+        "idEsame": 121102885,
+        "examType": "APPELLO D'ESAME"
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-19T13:00:38+00:00"
+    }
+  ]
+}

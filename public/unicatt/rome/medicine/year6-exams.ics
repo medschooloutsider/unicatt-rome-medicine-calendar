@@ -1,0 +1,152 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Codex Automation//UCSC Unicatt Calendar Broadcast//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UCSC Rome Medicine Year 6 Exams
+X-WR-CALDESC:2024-2030 cohort\; academic year 2026-2027. Official publish
+ ed timetable\; empty means no dates currently published\, not no lessons
+  or exams. Entries are NOT erased as days pass. Past entries remain in p
+ lace indefinitely for future audit. Corrections and cancellations retain
+  event identity\; no rolling date cutoff is permitted for this or any fu
+ ture station.
+X-WR-TIMEZONE:Europe/Rome
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+X-LIC-LOCATION:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:unicatt-exam-occurrence-433ae72452c86c62884822a9b42363add30f30d6@code
+ x
+DTSTAMP:20261219T130040Z
+LAST-MODIFIED:20261219T130039Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270208T090000
+DTEND;TZID=Europe/Rome:20270208T110000
+SUMMARY:HOSPITAL RESIDENCY - FINAL TRAINING - APPELLO D'ESAME
+LOCATION:Policlinico - 994
+DESCRIPTION:Course code: ML0282\nTeacher: GAMBASSI GIOVANNI\nExam type: A
+ PPELLO D'ESAME\nSource date: 08/02/2027\nBuilding: Policlinico\nRoom: 99
+ 4\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/e
+ sami/\n\nEntries are NOT erased as days pass. Past entries remain in pla
+ ce indefinitely for future audit. Corrections and cancellations retain e
+ vent identity\; no rolling date cutoff is permitted for this or any futu
+ re station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-exam-occurrence-7ec8ecbe5196397d7fcd49bcf5e55970dbe51d1b@code
+ x
+DTSTAMP:20261219T130040Z
+LAST-MODIFIED:20261219T130039Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270212T090000
+DTEND;TZID=Europe/Rome:20270212T110000
+SUMMARY:HEALTH CENTER RESIDENCY - FINAL TRAINING - APPELLO D'ESAME
+LOCATION:Policlinico - 994
+DESCRIPTION:Course code: ML0269\nTeacher: PACELLI FABIO\nExam type: APPEL
+ LO D'ESAME\nSource date: 12/02/2027\nBuilding: Policlinico\nRoom: 994\nD
+ uration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami
+ /\n\nEntries are NOT erased as days pass. Past entries remain in place i
+ ndefinitely for future audit. Corrections and cancellations retain event
+  identity\; no rolling date cutoff is permitted for this or any future s
+ tation.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-exam-occurrence-0a07dd133339c15bf984c5acab79ec56bc749b49@code
+ x
+DTSTAMP:20261219T130040Z
+LAST-MODIFIED:20261219T130039Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270215T090000
+DTEND;TZID=Europe/Rome:20270215T110000
+SUMMARY:FROM CLINICAL TO MOLECULAR BIOLOGY III - APPELLO D'ESAME
+LOCATION:Policlinico - 994
+DESCRIPTION:Course code: ML0276\nTeacher: MANCUSO CESARE\nExam type: APPE
+ LLO D'ESAME\nSource date: 15/02/2027\nBuilding: Policlinico\nRoom: 994\n
+ Duration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esam
+ i/\n\nEntries are NOT erased as days pass. Past entries remain in place 
+ indefinitely for future audit. Corrections and cancellations retain even
+ t identity\; no rolling date cutoff is permitted for this or any future 
+ station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-exam-occurrence-e5468c47a778a29a49816516b0751651a650f1a9@code
+ x
+DTSTAMP:20261219T130040Z
+LAST-MODIFIED:20261219T130039Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270222T090000
+DTEND;TZID=Europe/Rome:20270222T110000
+SUMMARY:HOSPITAL RESIDENCY - FINAL TRAINING - APPELLO D'ESAME
+LOCATION:Policlinico - 994
+DESCRIPTION:Course code: ML0282\nTeacher: GAMBASSI GIOVANNI\nExam type: A
+ PPELLO D'ESAME\nSource date: 22/02/2027\nBuilding: Policlinico\nRoom: 99
+ 4\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/e
+ sami/\n\nEntries are NOT erased as days pass. Past entries remain in pla
+ ce indefinitely for future audit. Corrections and cancellations retain e
+ vent identity\; no rolling date cutoff is permitted for this or any futu
+ re station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-exam-occurrence-1e8ee47a965e2110e81771649e52b6af07f0792e@code
+ x
+DTSTAMP:20261219T130040Z
+LAST-MODIFIED:20261219T130039Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270226T090000
+DTEND;TZID=Europe/Rome:20270226T110000
+SUMMARY:HEALTH CENTER RESIDENCY - FINAL TRAINING - APPELLO D'ESAME
+LOCATION:Policlinico - 994
+DESCRIPTION:Course code: ML0269\nTeacher: PACELLI FABIO\nExam type: APPEL
+ LO D'ESAME\nSource date: 26/02/2027\nBuilding: Policlinico\nRoom: 994\nD
+ uration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami
+ /\n\nEntries are NOT erased as days pass. Past entries remain in place i
+ ndefinitely for future audit. Corrections and cancellations retain event
+  identity\; no rolling date cutoff is permitted for this or any future s
+ tation.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-exam-occurrence-0f44aecb32476e3cfa5cd58784b34a55b472bef5@code
+ x
+DTSTAMP:20261219T130040Z
+LAST-MODIFIED:20261219T130039Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270301T090000
+DTEND;TZID=Europe/Rome:20270301T110000
+SUMMARY:FROM CLINICAL TO MOLECULAR BIOLOGY III - APPELLO D'ESAME
+LOCATION:Policlinico - 994
+DESCRIPTION:Course code: ML0276\nTeacher: MANCUSO CESARE\nExam type: APPE
+ LLO D'ESAME\nSource date: 01/03/2027\nBuilding: Policlinico\nRoom: 994\n
+ Duration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esam
+ i/\n\nEntries are NOT erased as days pass. Past entries remain in place 
+ indefinitely for future audit. Corrections and cancellations retain even
+ t identity\; no rolling date cutoff is permitted for this or any future 
+ station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
