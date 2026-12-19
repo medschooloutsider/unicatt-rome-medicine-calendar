@@ -153,6 +153,24 @@ class CalendarPipelineTests(unittest.TestCase):
         self.assertTrue(replace.called)
         self.assertEqual(path.read_bytes(), b"new\n")
 
+    def test_alert_receipt_prune_enforces_hard_cap_and_keeps_protected(self):
+      with tempfile.TemporaryDirectory() as directory:
+        alerts = Path(directory) / "alerts"
+        alerts.mkdir()
+        for index in range(105):
+          (alerts / f"2026-12-01T000000Z-year3-lessons-{index:016d}.json").write_text("{}")
+        for protected in ("latest.json", "incident-state.json", "telegram-delivery.json", "telegram-notifier-error.json"):
+          (alerts / protected).write_text("{}")
+        pruned = pipeline.prune_alert_receipts(alerts)
+        self.assertEqual(len(pruned), 5)
+        remaining = sorted(path.name for path in alerts.glob("*.json"))
+        self.assertEqual(len(remaining), 104)
+        for protected in ("latest.json", "incident-state.json", "telegram-delivery.json", "telegram-notifier-error.json"):
+          self.assertIn(protected, remaining)
+        self.assertIn("2026-12-01T000000Z-year3-lessons-0000000000000104.json", remaining)
+        self.assertNotIn("2026-12-01T000000Z-year3-lessons-0000000000000000.json", remaining)
+        self.assertEqual(pipeline.prune_alert_receipts(alerts), [])
+
     def test_success_publishes_primary_and_backup_with_matching_hashes(self):
       with tempfile.TemporaryDirectory() as directory:
         paths, result = run(Path(directory), [lesson("keep", "01/11/2026"), lesson("drop", "02/11/2026")])

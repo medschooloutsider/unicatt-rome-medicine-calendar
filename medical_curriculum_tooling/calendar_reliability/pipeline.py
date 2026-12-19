@@ -21,6 +21,7 @@ import hashlib
 import json
 import os
 import platform
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -51,6 +52,15 @@ STATE_DIRNAME = "state"
 PUBLIC_DIRNAME = "public"
 FEED_IDS = tuple(source.FEED_SPECS.keys())
 INCIDENT_STATE_FILENAME = "incident-state.json"
+# Hard cap on dated per-cycle alert receipts. The backstop writes one file
+# per alert per poll, which grew to ~940 files in under two months; user
+# notification is governed by incident coalescing + Telegram fingerprints,
+# so only the newest receipts are kept as local evidence. Protected files
+# (latest pointer, incident state, Telegram ledger/error) never count.
+ALERT_RECEIPT_MAX_FILES = 100
+ALERT_RECEIPT_PROTECTED = frozenset(
+    {"latest.json", INCIDENT_STATE_FILENAME, "telegram-delivery.json", "telegram-notifier-error.json"}
+)
 INCIDENT_ALERT_TYPES = {
     "transport_failure",
     "pipeline_failure",
@@ -1059,6 +1069,46 @@ def clear_incident_alerts(paths: PipelinePaths) -> list[str]:
     return sorted(keys)
 
 
+def _retire_alert_receipt(path: Path) -> None:
+    """Move an expired receipt to Trash on macOS; unlink elsewhere (CI).
+
+    On GitHub runners the deletion is committed, so history remains the
+    recovery path. On the Mac backstop the file lands in Trash, never a
+    hard delete on first pass.
+    """
+    if platform.system() == "Darwin":
+        trash_dir = Path.home() / ".Trash" / f"ucsc-calendar-alerts-prune-{utc_now().strftime('%Y%m%dT%H%M%S')}"
+        trash_dir.mkdir(parents=True, exist_ok=True)
+        destination = trash_dir / path.name
+        suffix = 1
+        while destination.exists():
+            suffix += 1
+            destination = trash_dir / f"{path.stem}-{suffix}{path.suffix}"
+        shutil.move(str(path), str(destination))  # hub may be cross-device from Trash
+    else:
+        path.unlink()
+
+
+def prune_alert_receipts(alerts_dir: Path, *, max_files: int = ALERT_RECEIPT_MAX_FILES) -> list[Path]:
+    """Enforce the dated-receipt hard cap; never raises into publication."""
+    try:
+        if not alerts_dir.is_dir():
+            return []
+        dated = sorted(
+            path
+            for path in alerts_dir.glob("*.json")
+            if path.name not in ALERT_RECEIPT_PROTECTED and path.name[:4].isdigit() and "T" in path.name[:12]
+        )
+        excess = dated[: max(0, len(dated) - max_files)] if len(dated) > max_files else []
+        pruned: list[Path] = []
+        for path in excess:
+            _retire_alert_receipt(path)
+            pruned.append(path)
+        return pruned
+    except Exception:  # noqa: BLE001 - retention must never break publication.
+        return []
+
+
 def record_alert(paths: PipelinePaths, feed_id: str, alert: dict[str, Any], now: datetime) -> None:
     timezone_id = source.FEED_SPECS.get(feed_id, source.FEED_SPECS.get("year2-lessons")).timezone_id
     incident_key = _incident_key(feed_id, alert)
@@ -1109,6 +1159,7 @@ def record_alert(paths: PipelinePaths, feed_id: str, alert: dict[str, Any], now:
             )
         except Exception:
             pass
+    prune_alert_receipts(paths.alerts)
 
 
 def _is_transport_failure(result: dict[str, Any]) -> bool:
