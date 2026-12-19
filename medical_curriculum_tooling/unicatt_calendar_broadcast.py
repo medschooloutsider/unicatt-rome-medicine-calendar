@@ -177,7 +177,7 @@ for _year in range(1, 7):
         f"Current Rome LM-41 timetable for academic year 2026-27; source course route {_course_code}. Empty means no dates currently published, not no teaching.",
         f"/unicatt/rome/medicine/{_id}.ics")
 
-for _year, _academic, _kind in ((3, "2026", "exams"),):
+for _year, _academic, _kind in ((3, "2026", "exams"), (4, "2026", "exams"), (5, "2026", "exams"), (6, "2026", "exams")):
     _id = f"year{_year}-{_kind}"
     FEED_SPECS[_id] = FeedSpec(_id, _kind, f"UCSC Rome Medicine Year {_year} {_kind.title()}",
         {"codiceSede": "RM", "annoAccademico": _academic, "codiceFacolta": "75012", "codiceCorsoDiLaurea": "0H0B", "annoDiCorso": str(_year)},
