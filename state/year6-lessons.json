@@ -1,0 +1,3189 @@
+{
+  "version": 1,
+  "feed_id": "year6-lessons",
+  "updated_at_utc": "2026-12-19T12:23:53+00:00",
+  "last_successful_fetch_at_utc": "2026-12-19T12:23:53+00:00",
+  "last_publication_at_utc": "2026-12-19T12:23:53+00:00",
+  "last_failed_at_utc": null,
+  "last_error": null,
+  "consecutive_failures": 0,
+  "health": "healthy",
+  "stale": false,
+  "source_snapshot_hash": "04287f65a1a45d6fa4fc056383c53efcae520cbeae6e711163d7b84848598984",
+  "last_published_source_snapshot_hash": "04287f65a1a45d6fa4fc056383c53efcae520cbeae6e711163d7b84848598984",
+  "published_ics_hash": "767e9a2a9ffa66d37d9b0159c29e10ed33bb184d5d334e061b732fd12a4be113",
+  "published_event_count": 44,
+  "published_events": [
+    {
+      "uid": "unicatt-lesson-occurrence-121908365@codex",
+      "summary": "CLINICAL MANAGEMENT II (HOSPITAL RESIDENCY - FINAL TRAINING)",
+      "start": "2027-01-08T14:15:00+01:00",
+      "end": "2027-01-08T15:45:00+01:00",
+      "location": "Policlinico - 994",
+      "description": "Course code: ML000119\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: GAMBASSI GIOVANNI\nSource date: 08/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121908365",
+      "source_date": "08/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML000119",
+        "codiceCorsoIntegrato": "ML0282",
+        "idLezione": 121274383,
+        "idCalendarioAula": 121908365,
+        "matchKey": [
+          "ML000119",
+          "08/01/2027",
+          "14:15",
+          "15:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:29+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121963034@codex",
+      "summary": "RADIODIAGNOSTICS AND RADIOTHERAPY (HOSPITAL RESIDENCY - FINAL TRAINING)",
+      "start": "2027-01-08T15:45:00+01:00",
+      "end": "2027-01-08T17:15:00+01:00",
+      "location": "Policlinico - 994",
+      "description": "Course code: ML0288\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: LARICI ANNA RITA\nSource date: 08/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121963034",
+      "source_date": "08/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0288",
+        "codiceCorsoIntegrato": "ML0282",
+        "idLezione": 121216333,
+        "idCalendarioAula": 121963034,
+        "matchKey": [
+          "ML0288",
+          "08/01/2027",
+          "15:45",
+          "17:15"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:29+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121963110@codex",
+      "summary": "GENERAL SURGERY VII (HOSPITAL RESIDENCY - FINAL TRAINING)",
+      "start": "2027-01-08T17:15:00+01:00",
+      "end": "2027-01-08T18:45:00+01:00",
+      "location": "Policlinico - 994",
+      "description": "Course code: ML0287\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: BIONDI ALBERTO\nSource date: 08/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121963110",
+      "source_date": "08/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0287",
+        "codiceCorsoIntegrato": "ML0282",
+        "idLezione": 121274377,
+        "idCalendarioAula": 121963110,
+        "matchKey": [
+          "ML0287",
+          "08/01/2027",
+          "17:15",
+          "18:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:29+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121899726@codex",
+      "summary": "CLINICAL MANAGEMENT I (HEALTH CENTER RESIDENCY - FINAL TRAINING)",
+      "start": "2027-01-11T14:15:00+01:00",
+      "end": "2027-01-11T15:45:00+01:00",
+      "location": "Policlinico - 994",
+      "description": "Course code: ML000118\nIntegrated course code: ML0269\nIntegrated course: HEALTH CENTER RESIDENCY - FINAL TRAINING\nTeacher: GAMBASSI GIOVANNI\nSource date: 11/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121899726",
+      "source_date": "11/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML000118",
+        "codiceCorsoIntegrato": "ML0269",
+        "idLezione": 121274342,
+        "idCalendarioAula": 121899726,
+        "matchKey": [
+          "ML000118",
+          "11/01/2027",
+          "14:15",
+          "15:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:29+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121947732@codex",
+      "summary": "ANESTHESIOLOGY AND EMERGENCY MEDICINE II (HEALTH CENTER RESIDENCY - FINAL TRAINING)",
+      "start": "2027-01-11T15:45:00+01:00",
+      "end": "2027-01-11T18:00:00+01:00",
+      "location": "Policlinico - 994",
+      "description": "Course code: ML0275\nIntegrated course code: ML0269\nIntegrated course: HEALTH CENTER RESIDENCY - FINAL TRAINING\nTeacher: DE PASCALE GENNARO\nSource date: 11/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121947732",
+      "source_date": "11/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0275",
+        "codiceCorsoIntegrato": "ML0269",
+        "idLezione": 121274339,
+        "idCalendarioAula": 121947732,
+        "matchKey": [
+          "ML0275",
+          "11/01/2027",
+          "15:45",
+          "18:00"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:29+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121963162@codex",
+      "summary": "GENERAL SURGERY VII (HOSPITAL RESIDENCY - FINAL TRAINING)",
+      "start": "2027-01-11T18:00:00+01:00",
+      "end": "2027-01-11T18:45:00+01:00",
+      "location": "Policlinico - 994",
+      "description": "Course code: ML0287\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: SOFO LUIGI\nSource date: 11/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 00:45\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121963162",
+      "source_date": "11/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0287",
+        "codiceCorsoIntegrato": "ML0282",
+        "idLezione": 121274381,
+        "idCalendarioAula": 121963162,
+        "matchKey": [
+          "ML0287",
+          "11/01/2027",
+          "18:00",
+          "18:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:29+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121963094@codex",
+      "summary": "GENERAL SURGERY VII (HOSPITAL RESIDENCY - FINAL TRAINING)",
+      "start": "2027-01-12T14:15:00+01:00",
+      "end": "2027-01-12T15:45:00+01:00",
+      "location": "Policlinico - 994",
+      "description": "Course code: ML0287\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: LODOLI CLAUDIO\nSource date: 12/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121963094",
+      "source_date": "12/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0287",
+        "codiceCorsoIntegrato": "ML0282",
+        "idLezione": 121809427,
+        "idCalendarioAula": 121963094,
+        "matchKey": [
+          "ML0287",
+          "12/01/2027",
+          "14:15",
+          "15:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:29+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121947720@codex",
+      "summary": "GENERAL SURGERY VII (HOSPITAL RESIDENCY - FINAL TRAINING)",
+      "start": "2027-01-12T15:45:00+01:00",
+      "end": "2027-01-12T18:00:00+01:00",
+      "location": "Policlinico - 994",
+      "description": "Course code: ML0287\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: TONDOLO VINCENZO\nSource date: 12/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121947720",
+      "source_date": "12/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0287",
+        "codiceCorsoIntegrato": "ML0282",
+        "idLezione": 121274373,
+        "idCalendarioAula": 121947720,
+        "matchKey": [
+          "ML0287",
+          "12/01/2027",
+          "15:45",
+          "18:00"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:29+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121963399@codex",
+      "summary": "ANESTHESIOLOGY AND EMERGENCY MEDICINE II (HEALTH CENTER RESIDENCY - FINAL TRAINING)",
+      "start": "2027-01-12T18:00:00+01:00",
+      "end": "2027-01-12T19:30:00+01:00",
+      "location": "Policlinico - 994",
+      "description": "Course code: ML0275\nIntegrated course code: ML0269\nIntegrated course: HEALTH CENTER RESIDENCY - FINAL TRAINING\nTeacher: PIASTRA MARCO\nSource date: 12/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121963399",
+      "source_date": "12/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0275",
+        "codiceCorsoIntegrato": "ML0269",
+        "idLezione": 121274341,
+        "idCalendarioAula": 121963399,
+        "matchKey": [
+          "ML0275",
+          "12/01/2027",
+          "18:00",
+          "19:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:29+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121947756@codex",
+      "summary": "SPORT MEDICINE (HOSPITAL RESIDENCY - FINAL TRAINING)",
+      "start": "2027-01-13T14:15:00+01:00",
+      "end": "2027-01-13T15:45:00+01:00",
+      "location": "Policlinico - 994",
+      "description": "Course code: ML000120\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: BIANCO MASSIMILIANO\nSource date: 13/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121947756",
+      "source_date": "13/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML000120",
+        "codiceCorsoIntegrato": "ML0282",
+        "idLezione": 121274387,
+        "idCalendarioAula": 121947756,
+        "matchKey": [
+          "ML000120",
+          "13/01/2027",
+          "14:15",
+          "15:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:29+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121963070@codex",
+      "summary": "GENERAL SURGERY VII (HOSPITAL RESIDENCY - FINAL TRAINING)",
+      "start": "2027-01-13T15:45:00+01:00",
+      "end": "2027-01-13T18:00:00+01:00",
+      "location": "Policlinico - 994",
+      "description": "Course code: ML0287\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: ARDITO FRANCESCO\nSource date: 13/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121963070",
+      "source_date": "13/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0287",
+        "codiceCorsoIntegrato": "ML0282",
+        "idLezione": 121274376,
+        "idCalendarioAula": 121963070,
+        "matchKey": [
+          "ML0287",
+          "13/01/2027",
+          "15:45",
+          "18:00"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:29+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121964298@codex",
+      "summary": "GENERAL SURGERY VII (HOSPITAL RESIDENCY - FINAL TRAINING)",
+      "start": "2027-01-13T18:00:00+01:00",
+      "end": "2027-01-13T19:30:00+01:00",
+      "location": "Policlinico - 994",
+      "description": "Course code: ML0287\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: ROMAGNOLI JACOPO\nSource date: 13/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121964298",
+      "source_date": "13/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0287",
+        "codiceCorsoIntegrato": "ML0282",
+        "idLezione": 121223499,
+        "idCalendarioAula": 121964298,
+        "matchKey": [
+          "ML0287",
+          "13/01/2027",
+          "18:00",
+          "19:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:29+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121908369@codex",
+      "summary": "CLINICAL MANAGEMENT II (HOSPITAL RESIDENCY - FINAL TRAINING)",
+      "start": "2027-01-15T14:15:00+01:00",
+      "end": "2027-01-15T15:45:00+01:00",
+      "location": "Policlinico - 994",
+      "description": "Course code: ML000119\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: GAMBASSI GIOVANNI\nSource date: 15/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121908369",
+      "source_date": "15/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML000119",
+        "codiceCorsoIntegrato": "ML0282",
+        "idLezione": 121274383,
+        "idCalendarioAula": 121908369,
+        "matchKey": [
+          "ML000119",
+          "15/01/2027",
+          "14:15",
+          "15:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:29+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121963098@codex",
+      "summary": "GENERAL SURGERY VII (HOSPITAL RESIDENCY - FINAL TRAINING)",
+      "start": "2027-01-15T15:45:00+01:00",
+      "end": "2027-01-15T18:00:00+01:00",
+      "location": "Policlinico - 994",
+      "description": "Course code: ML0287\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: LODOLI CLAUDIO\nSource date: 15/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121963098",
+      "source_date": "15/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0287",
+        "codiceCorsoIntegrato": "ML0282",
+        "idLezione": 121809427,
+        "idCalendarioAula": 121963098,
+        "matchKey": [
+          "ML0287",
+          "15/01/2027",
+          "15:45",
+          "18:00"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:29+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122217437@codex",
+      "summary": "CLINICAL PHARMACOLOGY (FROM CLINICAL TO MOLECULAR BIOLOGY III)",
+      "start": "2027-01-15T18:00:00+01:00",
+      "end": "2027-01-15T19:30:00+01:00",
+      "location": "Policlinico - 994",
+      "description": "Course code: ML0279\nIntegrated course code: ML0276\nIntegrated course: FROM CLINICAL TO MOLECULAR BIOLOGY III\nTeacher: MANCUSO CESARE\nSource date: 15/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122217437",
+      "source_date": "15/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0279",
+        "codiceCorsoIntegrato": "ML0276",
+        "idLezione": 121274362,
+        "idCalendarioAula": 122217437,
+        "matchKey": [
+          "ML0279",
+          "15/01/2027",
+          "18:00",
+          "19:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:29+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121899732@codex",
+      "summary": "CLINICAL MANAGEMENT I (HEALTH CENTER RESIDENCY - FINAL TRAINING)",
+      "start": "2027-01-18T14:15:00+01:00",
+      "end": "2027-01-18T15:45:00+01:00",
+      "location": "Policlinico - 994",
+      "description": "Course code: ML000118\nIntegrated course code: ML0269\nIntegrated course: HEALTH CENTER RESIDENCY - FINAL TRAINING\nTeacher: GAMBASSI GIOVANNI\nSource date: 18/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121899732",
+      "source_date": "18/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML000118",
+        "codiceCorsoIntegrato": "ML0269",
+        "idLezione": 121274342,
+        "idCalendarioAula": 121899732,
+        "matchKey": [
+          "ML000118",
+          "18/01/2027",
+          "14:15",
+          "15:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:29+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121963122@codex",
+      "summary": "GENERAL SURGERY VII (HOSPITAL RESIDENCY - FINAL TRAINING)",
+      "start": "2027-01-18T15:45:00+01:00",
+      "end": "2027-01-18T18:45:00+01:00",
+      "location": "Policlinico - 994",
+      "description": "Course code: ML0287\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: BIONDI ALBERTO\nSource date: 18/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 03:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121963122",
+      "source_date": "18/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0287",
+        "codiceCorsoIntegrato": "ML0282",
+        "idLezione": 121274377,
+        "idCalendarioAula": 121963122,
+        "matchKey": [
+          "ML0287",
+          "18/01/2027",
+          "15:45",
+          "18:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:29+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121947760@codex",
+      "summary": "GENERAL SURGERY VI (HEALTH CENTER RESIDENCY - FINAL TRAINING)",
+      "start": "2027-01-19T14:15:00+01:00",
+      "end": "2027-01-19T16:30:00+01:00",
+      "location": "Policlinico - 994",
+      "description": "Course code: ML0274\nIntegrated course code: ML0269\nIntegrated course: HEALTH CENTER RESIDENCY - FINAL TRAINING\nTeacher: ROSA FAUSTO\nSource date: 19/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121947760",
+      "source_date": "19/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0274",
+        "codiceCorsoIntegrato": "ML0269",
+        "idLezione": 121274369,
+        "idCalendarioAula": 121947760,
+        "matchKey": [
+          "ML0274",
+          "19/01/2027",
+          "14:15",
+          "16:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:29+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121963158@codex",
+      "summary": "GENERAL SURGERY VII (HOSPITAL RESIDENCY - FINAL TRAINING)",
+      "start": "2027-01-19T16:30:00+01:00",
+      "end": "2027-01-19T18:45:00+01:00",
+      "location": "Policlinico - 994",
+      "description": "Course code: ML0287\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: SOFO LUIGI\nSource date: 19/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121963158",
+      "source_date": "19/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0287",
+        "codiceCorsoIntegrato": "ML0282",
+        "idLezione": 121274381,
+        "idCalendarioAula": 121963158,
+        "matchKey": [
+          "ML0287",
+          "19/01/2027",
+          "16:30",
+          "18:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:29+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121841179@codex",
+      "summary": "INFECTIOUS DISEASES IV (FROM CLINICAL TO MOLECULAR BIOLOGY III)",
+      "start": "2027-01-20T14:15:00+01:00",
+      "end": "2027-01-20T16:30:00+01:00",
+      "location": "Policlinico - 994",
+      "description": "Course code: ML0281\nIntegrated course code: ML0276\nIntegrated course: FROM CLINICAL TO MOLECULAR BIOLOGY III\nTeacher: DE GAETANO DONATI KATLEEN\nSource date: 20/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121841179",
+      "source_date": "20/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0281",
+        "codiceCorsoIntegrato": "ML0276",
+        "idLezione": 121274360,
+        "idCalendarioAula": 121841179,
+        "matchKey": [
+          "ML0281",
+          "20/01/2027",
+          "14:15",
+          "16:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:29+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121963221@codex",
+      "summary": "GENERAL SURGERY VII (HOSPITAL RESIDENCY - FINAL TRAINING)",
+      "start": "2027-01-20T16:30:00+01:00",
+      "end": "2027-01-20T18:45:00+01:00",
+      "location": "Policlinico - 994",
+      "description": "Course code: ML0287\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: CAPRINO PAOLA\nSource date: 20/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121963221",
+      "source_date": "20/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0287",
+        "codiceCorsoIntegrato": "ML0282",
+        "idLezione": 121274378,
+        "idCalendarioAula": 121963221,
+        "matchKey": [
+          "ML0287",
+          "20/01/2027",
+          "16:30",
+          "18:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:29+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121908373@codex",
+      "summary": "CLINICAL MANAGEMENT II (HOSPITAL RESIDENCY - FINAL TRAINING)",
+      "start": "2027-01-22T14:15:00+01:00",
+      "end": "2027-01-22T15:45:00+01:00",
+      "location": "Policlinico - 994",
+      "description": "Course code: ML000119\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: GAMBASSI GIOVANNI\nSource date: 22/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121908373",
+      "source_date": "22/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML000119",
+        "codiceCorsoIntegrato": "ML0282",
+        "idLezione": 121274383,
+        "idCalendarioAula": 121908373,
+        "matchKey": [
+          "ML000119",
+          "22/01/2027",
+          "14:15",
+          "15:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:29+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121963243@codex",
+      "summary": "GENERAL SURGERY VII (HOSPITAL RESIDENCY - FINAL TRAINING)",
+      "start": "2027-01-22T15:45:00+01:00",
+      "end": "2027-01-22T18:00:00+01:00",
+      "location": "Policlinico - 994",
+      "description": "Course code: ML0287\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: QUERO GIUSEPPE\nSource date: 22/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121963243",
+      "source_date": "22/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0287",
+        "codiceCorsoIntegrato": "ML0282",
+        "idLezione": 121274380,
+        "idCalendarioAula": 121963243,
+        "matchKey": [
+          "ML0287",
+          "22/01/2027",
+          "15:45",
+          "18:00"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:29+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122297289@codex",
+      "summary": "RADIODIAGNOSTICS AND RADIOTHERAPY (HOSPITAL RESIDENCY - FINAL TRAINING)",
+      "start": "2027-01-22T18:00:00+01:00",
+      "end": "2027-01-22T19:30:00+01:00",
+      "location": "Policlinico - 994",
+      "description": "Course code: ML0288\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: CALDARELLA CARMELO\nSource date: 22/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122297289",
+      "source_date": "22/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0288",
+        "codiceCorsoIntegrato": "ML0282",
+        "idLezione": 121274350,
+        "idCalendarioAula": 122297289,
+        "matchKey": [
+          "ML0288",
+          "22/01/2027",
+          "18:00",
+          "19:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:29+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121899736@codex",
+      "summary": "CLINICAL MANAGEMENT I (HEALTH CENTER RESIDENCY - FINAL TRAINING)",
+      "start": "2027-01-25T14:15:00+01:00",
+      "end": "2027-01-25T15:45:00+01:00",
+      "location": "Policlinico - 994",
+      "description": "Course code: ML000118\nIntegrated course code: ML0269\nIntegrated course: HEALTH CENTER RESIDENCY - FINAL TRAINING\nTeacher: GAMBASSI GIOVANNI\nSource date: 25/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121899736",
+      "source_date": "25/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML000118",
+        "codiceCorsoIntegrato": "ML0269",
+        "idLezione": 121274342,
+        "idCalendarioAula": 121899736,
+        "matchKey": [
+          "ML000118",
+          "25/01/2027",
+          "14:15",
+          "15:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:29+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121947728@codex",
+      "summary": "ANESTHESIOLOGY AND EMERGENCY MEDICINE II (HEALTH CENTER RESIDENCY - FINAL TRAINING)",
+      "start": "2027-01-25T15:45:00+01:00",
+      "end": "2027-01-25T18:00:00+01:00",
+      "location": "Policlinico - 994",
+      "description": "Course code: ML0275\nIntegrated course code: ML0269\nIntegrated course: HEALTH CENTER RESIDENCY - FINAL TRAINING\nTeacher: DE PASCALE GENNARO\nSource date: 25/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121947728",
+      "source_date": "25/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0275",
+        "codiceCorsoIntegrato": "ML0269",
+        "idLezione": 121274339,
+        "idCalendarioAula": 121947728,
+        "matchKey": [
+          "ML0275",
+          "25/01/2027",
+          "15:45",
+          "18:00"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:29+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121963403@codex",
+      "summary": "ANESTHESIOLOGY AND EMERGENCY MEDICINE II (HEALTH CENTER RESIDENCY - FINAL TRAINING)",
+      "start": "2027-01-25T18:00:00+01:00",
+      "end": "2027-01-25T19:30:00+01:00",
+      "location": "Policlinico - 994",
+      "description": "Course code: ML0275\nIntegrated course code: ML0269\nIntegrated course: HEALTH CENTER RESIDENCY - FINAL TRAINING\nTeacher: PIASTRA MARCO\nSource date: 25/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121963403",
+      "source_date": "25/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0275",
+        "codiceCorsoIntegrato": "ML0269",
+        "idLezione": 121274341,
+        "idCalendarioAula": 121963403,
+        "matchKey": [
+          "ML0275",
+          "25/01/2027",
+          "18:00",
+          "19:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:29+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121947764@codex",
+      "summary": "GENERAL SURGERY VI (HEALTH CENTER RESIDENCY - FINAL TRAINING)",
+      "start": "2027-01-26T14:15:00+01:00",
+      "end": "2027-01-26T16:30:00+01:00",
+      "location": "Policlinico - 994",
+      "description": "Course code: ML0274\nIntegrated course code: ML0269\nIntegrated course: HEALTH CENTER RESIDENCY - FINAL TRAINING\nTeacher: ROSA FAUSTO\nSource date: 26/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121947764",
+      "source_date": "26/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0274",
+        "codiceCorsoIntegrato": "ML0269",
+        "idLezione": 121274369,
+        "idCalendarioAula": 121947764,
+        "matchKey": [
+          "ML0274",
+          "26/01/2027",
+          "14:15",
+          "16:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:29+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121963256@codex",
+      "summary": "GENERAL SURGERY VII (HOSPITAL RESIDENCY - FINAL TRAINING)",
+      "start": "2027-01-26T16:30:00+01:00",
+      "end": "2027-01-26T18:45:00+01:00",
+      "location": "Policlinico - 994",
+      "description": "Course code: ML0287\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: QUERO GIUSEPPE\nSource date: 26/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121963256",
+      "source_date": "26/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0287",
+        "codiceCorsoIntegrato": "ML0282",
+        "idLezione": 121274380,
+        "idCalendarioAula": 121963256,
+        "matchKey": [
+          "ML0287",
+          "26/01/2027",
+          "16:30",
+          "18:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:29+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121945791@codex",
+      "summary": "GENERAL SURGERY VII (HOSPITAL RESIDENCY - FINAL TRAINING)",
+      "start": "2027-01-27T14:15:00+01:00",
+      "end": "2027-01-27T16:30:00+01:00",
+      "location": "Policlinico - 994",
+      "description": "Course code: ML0287\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: PACELLI FABIO\nSource date: 27/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121945791",
+      "source_date": "27/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0287",
+        "codiceCorsoIntegrato": "ML0282",
+        "idLezione": 121274382,
+        "idCalendarioAula": 121945791,
+        "matchKey": [
+          "ML0287",
+          "27/01/2027",
+          "14:15",
+          "16:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:29+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121963229@codex",
+      "summary": "GENERAL SURGERY VII (HOSPITAL RESIDENCY - FINAL TRAINING)",
+      "start": "2027-01-27T16:30:00+01:00",
+      "end": "2027-01-27T18:45:00+01:00",
+      "location": "Policlinico - 994",
+      "description": "Course code: ML0287\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: CAPRINO PAOLA\nSource date: 27/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121963229",
+      "source_date": "27/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0287",
+        "codiceCorsoIntegrato": "ML0282",
+        "idLezione": 121274378,
+        "idCalendarioAula": 121963229,
+        "matchKey": [
+          "ML0287",
+          "27/01/2027",
+          "16:30",
+          "18:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:29+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121908377@codex",
+      "summary": "CLINICAL MANAGEMENT II (HOSPITAL RESIDENCY - FINAL TRAINING)",
+      "start": "2027-01-29T14:15:00+01:00",
+      "end": "2027-01-29T15:45:00+01:00",
+      "location": "Policlinico - 994",
+      "description": "Course code: ML000119\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: GAMBASSI GIOVANNI\nSource date: 29/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121908377",
+      "source_date": "29/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML000119",
+        "codiceCorsoIntegrato": "ML0282",
+        "idLezione": 121274383,
+        "idCalendarioAula": 121908377,
+        "matchKey": [
+          "ML000119",
+          "29/01/2027",
+          "14:15",
+          "15:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:29+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121963268@codex",
+      "summary": "GENERAL SURGERY VII (HOSPITAL RESIDENCY - FINAL TRAINING)",
+      "start": "2027-01-29T15:45:00+01:00",
+      "end": "2027-01-29T18:00:00+01:00",
+      "location": "Policlinico - 994",
+      "description": "Course code: ML0287\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: DI GIORGIO ANDREA\nSource date: 29/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121963268",
+      "source_date": "29/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0287",
+        "codiceCorsoIntegrato": "ML0282",
+        "idLezione": 121274379,
+        "idCalendarioAula": 121963268,
+        "matchKey": [
+          "ML0287",
+          "29/01/2027",
+          "15:45",
+          "18:00"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:29+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122301930@codex",
+      "summary": "PHYSICS V: MODERN PHYSICS (HOSPITAL RESIDENCY - FINAL TRAINING)",
+      "start": "2027-01-29T18:00:00+01:00",
+      "end": "2027-01-29T19:30:00+01:00",
+      "location": "Policlinico - 994",
+      "description": "Course code: ML0286\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: CIASCA GABRIELE\nSource date: 29/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122301930",
+      "source_date": "29/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0286",
+        "codiceCorsoIntegrato": "ML0282",
+        "idLezione": 121274337,
+        "idCalendarioAula": 122301930,
+        "matchKey": [
+          "ML0286",
+          "29/01/2027",
+          "18:00",
+          "19:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:29+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121908381@codex",
+      "summary": "CLINICAL MANAGEMENT II (HOSPITAL RESIDENCY - FINAL TRAINING)",
+      "start": "2027-02-01T14:15:00+01:00",
+      "end": "2027-02-01T15:45:00+01:00",
+      "location": "Policlinico - 994",
+      "description": "Course code: ML000119\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: GAMBASSI GIOVANNI\nSource date: 01/02/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121908381",
+      "source_date": "01/02/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML000119",
+        "codiceCorsoIntegrato": "ML0282",
+        "idLezione": 121274383,
+        "idCalendarioAula": 121908381,
+        "matchKey": [
+          "ML000119",
+          "01/02/2027",
+          "14:15",
+          "15:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:29+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121963280@codex",
+      "summary": "GENERAL SURGERY VII (HOSPITAL RESIDENCY - FINAL TRAINING)",
+      "start": "2027-02-01T15:45:00+01:00",
+      "end": "2027-02-01T18:00:00+01:00",
+      "location": "Policlinico - 994",
+      "description": "Course code: ML0287\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: DI GIORGIO ANDREA\nSource date: 01/02/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121963280",
+      "source_date": "01/02/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0287",
+        "codiceCorsoIntegrato": "ML0282",
+        "idLezione": 121274379,
+        "idCalendarioAula": 121963280,
+        "matchKey": [
+          "ML0287",
+          "01/02/2027",
+          "15:45",
+          "18:00"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:29+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122295916@codex",
+      "summary": "RADIODIAGNOSTICS AND RADIOTHERAPY (HOSPITAL RESIDENCY - FINAL TRAINING)",
+      "start": "2027-02-01T18:00:00+01:00",
+      "end": "2027-02-01T19:30:00+01:00",
+      "location": "Policlinico - 994",
+      "description": "Course code: ML0288\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: DI GIUDA DANIELA\nSource date: 01/02/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122295916",
+      "source_date": "01/02/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0288",
+        "codiceCorsoIntegrato": "ML0282",
+        "idLezione": 121274352,
+        "idCalendarioAula": 122295916,
+        "matchKey": [
+          "ML0288",
+          "01/02/2027",
+          "18:00",
+          "19:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:29+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121909347@codex",
+      "summary": "CLINICAL MANAGEMENT I (HEALTH CENTER RESIDENCY - FINAL TRAINING)",
+      "start": "2027-02-02T14:15:00+01:00",
+      "end": "2027-02-02T15:45:00+01:00",
+      "location": "Policlinico - 994",
+      "description": "Course code: ML000118\nIntegrated course code: ML0269\nIntegrated course: HEALTH CENTER RESIDENCY - FINAL TRAINING\nTeacher: GAMBASSI GIOVANNI\nSource date: 02/02/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121909347",
+      "source_date": "02/02/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML000118",
+        "codiceCorsoIntegrato": "ML0269",
+        "idLezione": 121274342,
+        "idCalendarioAula": 121909347,
+        "matchKey": [
+          "ML000118",
+          "02/02/2027",
+          "14:15",
+          "15:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:29+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121947724@codex",
+      "summary": "GENERAL SURGERY VII (HOSPITAL RESIDENCY - FINAL TRAINING)",
+      "start": "2027-02-02T15:45:00+01:00",
+      "end": "2027-02-02T18:00:00+01:00",
+      "location": "Policlinico - 994",
+      "description": "Course code: ML0287\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: TONDOLO VINCENZO\nSource date: 02/02/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121947724",
+      "source_date": "02/02/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0287",
+        "codiceCorsoIntegrato": "ML0282",
+        "idLezione": 121274373,
+        "idCalendarioAula": 121947724,
+        "matchKey": [
+          "ML0287",
+          "02/02/2027",
+          "15:45",
+          "18:00"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:29+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122307804@codex",
+      "summary": "RADIODIAGNOSTICS AND RADIOTHERAPY (HOSPITAL RESIDENCY - FINAL TRAINING)",
+      "start": "2027-02-02T18:00:00+01:00",
+      "end": "2027-02-02T19:30:00+01:00",
+      "location": "Policlinico - 994",
+      "description": "Course code: ML0288\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: LECCISOTTI LUCIA\nSource date: 02/02/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122307804",
+      "source_date": "02/02/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0288",
+        "codiceCorsoIntegrato": "ML0282",
+        "idLezione": 121274349,
+        "idCalendarioAula": 122307804,
+        "matchKey": [
+          "ML0288",
+          "02/02/2027",
+          "18:00",
+          "19:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:29+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121842079@codex",
+      "summary": "PATHOLOGY IV (FROM CLINICAL TO MOLECULAR BIOLOGY III)",
+      "start": "2027-02-03T14:15:00+01:00",
+      "end": "2027-02-03T16:30:00+01:00",
+      "location": "Policlinico - 994",
+      "description": "Course code: ML0280\nIntegrated course code: ML0276\nIntegrated course: FROM CLINICAL TO MOLECULAR BIOLOGY III\nTeacher: RICCI RICCARDO\nSource date: 03/02/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121842079",
+      "source_date": "03/02/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0280",
+        "codiceCorsoIntegrato": "ML0276",
+        "idLezione": 121274357,
+        "idCalendarioAula": 121842079,
+        "matchKey": [
+          "ML0280",
+          "03/02/2027",
+          "14:15",
+          "16:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:29+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121963297@codex",
+      "summary": "ANESTHESIOLOGY AND EMERGENCY MEDICINE II (HEALTH CENTER RESIDENCY - FINAL TRAINING)",
+      "start": "2027-02-03T16:30:00+01:00",
+      "end": "2027-02-03T18:45:00+01:00",
+      "location": "Policlinico - 994",
+      "description": "Course code: ML0275\nIntegrated course code: ML0269\nIntegrated course: HEALTH CENTER RESIDENCY - FINAL TRAINING\nTeacher: ANTONELLI MASSIMO\nSource date: 03/02/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121963297",
+      "source_date": "03/02/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0275",
+        "codiceCorsoIntegrato": "ML0269",
+        "idLezione": 121274338,
+        "idCalendarioAula": 121963297,
+        "matchKey": [
+          "ML0275",
+          "03/02/2027",
+          "16:30",
+          "18:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:29+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122360437@codex",
+      "summary": "GENERAL SURGERY VII (HOSPITAL RESIDENCY - FINAL TRAINING)",
+      "start": "2027-02-05T14:15:00+01:00",
+      "end": "2027-02-05T15:45:00+01:00",
+      "location": "Policlinico - 994",
+      "description": "Course code: ML0287\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: ARDITO FRANCESCO\nSource date: 05/02/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122360437",
+      "source_date": "05/02/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0287",
+        "codiceCorsoIntegrato": "ML0282",
+        "idLezione": 121274376,
+        "idCalendarioAula": 122360437,
+        "matchKey": [
+          "ML0287",
+          "05/02/2027",
+          "14:15",
+          "15:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:29+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121908385@codex",
+      "summary": "CLINICAL MANAGEMENT II (HOSPITAL RESIDENCY - FINAL TRAINING)",
+      "start": "2027-02-05T15:45:00+01:00",
+      "end": "2027-02-05T18:45:00+01:00",
+      "location": "Policlinico - 994",
+      "description": "Course code: ML000119\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: GAMBASSI GIOVANNI\nSource date: 05/02/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 03:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121908385",
+      "source_date": "05/02/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML000119",
+        "codiceCorsoIntegrato": "ML0282",
+        "idLezione": 121274383,
+        "idCalendarioAula": 121908385,
+        "matchKey": [
+          "ML000119",
+          "05/02/2027",
+          "15:45",
+          "18:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:29+00:00"
+    }
+  ],
+  "ledger": {
+    "unicatt-lesson-occurrence-121908381@codex": {
+      "uid": "unicatt-lesson-occurrence-121908381@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-121908381@codex",
+        "summary": "CLINICAL MANAGEMENT II (HOSPITAL RESIDENCY - FINAL TRAINING)",
+        "start": "2027-02-01T14:15:00+01:00",
+        "end": "2027-02-01T15:45:00+01:00",
+        "location": "Policlinico - 994",
+        "description": "Course code: ML000119\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: GAMBASSI GIOVANNI\nSource date: 01/02/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "121908381",
+        "source_date": "01/02/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML000119",
+          "codiceCorsoIntegrato": "ML0282",
+          "idLezione": 121274383,
+          "idCalendarioAula": 121908381,
+          "matchKey": [
+            "ML000119",
+            "01/02/2027",
+            "14:15",
+            "15:45"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:29+00:00"
+      },
+      "event_signature": "3a59419b57a6d5f06f46301ab90b93754e632aad6e45701c8122c0f8ee772f1b",
+      "first_seen_at_utc": "2026-12-16T01:49:29+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:53+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-121963280@codex": {
+      "uid": "unicatt-lesson-occurrence-121963280@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-121963280@codex",
+        "summary": "GENERAL SURGERY VII (HOSPITAL RESIDENCY - FINAL TRAINING)",
+        "start": "2027-02-01T15:45:00+01:00",
+        "end": "2027-02-01T18:00:00+01:00",
+        "location": "Policlinico - 994",
+        "description": "Course code: ML0287\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: DI GIORGIO ANDREA\nSource date: 01/02/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "121963280",
+        "source_date": "01/02/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0287",
+          "codiceCorsoIntegrato": "ML0282",
+          "idLezione": 121274379,
+          "idCalendarioAula": 121963280,
+          "matchKey": [
+            "ML0287",
+            "01/02/2027",
+            "15:45",
+            "18:00"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:29+00:00"
+      },
+      "event_signature": "752d20f74b8b593feee2aabe48f89d4e8319a9f44e57cd53336ff45991861cb9",
+      "first_seen_at_utc": "2026-12-16T01:49:29+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:53+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-122295916@codex": {
+      "uid": "unicatt-lesson-occurrence-122295916@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-122295916@codex",
+        "summary": "RADIODIAGNOSTICS AND RADIOTHERAPY (HOSPITAL RESIDENCY - FINAL TRAINING)",
+        "start": "2027-02-01T18:00:00+01:00",
+        "end": "2027-02-01T19:30:00+01:00",
+        "location": "Policlinico - 994",
+        "description": "Course code: ML0288\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: DI GIUDA DANIELA\nSource date: 01/02/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "122295916",
+        "source_date": "01/02/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0288",
+          "codiceCorsoIntegrato": "ML0282",
+          "idLezione": 121274352,
+          "idCalendarioAula": 122295916,
+          "matchKey": [
+            "ML0288",
+            "01/02/2027",
+            "18:00",
+            "19:30"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:29+00:00"
+      },
+      "event_signature": "ca70e64ffe4b9ec330be0cae52aa1db49928f1560d6c63f05595d8cedbbe6026",
+      "first_seen_at_utc": "2026-12-16T01:49:29+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:53+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-121909347@codex": {
+      "uid": "unicatt-lesson-occurrence-121909347@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-121909347@codex",
+        "summary": "CLINICAL MANAGEMENT I (HEALTH CENTER RESIDENCY - FINAL TRAINING)",
+        "start": "2027-02-02T14:15:00+01:00",
+        "end": "2027-02-02T15:45:00+01:00",
+        "location": "Policlinico - 994",
+        "description": "Course code: ML000118\nIntegrated course code: ML0269\nIntegrated course: HEALTH CENTER RESIDENCY - FINAL TRAINING\nTeacher: GAMBASSI GIOVANNI\nSource date: 02/02/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "121909347",
+        "source_date": "02/02/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML000118",
+          "codiceCorsoIntegrato": "ML0269",
+          "idLezione": 121274342,
+          "idCalendarioAula": 121909347,
+          "matchKey": [
+            "ML000118",
+            "02/02/2027",
+            "14:15",
+            "15:45"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:29+00:00"
+      },
+      "event_signature": "7dffec8a5f1a22aeaf6def79eae8f44f4805e7b17562abc1d480f44d0dce7afd",
+      "first_seen_at_utc": "2026-12-16T01:49:29+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:53+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-121947724@codex": {
+      "uid": "unicatt-lesson-occurrence-121947724@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-121947724@codex",
+        "summary": "GENERAL SURGERY VII (HOSPITAL RESIDENCY - FINAL TRAINING)",
+        "start": "2027-02-02T15:45:00+01:00",
+        "end": "2027-02-02T18:00:00+01:00",
+        "location": "Policlinico - 994",
+        "description": "Course code: ML0287\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: TONDOLO VINCENZO\nSource date: 02/02/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "121947724",
+        "source_date": "02/02/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0287",
+          "codiceCorsoIntegrato": "ML0282",
+          "idLezione": 121274373,
+          "idCalendarioAula": 121947724,
+          "matchKey": [
+            "ML0287",
+            "02/02/2027",
+            "15:45",
+            "18:00"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:29+00:00"
+      },
+      "event_signature": "57beb93e2b6d67b0eb840402c35c7dd32e06a585c67359631238eca4bcbb6baf",
+      "first_seen_at_utc": "2026-12-16T01:49:29+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:53+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-122307804@codex": {
+      "uid": "unicatt-lesson-occurrence-122307804@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-122307804@codex",
+        "summary": "RADIODIAGNOSTICS AND RADIOTHERAPY (HOSPITAL RESIDENCY - FINAL TRAINING)",
+        "start": "2027-02-02T18:00:00+01:00",
+        "end": "2027-02-02T19:30:00+01:00",
+        "location": "Policlinico - 994",
+        "description": "Course code: ML0288\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: LECCISOTTI LUCIA\nSource date: 02/02/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "122307804",
+        "source_date": "02/02/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0288",
+          "codiceCorsoIntegrato": "ML0282",
+          "idLezione": 121274349,
+          "idCalendarioAula": 122307804,
+          "matchKey": [
+            "ML0288",
+            "02/02/2027",
+            "18:00",
+            "19:30"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:29+00:00"
+      },
+      "event_signature": "aabb07dd78544ef97f53ff9e83bd2794acef2fc94b2ae6278572652a32f44d40",
+      "first_seen_at_utc": "2026-12-16T01:49:29+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:53+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-121842079@codex": {
+      "uid": "unicatt-lesson-occurrence-121842079@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-121842079@codex",
+        "summary": "PATHOLOGY IV (FROM CLINICAL TO MOLECULAR BIOLOGY III)",
+        "start": "2027-02-03T14:15:00+01:00",
+        "end": "2027-02-03T16:30:00+01:00",
+        "location": "Policlinico - 994",
+        "description": "Course code: ML0280\nIntegrated course code: ML0276\nIntegrated course: FROM CLINICAL TO MOLECULAR BIOLOGY III\nTeacher: RICCI RICCARDO\nSource date: 03/02/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "121842079",
+        "source_date": "03/02/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0280",
+          "codiceCorsoIntegrato": "ML0276",
+          "idLezione": 121274357,
+          "idCalendarioAula": 121842079,
+          "matchKey": [
+            "ML0280",
+            "03/02/2027",
+            "14:15",
+            "16:30"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:29+00:00"
+      },
+      "event_signature": "fa1c08bb61c0f1a8863c7a53cb04992a5bf38a801168be0b520ecee4a6b4a666",
+      "first_seen_at_utc": "2026-12-16T01:49:29+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:53+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-121963297@codex": {
+      "uid": "unicatt-lesson-occurrence-121963297@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-121963297@codex",
+        "summary": "ANESTHESIOLOGY AND EMERGENCY MEDICINE II (HEALTH CENTER RESIDENCY - FINAL TRAINING)",
+        "start": "2027-02-03T16:30:00+01:00",
+        "end": "2027-02-03T18:45:00+01:00",
+        "location": "Policlinico - 994",
+        "description": "Course code: ML0275\nIntegrated course code: ML0269\nIntegrated course: HEALTH CENTER RESIDENCY - FINAL TRAINING\nTeacher: ANTONELLI MASSIMO\nSource date: 03/02/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "121963297",
+        "source_date": "03/02/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0275",
+          "codiceCorsoIntegrato": "ML0269",
+          "idLezione": 121274338,
+          "idCalendarioAula": 121963297,
+          "matchKey": [
+            "ML0275",
+            "03/02/2027",
+            "16:30",
+            "18:45"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:29+00:00"
+      },
+      "event_signature": "a35c6baec7c5d56c9595e18d8f8d6eac70c432891f225123259f5593220fb806",
+      "first_seen_at_utc": "2026-12-16T01:49:29+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:53+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-122360437@codex": {
+      "uid": "unicatt-lesson-occurrence-122360437@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-122360437@codex",
+        "summary": "GENERAL SURGERY VII (HOSPITAL RESIDENCY - FINAL TRAINING)",
+        "start": "2027-02-05T14:15:00+01:00",
+        "end": "2027-02-05T15:45:00+01:00",
+        "location": "Policlinico - 994",
+        "description": "Course code: ML0287\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: ARDITO FRANCESCO\nSource date: 05/02/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "122360437",
+        "source_date": "05/02/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0287",
+          "codiceCorsoIntegrato": "ML0282",
+          "idLezione": 121274376,
+          "idCalendarioAula": 122360437,
+          "matchKey": [
+            "ML0287",
+            "05/02/2027",
+            "14:15",
+            "15:45"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:29+00:00"
+      },
+      "event_signature": "9432e748e0dd9c47c030248070938cee317ae72901d1f1a76ab06da1a8150db2",
+      "first_seen_at_utc": "2026-12-16T01:49:29+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:53+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-121908385@codex": {
+      "uid": "unicatt-lesson-occurrence-121908385@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-121908385@codex",
+        "summary": "CLINICAL MANAGEMENT II (HOSPITAL RESIDENCY - FINAL TRAINING)",
+        "start": "2027-02-05T15:45:00+01:00",
+        "end": "2027-02-05T18:45:00+01:00",
+        "location": "Policlinico - 994",
+        "description": "Course code: ML000119\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: GAMBASSI GIOVANNI\nSource date: 05/02/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 03:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "121908385",
+        "source_date": "05/02/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML000119",
+          "codiceCorsoIntegrato": "ML0282",
+          "idLezione": 121274383,
+          "idCalendarioAula": 121908385,
+          "matchKey": [
+            "ML000119",
+            "05/02/2027",
+            "15:45",
+            "18:45"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:29+00:00"
+      },
+      "event_signature": "525c1412e5ccb924ef370b04dce66c52439c6d6df6555ed79d05809f9b6390a1",
+      "first_seen_at_utc": "2026-12-16T01:49:29+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:53+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-121908365@codex": {
+      "uid": "unicatt-lesson-occurrence-121908365@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-121908365@codex",
+        "summary": "CLINICAL MANAGEMENT II (HOSPITAL RESIDENCY - FINAL TRAINING)",
+        "start": "2027-01-08T14:15:00+01:00",
+        "end": "2027-01-08T15:45:00+01:00",
+        "location": "Policlinico - 994",
+        "description": "Course code: ML000119\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: GAMBASSI GIOVANNI\nSource date: 08/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "121908365",
+        "source_date": "08/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML000119",
+          "codiceCorsoIntegrato": "ML0282",
+          "idLezione": 121274383,
+          "idCalendarioAula": 121908365,
+          "matchKey": [
+            "ML000119",
+            "08/01/2027",
+            "14:15",
+            "15:45"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:29+00:00"
+      },
+      "event_signature": "ec0882fffb24797b0b9433d0cb375be1b7175af15b98fc09e76c11704a2931e7",
+      "first_seen_at_utc": "2026-12-16T01:49:29+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:53+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-121963034@codex": {
+      "uid": "unicatt-lesson-occurrence-121963034@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-121963034@codex",
+        "summary": "RADIODIAGNOSTICS AND RADIOTHERAPY (HOSPITAL RESIDENCY - FINAL TRAINING)",
+        "start": "2027-01-08T15:45:00+01:00",
+        "end": "2027-01-08T17:15:00+01:00",
+        "location": "Policlinico - 994",
+        "description": "Course code: ML0288\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: LARICI ANNA RITA\nSource date: 08/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "121963034",
+        "source_date": "08/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0288",
+          "codiceCorsoIntegrato": "ML0282",
+          "idLezione": 121216333,
+          "idCalendarioAula": 121963034,
+          "matchKey": [
+            "ML0288",
+            "08/01/2027",
+            "15:45",
+            "17:15"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:29+00:00"
+      },
+      "event_signature": "659543d8fce0faa673f88ac3c8dd49e43a61d648c4babf4cf71280985c10fc23",
+      "first_seen_at_utc": "2026-12-16T01:49:29+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:53+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-121963110@codex": {
+      "uid": "unicatt-lesson-occurrence-121963110@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-121963110@codex",
+        "summary": "GENERAL SURGERY VII (HOSPITAL RESIDENCY - FINAL TRAINING)",
+        "start": "2027-01-08T17:15:00+01:00",
+        "end": "2027-01-08T18:45:00+01:00",
+        "location": "Policlinico - 994",
+        "description": "Course code: ML0287\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: BIONDI ALBERTO\nSource date: 08/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "121963110",
+        "source_date": "08/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0287",
+          "codiceCorsoIntegrato": "ML0282",
+          "idLezione": 121274377,
+          "idCalendarioAula": 121963110,
+          "matchKey": [
+            "ML0287",
+            "08/01/2027",
+            "17:15",
+            "18:45"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:29+00:00"
+      },
+      "event_signature": "d295de02309dbdb59ee89fc7659fa7d044ad3cd555b3a78b984a73516ec0d69c",
+      "first_seen_at_utc": "2026-12-16T01:49:29+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:53+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-121899726@codex": {
+      "uid": "unicatt-lesson-occurrence-121899726@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-121899726@codex",
+        "summary": "CLINICAL MANAGEMENT I (HEALTH CENTER RESIDENCY - FINAL TRAINING)",
+        "start": "2027-01-11T14:15:00+01:00",
+        "end": "2027-01-11T15:45:00+01:00",
+        "location": "Policlinico - 994",
+        "description": "Course code: ML000118\nIntegrated course code: ML0269\nIntegrated course: HEALTH CENTER RESIDENCY - FINAL TRAINING\nTeacher: GAMBASSI GIOVANNI\nSource date: 11/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "121899726",
+        "source_date": "11/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML000118",
+          "codiceCorsoIntegrato": "ML0269",
+          "idLezione": 121274342,
+          "idCalendarioAula": 121899726,
+          "matchKey": [
+            "ML000118",
+            "11/01/2027",
+            "14:15",
+            "15:45"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:29+00:00"
+      },
+      "event_signature": "51021d01b67a093785eb073a709f6c3829e20f63c45f9f6084941dbb7b91fce9",
+      "first_seen_at_utc": "2026-12-16T01:49:29+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:53+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-121947732@codex": {
+      "uid": "unicatt-lesson-occurrence-121947732@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-121947732@codex",
+        "summary": "ANESTHESIOLOGY AND EMERGENCY MEDICINE II (HEALTH CENTER RESIDENCY - FINAL TRAINING)",
+        "start": "2027-01-11T15:45:00+01:00",
+        "end": "2027-01-11T18:00:00+01:00",
+        "location": "Policlinico - 994",
+        "description": "Course code: ML0275\nIntegrated course code: ML0269\nIntegrated course: HEALTH CENTER RESIDENCY - FINAL TRAINING\nTeacher: DE PASCALE GENNARO\nSource date: 11/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "121947732",
+        "source_date": "11/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0275",
+          "codiceCorsoIntegrato": "ML0269",
+          "idLezione": 121274339,
+          "idCalendarioAula": 121947732,
+          "matchKey": [
+            "ML0275",
+            "11/01/2027",
+            "15:45",
+            "18:00"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:29+00:00"
+      },
+      "event_signature": "128ae5fddfe75f56942ce78b24a50128be9fe625da9bce6e1a541c38e04f2f80",
+      "first_seen_at_utc": "2026-12-16T01:49:29+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:53+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-121963162@codex": {
+      "uid": "unicatt-lesson-occurrence-121963162@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-121963162@codex",
+        "summary": "GENERAL SURGERY VII (HOSPITAL RESIDENCY - FINAL TRAINING)",
+        "start": "2027-01-11T18:00:00+01:00",
+        "end": "2027-01-11T18:45:00+01:00",
+        "location": "Policlinico - 994",
+        "description": "Course code: ML0287\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: SOFO LUIGI\nSource date: 11/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 00:45\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "121963162",
+        "source_date": "11/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0287",
+          "codiceCorsoIntegrato": "ML0282",
+          "idLezione": 121274381,
+          "idCalendarioAula": 121963162,
+          "matchKey": [
+            "ML0287",
+            "11/01/2027",
+            "18:00",
+            "18:45"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:29+00:00"
+      },
+      "event_signature": "05dec9286b7f3ca6ad820e2938802093760e1536cafb2e8d1a36826c4ac0fd35",
+      "first_seen_at_utc": "2026-12-16T01:49:29+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:53+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-121963094@codex": {
+      "uid": "unicatt-lesson-occurrence-121963094@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-121963094@codex",
+        "summary": "GENERAL SURGERY VII (HOSPITAL RESIDENCY - FINAL TRAINING)",
+        "start": "2027-01-12T14:15:00+01:00",
+        "end": "2027-01-12T15:45:00+01:00",
+        "location": "Policlinico - 994",
+        "description": "Course code: ML0287\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: LODOLI CLAUDIO\nSource date: 12/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "121963094",
+        "source_date": "12/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0287",
+          "codiceCorsoIntegrato": "ML0282",
+          "idLezione": 121809427,
+          "idCalendarioAula": 121963094,
+          "matchKey": [
+            "ML0287",
+            "12/01/2027",
+            "14:15",
+            "15:45"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:29+00:00"
+      },
+      "event_signature": "f5898b34b68aa6064017393507c248d88fc0016b31f91f22db01773371685326",
+      "first_seen_at_utc": "2026-12-16T01:49:29+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:53+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-121947720@codex": {
+      "uid": "unicatt-lesson-occurrence-121947720@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-121947720@codex",
+        "summary": "GENERAL SURGERY VII (HOSPITAL RESIDENCY - FINAL TRAINING)",
+        "start": "2027-01-12T15:45:00+01:00",
+        "end": "2027-01-12T18:00:00+01:00",
+        "location": "Policlinico - 994",
+        "description": "Course code: ML0287\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: TONDOLO VINCENZO\nSource date: 12/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "121947720",
+        "source_date": "12/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0287",
+          "codiceCorsoIntegrato": "ML0282",
+          "idLezione": 121274373,
+          "idCalendarioAula": 121947720,
+          "matchKey": [
+            "ML0287",
+            "12/01/2027",
+            "15:45",
+            "18:00"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:29+00:00"
+      },
+      "event_signature": "dacda2716e3dffe14bf781bb44dde9772c9e52d94209936bb59a8a44c5184478",
+      "first_seen_at_utc": "2026-12-16T01:49:29+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:53+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-121963399@codex": {
+      "uid": "unicatt-lesson-occurrence-121963399@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-121963399@codex",
+        "summary": "ANESTHESIOLOGY AND EMERGENCY MEDICINE II (HEALTH CENTER RESIDENCY - FINAL TRAINING)",
+        "start": "2027-01-12T18:00:00+01:00",
+        "end": "2027-01-12T19:30:00+01:00",
+        "location": "Policlinico - 994",
+        "description": "Course code: ML0275\nIntegrated course code: ML0269\nIntegrated course: HEALTH CENTER RESIDENCY - FINAL TRAINING\nTeacher: PIASTRA MARCO\nSource date: 12/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "121963399",
+        "source_date": "12/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0275",
+          "codiceCorsoIntegrato": "ML0269",
+          "idLezione": 121274341,
+          "idCalendarioAula": 121963399,
+          "matchKey": [
+            "ML0275",
+            "12/01/2027",
+            "18:00",
+            "19:30"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:29+00:00"
+      },
+      "event_signature": "23f34f00b1496610a4df2f09d895aa0e46d16ceb96980f3efc6ff7058baf3990",
+      "first_seen_at_utc": "2026-12-16T01:49:29+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:53+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-121947756@codex": {
+      "uid": "unicatt-lesson-occurrence-121947756@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-121947756@codex",
+        "summary": "SPORT MEDICINE (HOSPITAL RESIDENCY - FINAL TRAINING)",
+        "start": "2027-01-13T14:15:00+01:00",
+        "end": "2027-01-13T15:45:00+01:00",
+        "location": "Policlinico - 994",
+        "description": "Course code: ML000120\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: BIANCO MASSIMILIANO\nSource date: 13/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "121947756",
+        "source_date": "13/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML000120",
+          "codiceCorsoIntegrato": "ML0282",
+          "idLezione": 121274387,
+          "idCalendarioAula": 121947756,
+          "matchKey": [
+            "ML000120",
+            "13/01/2027",
+            "14:15",
+            "15:45"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:29+00:00"
+      },
+      "event_signature": "40066fb489530fc145ecd9822c59bbb6491d0117c538acea22f9b5603c72b559",
+      "first_seen_at_utc": "2026-12-16T01:49:29+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:53+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-121963070@codex": {
+      "uid": "unicatt-lesson-occurrence-121963070@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-121963070@codex",
+        "summary": "GENERAL SURGERY VII (HOSPITAL RESIDENCY - FINAL TRAINING)",
+        "start": "2027-01-13T15:45:00+01:00",
+        "end": "2027-01-13T18:00:00+01:00",
+        "location": "Policlinico - 994",
+        "description": "Course code: ML0287\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: ARDITO FRANCESCO\nSource date: 13/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "121963070",
+        "source_date": "13/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0287",
+          "codiceCorsoIntegrato": "ML0282",
+          "idLezione": 121274376,
+          "idCalendarioAula": 121963070,
+          "matchKey": [
+            "ML0287",
+            "13/01/2027",
+            "15:45",
+            "18:00"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:29+00:00"
+      },
+      "event_signature": "ba35d21cab26ba5ad07ada6722dc15a41c881c79a375589716eea6d136819563",
+      "first_seen_at_utc": "2026-12-16T01:49:29+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:53+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-121964298@codex": {
+      "uid": "unicatt-lesson-occurrence-121964298@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-121964298@codex",
+        "summary": "GENERAL SURGERY VII (HOSPITAL RESIDENCY - FINAL TRAINING)",
+        "start": "2027-01-13T18:00:00+01:00",
+        "end": "2027-01-13T19:30:00+01:00",
+        "location": "Policlinico - 994",
+        "description": "Course code: ML0287\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: ROMAGNOLI JACOPO\nSource date: 13/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "121964298",
+        "source_date": "13/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0287",
+          "codiceCorsoIntegrato": "ML0282",
+          "idLezione": 121223499,
+          "idCalendarioAula": 121964298,
+          "matchKey": [
+            "ML0287",
+            "13/01/2027",
+            "18:00",
+            "19:30"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:29+00:00"
+      },
+      "event_signature": "b012569b9c44d14b0953673d3cd427455f15d6db1f900e28c8cc6f4909ce3c5b",
+      "first_seen_at_utc": "2026-12-16T01:49:29+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:53+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-121908369@codex": {
+      "uid": "unicatt-lesson-occurrence-121908369@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-121908369@codex",
+        "summary": "CLINICAL MANAGEMENT II (HOSPITAL RESIDENCY - FINAL TRAINING)",
+        "start": "2027-01-15T14:15:00+01:00",
+        "end": "2027-01-15T15:45:00+01:00",
+        "location": "Policlinico - 994",
+        "description": "Course code: ML000119\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: GAMBASSI GIOVANNI\nSource date: 15/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "121908369",
+        "source_date": "15/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML000119",
+          "codiceCorsoIntegrato": "ML0282",
+          "idLezione": 121274383,
+          "idCalendarioAula": 121908369,
+          "matchKey": [
+            "ML000119",
+            "15/01/2027",
+            "14:15",
+            "15:45"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:29+00:00"
+      },
+      "event_signature": "1a666b0d65447e608914579d297204afeb09e1f7b04117c853907dcef6a02cbd",
+      "first_seen_at_utc": "2026-12-16T01:49:29+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:53+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-121963098@codex": {
+      "uid": "unicatt-lesson-occurrence-121963098@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-121963098@codex",
+        "summary": "GENERAL SURGERY VII (HOSPITAL RESIDENCY - FINAL TRAINING)",
+        "start": "2027-01-15T15:45:00+01:00",
+        "end": "2027-01-15T18:00:00+01:00",
+        "location": "Policlinico - 994",
+        "description": "Course code: ML0287\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: LODOLI CLAUDIO\nSource date: 15/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "121963098",
+        "source_date": "15/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0287",
+          "codiceCorsoIntegrato": "ML0282",
+          "idLezione": 121809427,
+          "idCalendarioAula": 121963098,
+          "matchKey": [
+            "ML0287",
+            "15/01/2027",
+            "15:45",
+            "18:00"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:29+00:00"
+      },
+      "event_signature": "77c5e1fd6b73ead5255f32f8f4fa2d4e8c31c252ad3b91364d260b99e87a2b2b",
+      "first_seen_at_utc": "2026-12-16T01:49:29+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:53+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-122217437@codex": {
+      "uid": "unicatt-lesson-occurrence-122217437@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-122217437@codex",
+        "summary": "CLINICAL PHARMACOLOGY (FROM CLINICAL TO MOLECULAR BIOLOGY III)",
+        "start": "2027-01-15T18:00:00+01:00",
+        "end": "2027-01-15T19:30:00+01:00",
+        "location": "Policlinico - 994",
+        "description": "Course code: ML0279\nIntegrated course code: ML0276\nIntegrated course: FROM CLINICAL TO MOLECULAR BIOLOGY III\nTeacher: MANCUSO CESARE\nSource date: 15/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "122217437",
+        "source_date": "15/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0279",
+          "codiceCorsoIntegrato": "ML0276",
+          "idLezione": 121274362,
+          "idCalendarioAula": 122217437,
+          "matchKey": [
+            "ML0279",
+            "15/01/2027",
+            "18:00",
+            "19:30"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:29+00:00"
+      },
+      "event_signature": "3e323132026ad9fc73a405bc262e1db56b4fffb8ab6345a67cc3a8ec148faecc",
+      "first_seen_at_utc": "2026-12-16T01:49:29+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:53+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-121899732@codex": {
+      "uid": "unicatt-lesson-occurrence-121899732@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-121899732@codex",
+        "summary": "CLINICAL MANAGEMENT I (HEALTH CENTER RESIDENCY - FINAL TRAINING)",
+        "start": "2027-01-18T14:15:00+01:00",
+        "end": "2027-01-18T15:45:00+01:00",
+        "location": "Policlinico - 994",
+        "description": "Course code: ML000118\nIntegrated course code: ML0269\nIntegrated course: HEALTH CENTER RESIDENCY - FINAL TRAINING\nTeacher: GAMBASSI GIOVANNI\nSource date: 18/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "121899732",
+        "source_date": "18/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML000118",
+          "codiceCorsoIntegrato": "ML0269",
+          "idLezione": 121274342,
+          "idCalendarioAula": 121899732,
+          "matchKey": [
+            "ML000118",
+            "18/01/2027",
+            "14:15",
+            "15:45"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:29+00:00"
+      },
+      "event_signature": "e32d71ff366e01d8f577c7da80b5b56d3f7ac9c79530f2c23d017d218743bb62",
+      "first_seen_at_utc": "2026-12-16T01:49:29+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:53+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-121963122@codex": {
+      "uid": "unicatt-lesson-occurrence-121963122@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-121963122@codex",
+        "summary": "GENERAL SURGERY VII (HOSPITAL RESIDENCY - FINAL TRAINING)",
+        "start": "2027-01-18T15:45:00+01:00",
+        "end": "2027-01-18T18:45:00+01:00",
+        "location": "Policlinico - 994",
+        "description": "Course code: ML0287\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: BIONDI ALBERTO\nSource date: 18/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 03:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "121963122",
+        "source_date": "18/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0287",
+          "codiceCorsoIntegrato": "ML0282",
+          "idLezione": 121274377,
+          "idCalendarioAula": 121963122,
+          "matchKey": [
+            "ML0287",
+            "18/01/2027",
+            "15:45",
+            "18:45"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:29+00:00"
+      },
+      "event_signature": "a71ef9efe2a77e9332e6f6e7cdffda00ba0178dd4a3b1a5bf989d793f9a50211",
+      "first_seen_at_utc": "2026-12-16T01:49:29+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:53+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-121947760@codex": {
+      "uid": "unicatt-lesson-occurrence-121947760@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-121947760@codex",
+        "summary": "GENERAL SURGERY VI (HEALTH CENTER RESIDENCY - FINAL TRAINING)",
+        "start": "2027-01-19T14:15:00+01:00",
+        "end": "2027-01-19T16:30:00+01:00",
+        "location": "Policlinico - 994",
+        "description": "Course code: ML0274\nIntegrated course code: ML0269\nIntegrated course: HEALTH CENTER RESIDENCY - FINAL TRAINING\nTeacher: ROSA FAUSTO\nSource date: 19/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "121947760",
+        "source_date": "19/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0274",
+          "codiceCorsoIntegrato": "ML0269",
+          "idLezione": 121274369,
+          "idCalendarioAula": 121947760,
+          "matchKey": [
+            "ML0274",
+            "19/01/2027",
+            "14:15",
+            "16:30"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:29+00:00"
+      },
+      "event_signature": "67753c4f68d8d6ffe03da2bd0cb5234ee72d0c6bb5721be82a8725277ace65eb",
+      "first_seen_at_utc": "2026-12-16T01:49:29+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:53+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-121963158@codex": {
+      "uid": "unicatt-lesson-occurrence-121963158@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-121963158@codex",
+        "summary": "GENERAL SURGERY VII (HOSPITAL RESIDENCY - FINAL TRAINING)",
+        "start": "2027-01-19T16:30:00+01:00",
+        "end": "2027-01-19T18:45:00+01:00",
+        "location": "Policlinico - 994",
+        "description": "Course code: ML0287\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: SOFO LUIGI\nSource date: 19/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "121963158",
+        "source_date": "19/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0287",
+          "codiceCorsoIntegrato": "ML0282",
+          "idLezione": 121274381,
+          "idCalendarioAula": 121963158,
+          "matchKey": [
+            "ML0287",
+            "19/01/2027",
+            "16:30",
+            "18:45"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:29+00:00"
+      },
+      "event_signature": "e8eb1a350090b3e00a5b2e06e4b1fa914d0b65d36a2ad0660506ac3cb8cc4327",
+      "first_seen_at_utc": "2026-12-16T01:49:29+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:53+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-121841179@codex": {
+      "uid": "unicatt-lesson-occurrence-121841179@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-121841179@codex",
+        "summary": "INFECTIOUS DISEASES IV (FROM CLINICAL TO MOLECULAR BIOLOGY III)",
+        "start": "2027-01-20T14:15:00+01:00",
+        "end": "2027-01-20T16:30:00+01:00",
+        "location": "Policlinico - 994",
+        "description": "Course code: ML0281\nIntegrated course code: ML0276\nIntegrated course: FROM CLINICAL TO MOLECULAR BIOLOGY III\nTeacher: DE GAETANO DONATI KATLEEN\nSource date: 20/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "121841179",
+        "source_date": "20/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0281",
+          "codiceCorsoIntegrato": "ML0276",
+          "idLezione": 121274360,
+          "idCalendarioAula": 121841179,
+          "matchKey": [
+            "ML0281",
+            "20/01/2027",
+            "14:15",
+            "16:30"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:29+00:00"
+      },
+      "event_signature": "3ec9117b7f34b179db0e1b54b35c4fc9f85137c30ee1c94a311b268d26685b37",
+      "first_seen_at_utc": "2026-12-16T01:49:29+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:53+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-121963221@codex": {
+      "uid": "unicatt-lesson-occurrence-121963221@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-121963221@codex",
+        "summary": "GENERAL SURGERY VII (HOSPITAL RESIDENCY - FINAL TRAINING)",
+        "start": "2027-01-20T16:30:00+01:00",
+        "end": "2027-01-20T18:45:00+01:00",
+        "location": "Policlinico - 994",
+        "description": "Course code: ML0287\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: CAPRINO PAOLA\nSource date: 20/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "121963221",
+        "source_date": "20/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0287",
+          "codiceCorsoIntegrato": "ML0282",
+          "idLezione": 121274378,
+          "idCalendarioAula": 121963221,
+          "matchKey": [
+            "ML0287",
+            "20/01/2027",
+            "16:30",
+            "18:45"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:29+00:00"
+      },
+      "event_signature": "55ea30d06b4f5def232938a63936ee9f8f6335fe8a6239e622c8bed256cea884",
+      "first_seen_at_utc": "2026-12-16T01:49:29+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:53+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-121908373@codex": {
+      "uid": "unicatt-lesson-occurrence-121908373@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-121908373@codex",
+        "summary": "CLINICAL MANAGEMENT II (HOSPITAL RESIDENCY - FINAL TRAINING)",
+        "start": "2027-01-22T14:15:00+01:00",
+        "end": "2027-01-22T15:45:00+01:00",
+        "location": "Policlinico - 994",
+        "description": "Course code: ML000119\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: GAMBASSI GIOVANNI\nSource date: 22/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "121908373",
+        "source_date": "22/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML000119",
+          "codiceCorsoIntegrato": "ML0282",
+          "idLezione": 121274383,
+          "idCalendarioAula": 121908373,
+          "matchKey": [
+            "ML000119",
+            "22/01/2027",
+            "14:15",
+            "15:45"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:29+00:00"
+      },
+      "event_signature": "fa707391cc554816826c645d3b1373a70c5b4cdbcf843940c35971994eaf1218",
+      "first_seen_at_utc": "2026-12-16T01:49:29+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:53+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-121963243@codex": {
+      "uid": "unicatt-lesson-occurrence-121963243@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-121963243@codex",
+        "summary": "GENERAL SURGERY VII (HOSPITAL RESIDENCY - FINAL TRAINING)",
+        "start": "2027-01-22T15:45:00+01:00",
+        "end": "2027-01-22T18:00:00+01:00",
+        "location": "Policlinico - 994",
+        "description": "Course code: ML0287\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: QUERO GIUSEPPE\nSource date: 22/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "121963243",
+        "source_date": "22/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0287",
+          "codiceCorsoIntegrato": "ML0282",
+          "idLezione": 121274380,
+          "idCalendarioAula": 121963243,
+          "matchKey": [
+            "ML0287",
+            "22/01/2027",
+            "15:45",
+            "18:00"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:29+00:00"
+      },
+      "event_signature": "cc529b7b920a81b7cc3def170fcffc554607128972c5e80c40035a2d5adfd9cc",
+      "first_seen_at_utc": "2026-12-16T01:49:29+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:53+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-122297289@codex": {
+      "uid": "unicatt-lesson-occurrence-122297289@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-122297289@codex",
+        "summary": "RADIODIAGNOSTICS AND RADIOTHERAPY (HOSPITAL RESIDENCY - FINAL TRAINING)",
+        "start": "2027-01-22T18:00:00+01:00",
+        "end": "2027-01-22T19:30:00+01:00",
+        "location": "Policlinico - 994",
+        "description": "Course code: ML0288\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: CALDARELLA CARMELO\nSource date: 22/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "122297289",
+        "source_date": "22/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0288",
+          "codiceCorsoIntegrato": "ML0282",
+          "idLezione": 121274350,
+          "idCalendarioAula": 122297289,
+          "matchKey": [
+            "ML0288",
+            "22/01/2027",
+            "18:00",
+            "19:30"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:29+00:00"
+      },
+      "event_signature": "dfa049a4c0d8de7596f6665f704ba9f52b15b0b20780a4694470f98d38cabab3",
+      "first_seen_at_utc": "2026-12-16T01:49:29+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:53+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-121899736@codex": {
+      "uid": "unicatt-lesson-occurrence-121899736@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-121899736@codex",
+        "summary": "CLINICAL MANAGEMENT I (HEALTH CENTER RESIDENCY - FINAL TRAINING)",
+        "start": "2027-01-25T14:15:00+01:00",
+        "end": "2027-01-25T15:45:00+01:00",
+        "location": "Policlinico - 994",
+        "description": "Course code: ML000118\nIntegrated course code: ML0269\nIntegrated course: HEALTH CENTER RESIDENCY - FINAL TRAINING\nTeacher: GAMBASSI GIOVANNI\nSource date: 25/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "121899736",
+        "source_date": "25/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML000118",
+          "codiceCorsoIntegrato": "ML0269",
+          "idLezione": 121274342,
+          "idCalendarioAula": 121899736,
+          "matchKey": [
+            "ML000118",
+            "25/01/2027",
+            "14:15",
+            "15:45"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:29+00:00"
+      },
+      "event_signature": "fec60953b03299aa3ef8bc6682c60a0bf73f787b55d3dfc64abee092717eb082",
+      "first_seen_at_utc": "2026-12-16T01:49:29+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:53+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-121947728@codex": {
+      "uid": "unicatt-lesson-occurrence-121947728@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-121947728@codex",
+        "summary": "ANESTHESIOLOGY AND EMERGENCY MEDICINE II (HEALTH CENTER RESIDENCY - FINAL TRAINING)",
+        "start": "2027-01-25T15:45:00+01:00",
+        "end": "2027-01-25T18:00:00+01:00",
+        "location": "Policlinico - 994",
+        "description": "Course code: ML0275\nIntegrated course code: ML0269\nIntegrated course: HEALTH CENTER RESIDENCY - FINAL TRAINING\nTeacher: DE PASCALE GENNARO\nSource date: 25/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "121947728",
+        "source_date": "25/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0275",
+          "codiceCorsoIntegrato": "ML0269",
+          "idLezione": 121274339,
+          "idCalendarioAula": 121947728,
+          "matchKey": [
+            "ML0275",
+            "25/01/2027",
+            "15:45",
+            "18:00"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:29+00:00"
+      },
+      "event_signature": "5599c58b71c4da7b773b411e2c20d391e12cf132cbecb7a3dc95a50f59770327",
+      "first_seen_at_utc": "2026-12-16T01:49:29+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:53+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-121963403@codex": {
+      "uid": "unicatt-lesson-occurrence-121963403@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-121963403@codex",
+        "summary": "ANESTHESIOLOGY AND EMERGENCY MEDICINE II (HEALTH CENTER RESIDENCY - FINAL TRAINING)",
+        "start": "2027-01-25T18:00:00+01:00",
+        "end": "2027-01-25T19:30:00+01:00",
+        "location": "Policlinico - 994",
+        "description": "Course code: ML0275\nIntegrated course code: ML0269\nIntegrated course: HEALTH CENTER RESIDENCY - FINAL TRAINING\nTeacher: PIASTRA MARCO\nSource date: 25/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "121963403",
+        "source_date": "25/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0275",
+          "codiceCorsoIntegrato": "ML0269",
+          "idLezione": 121274341,
+          "idCalendarioAula": 121963403,
+          "matchKey": [
+            "ML0275",
+            "25/01/2027",
+            "18:00",
+            "19:30"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:29+00:00"
+      },
+      "event_signature": "364f7afa318f0077e89a74940dfb7d17021a657710be70e60e900fabee989da8",
+      "first_seen_at_utc": "2026-12-16T01:49:29+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:53+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-121947764@codex": {
+      "uid": "unicatt-lesson-occurrence-121947764@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-121947764@codex",
+        "summary": "GENERAL SURGERY VI (HEALTH CENTER RESIDENCY - FINAL TRAINING)",
+        "start": "2027-01-26T14:15:00+01:00",
+        "end": "2027-01-26T16:30:00+01:00",
+        "location": "Policlinico - 994",
+        "description": "Course code: ML0274\nIntegrated course code: ML0269\nIntegrated course: HEALTH CENTER RESIDENCY - FINAL TRAINING\nTeacher: ROSA FAUSTO\nSource date: 26/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "121947764",
+        "source_date": "26/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0274",
+          "codiceCorsoIntegrato": "ML0269",
+          "idLezione": 121274369,
+          "idCalendarioAula": 121947764,
+          "matchKey": [
+            "ML0274",
+            "26/01/2027",
+            "14:15",
+            "16:30"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:29+00:00"
+      },
+      "event_signature": "f0811f8579466808ab585fd04caf3cae919edfe36a3efa50a5bb3a129e34ee48",
+      "first_seen_at_utc": "2026-12-16T01:49:29+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:53+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-121963256@codex": {
+      "uid": "unicatt-lesson-occurrence-121963256@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-121963256@codex",
+        "summary": "GENERAL SURGERY VII (HOSPITAL RESIDENCY - FINAL TRAINING)",
+        "start": "2027-01-26T16:30:00+01:00",
+        "end": "2027-01-26T18:45:00+01:00",
+        "location": "Policlinico - 994",
+        "description": "Course code: ML0287\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: QUERO GIUSEPPE\nSource date: 26/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "121963256",
+        "source_date": "26/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0287",
+          "codiceCorsoIntegrato": "ML0282",
+          "idLezione": 121274380,
+          "idCalendarioAula": 121963256,
+          "matchKey": [
+            "ML0287",
+            "26/01/2027",
+            "16:30",
+            "18:45"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:29+00:00"
+      },
+      "event_signature": "0ae770fd890423a18c8f510123a40b54effcd4d48b158cf6a3ebd8db4051b52c",
+      "first_seen_at_utc": "2026-12-16T01:49:29+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:53+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-121945791@codex": {
+      "uid": "unicatt-lesson-occurrence-121945791@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-121945791@codex",
+        "summary": "GENERAL SURGERY VII (HOSPITAL RESIDENCY - FINAL TRAINING)",
+        "start": "2027-01-27T14:15:00+01:00",
+        "end": "2027-01-27T16:30:00+01:00",
+        "location": "Policlinico - 994",
+        "description": "Course code: ML0287\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: PACELLI FABIO\nSource date: 27/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "121945791",
+        "source_date": "27/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0287",
+          "codiceCorsoIntegrato": "ML0282",
+          "idLezione": 121274382,
+          "idCalendarioAula": 121945791,
+          "matchKey": [
+            "ML0287",
+            "27/01/2027",
+            "14:15",
+            "16:30"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:29+00:00"
+      },
+      "event_signature": "2572f6eaee9cf3bdbb1f489fcc1f48a90e9766548fc67962b77e1ac2a65a7a18",
+      "first_seen_at_utc": "2026-12-16T01:49:29+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:53+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-121963229@codex": {
+      "uid": "unicatt-lesson-occurrence-121963229@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-121963229@codex",
+        "summary": "GENERAL SURGERY VII (HOSPITAL RESIDENCY - FINAL TRAINING)",
+        "start": "2027-01-27T16:30:00+01:00",
+        "end": "2027-01-27T18:45:00+01:00",
+        "location": "Policlinico - 994",
+        "description": "Course code: ML0287\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: CAPRINO PAOLA\nSource date: 27/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "121963229",
+        "source_date": "27/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0287",
+          "codiceCorsoIntegrato": "ML0282",
+          "idLezione": 121274378,
+          "idCalendarioAula": 121963229,
+          "matchKey": [
+            "ML0287",
+            "27/01/2027",
+            "16:30",
+            "18:45"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:29+00:00"
+      },
+      "event_signature": "4c275f31cf81f9eb487b85f213fba7d69b23ae42d657791fb719fbddb6db2741",
+      "first_seen_at_utc": "2026-12-16T01:49:29+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:53+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-121908377@codex": {
+      "uid": "unicatt-lesson-occurrence-121908377@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-121908377@codex",
+        "summary": "CLINICAL MANAGEMENT II (HOSPITAL RESIDENCY - FINAL TRAINING)",
+        "start": "2027-01-29T14:15:00+01:00",
+        "end": "2027-01-29T15:45:00+01:00",
+        "location": "Policlinico - 994",
+        "description": "Course code: ML000119\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: GAMBASSI GIOVANNI\nSource date: 29/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "121908377",
+        "source_date": "29/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML000119",
+          "codiceCorsoIntegrato": "ML0282",
+          "idLezione": 121274383,
+          "idCalendarioAula": 121908377,
+          "matchKey": [
+            "ML000119",
+            "29/01/2027",
+            "14:15",
+            "15:45"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:29+00:00"
+      },
+      "event_signature": "8d3b01a660ab5920c6d31b8694f2b655a047d6fd5d53de3a3abb37aa81b5a24d",
+      "first_seen_at_utc": "2026-12-16T01:49:29+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:53+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-121963268@codex": {
+      "uid": "unicatt-lesson-occurrence-121963268@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-121963268@codex",
+        "summary": "GENERAL SURGERY VII (HOSPITAL RESIDENCY - FINAL TRAINING)",
+        "start": "2027-01-29T15:45:00+01:00",
+        "end": "2027-01-29T18:00:00+01:00",
+        "location": "Policlinico - 994",
+        "description": "Course code: ML0287\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: DI GIORGIO ANDREA\nSource date: 29/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "121963268",
+        "source_date": "29/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0287",
+          "codiceCorsoIntegrato": "ML0282",
+          "idLezione": 121274379,
+          "idCalendarioAula": 121963268,
+          "matchKey": [
+            "ML0287",
+            "29/01/2027",
+            "15:45",
+            "18:00"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:29+00:00"
+      },
+      "event_signature": "b56b8bb6478f9f11afc5f00409b5aeddd49413270904eeea2cdd489753e3ea1e",
+      "first_seen_at_utc": "2026-12-16T01:49:29+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:53+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-122301930@codex": {
+      "uid": "unicatt-lesson-occurrence-122301930@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-122301930@codex",
+        "summary": "PHYSICS V: MODERN PHYSICS (HOSPITAL RESIDENCY - FINAL TRAINING)",
+        "start": "2027-01-29T18:00:00+01:00",
+        "end": "2027-01-29T19:30:00+01:00",
+        "location": "Policlinico - 994",
+        "description": "Course code: ML0286\nIntegrated course code: ML0282\nIntegrated course: HOSPITAL RESIDENCY - FINAL TRAINING\nTeacher: CIASCA GABRIELE\nSource date: 29/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "122301930",
+        "source_date": "29/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0286",
+          "codiceCorsoIntegrato": "ML0282",
+          "idLezione": 121274337,
+          "idCalendarioAula": 122301930,
+          "matchKey": [
+            "ML0286",
+            "29/01/2027",
+            "18:00",
+            "19:30"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:29+00:00"
+      },
+      "event_signature": "c9a9f2cb8c279cb1891f88fbb15fa59e1bece760aed59c722bc0579145deb364",
+      "first_seen_at_utc": "2026-12-16T01:49:29+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:53+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    }
+  },
+  "last_alerts": []
+}

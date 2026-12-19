@@ -683,16 +683,61 @@ def annotate_mixed_slots(feed_id: str, rows: Iterable[dict[str, Any]]) -> list[d
     return copied
 
 
+def _replacement_key(row: dict[str, Any]) -> tuple[str, str, str, str]:
+    """Pair churned source rows by course/date/time only.
+
+    Location is deliberately excluded: a room change under a churned UID is
+    still the same scheduled event and must surface as ``event_updated``,
+    not as a cancellation of the old row plus a new duplicate. Mixed-slot
+    detection keeps using :func:`_event_logical_key` (with location).
+    """
+    metadata = row.get("metadata") if isinstance(row.get("metadata"), dict) else {}
+    match_key = metadata.get("matchKey")
+    if isinstance(match_key, list) and len(match_key) >= 4:
+        return (
+            str(match_key[0]).strip().casefold(),
+            str(match_key[1]).strip(),
+            str(match_key[2]).strip(),
+            str(match_key[3]).strip(),
+        )
+    return (
+        " ".join(str(row.get("summary") or "").split()).casefold(),
+        str(row.get("start") or "").strip(),
+        str(row.get("end") or "").strip(),
+        str(row.get("source_kind") or "").strip().casefold(),
+    )
+
+
+def _scheduled_signature(row: dict[str, Any]) -> str:
+    """Hash the scheduled facts only; exclude identity churn fields.
+
+    Excludes ``uid``, ``source_record_id`` and ``metadata`` (which carries
+    ``replaced_source_uid``) plus ``sequence``/``last_modified_utc``, so a
+    pure UID rename hashes equal and cannot re-alert every poll cycle.
+    """
+    payload = {
+        "summary": row.get("summary"),
+        "start": row.get("start"),
+        "end": row.get("end"),
+        "location": row.get("location"),
+        "description": row.get("description"),
+        "status": row.get("status"),
+        "source_kind": row.get("source_kind"),
+        "source_date": row.get("source_date"),
+    }
+    return hashlib.sha256(json.dumps(payload, sort_keys=True, ensure_ascii=False).encode("utf-8")).hexdigest()
+
+
 def _replacement_pairs(
     prior_ledger: dict[str, Any],
     fresh_rows: dict[str, dict[str, Any]],
     observed_dt: datetime,
 ) -> dict[str, str]:
     """Find one-to-one UID churn that represents the same scheduled event."""
-    candidates_by_key: dict[tuple[str, str, str, str, str], list[str]] = {}
+    candidates_by_key: dict[tuple[str, str, str, str], list[str]] = {}
     for uid, row in fresh_rows.items():
         if uid not in prior_ledger:
-            candidates_by_key.setdefault(_event_logical_key(row), []).append(uid)
+            candidates_by_key.setdefault(_replacement_key(row), []).append(uid)
 
     pairs: dict[str, str] = {}
     for old_uid, previous in prior_ledger.items():
@@ -706,7 +751,7 @@ def _replacement_pairs(
                 continue
         except (KeyError, TypeError, ValueError):
             continue
-        candidates = candidates_by_key.get(_event_logical_key(old_event), [])
+        candidates = candidates_by_key.get(_replacement_key(old_event), [])
         if len(candidates) == 1:
             pairs[old_uid] = candidates[0]
     return pairs
@@ -800,15 +845,23 @@ def apply_snapshot(
             replacement_metadata["replaced_source_uid"] = replacement_uid
             replacement_event["metadata"] = replacement_metadata
             ledger[uid] = change_record(previous, replacement_event, observed, present=True, retention_state="updated_source_uid")
-            alerts.append(
-                {
-                    "type": "event_updated",
-                    "uid": uid,
-                    "summary": replacement_event.get("summary", ""),
-                    "event": replacement_event,
-                    "previous_event": retained,
-                }
-            )
+            ledger[uid]["replacement_source_uid"] = replacement_uid
+            # Alert once when a replacement UID is first adopted, and again
+            # only if the scheduled facts actually change under churn. The
+            # published UID stays the original, so without this guard the
+            # same rename re-alerts on every poll forever (phantom churn).
+            already_adopted = previous.get("replacement_source_uid") == replacement_uid
+            scheduled_changed = _scheduled_signature(replacement_event) != _scheduled_signature(retained)
+            if not already_adopted or scheduled_changed:
+                alerts.append(
+                    {
+                        "type": "event_updated",
+                        "uid": uid,
+                        "summary": replacement_event.get("summary", ""),
+                        "event": replacement_event,
+                        "previous_event": retained,
+                    }
+                )
             continue
         missing_successes = int(previous.get("missing_successes") or 0) + 1
         is_past = parse_event_end(retained) <= observed_dt

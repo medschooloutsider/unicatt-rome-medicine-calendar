@@ -1,0 +1,192 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Codex Automation//UCSC Unicatt Calendar Broadcast//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UCSC Rome Medicine Year 4 Lessons
+X-WR-CALDESC:Current Rome LM-41 timetable for academic year 2026-27\; sou
+ rce course route 0H0B. Empty means no dates currently published\, not no
+  teaching. Entries are NOT erased as days pass. Past entries remain in p
+ lace indefinitely for future audit. Corrections and cancellations retain
+  event identity\; no rolling date cutoff is permitted for this or any fu
+ ture station.
+X-WR-TIMEZONE:Europe/Rome
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+X-LIC-LOCATION:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122259949@codex
+DTSTAMP:20261219T122351Z
+LAST-MODIFIED:20261216T014925Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270107T163000
+DTEND;TZID=Europe/Rome:20270107T180000
+SUMMARY:HUMAN EMBRIOLOGY AND BIOETHICS
+LOCATION:Giovanni XXIII - 6
+DESCRIPTION:Course code: AS000006\nTeacher: SACCHINI DARIO\nSource date: 
+ 07/01/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 01:30\nSource: 
+ https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson
+ \nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEntr
+ ies are NOT erased as days pass. Past entries remain in place indefinite
+ ly for future audit. Corrections and cancellations retain event identity
+ \; no rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122364541@codex
+DTSTAMP:20261219T122351Z
+LAST-MODIFIED:20261216T014925Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270114T141500
+DTEND;TZID=Europe/Rome:20270114T163000
+SUMMARY:HUMAN EMBRIOLOGY AND BIOETHICS
+LOCATION:Giovanni XXIII - 5
+DESCRIPTION:Course code: AS000006\nTeacher: TAMAGNONE LUCA\nSource date: 
+ 14/01/2027\nBuilding: Giovanni XXIII\nRoom: 5\nDuration: 02:15\nSource: 
+ https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson
+ \nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEntr
+ ies are NOT erased as days pass. Past entries remain in place indefinite
+ ly for future audit. Corrections and cancellations retain event identity
+ \; no rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122364542@codex
+DTSTAMP:20261219T122351Z
+LAST-MODIFIED:20261216T014925Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270118T150000
+DTEND;TZID=Europe/Rome:20270118T171500
+SUMMARY:HUMAN EMBRIOLOGY AND BIOETHICS
+LOCATION:Giovanni XXIII - 2
+DESCRIPTION:Course code: AS000006\nTeacher: SACCHINI DARIO\nSource date: 
+ 18/01/2027\nBuilding: Giovanni XXIII\nRoom: 2\nDuration: 02:15\nSource: 
+ https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson
+ \nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEntr
+ ies are NOT erased as days pass. Past entries remain in place indefinite
+ ly for future audit. Corrections and cancellations retain event identity
+ \; no rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122259963@codex
+DTSTAMP:20261219T122351Z
+LAST-MODIFIED:20261216T014925Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270121T141500
+DTEND;TZID=Europe/Rome:20270121T163000
+SUMMARY:HUMAN EMBRIOLOGY AND BIOETHICS
+LOCATION:Giovanni XXIII - 6
+DESCRIPTION:Course code: AS000006\nTeacher: SACCHINI DARIO\nSource date: 
+ 21/01/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 02:15\nSource: 
+ https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson
+ \nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEntr
+ ies are NOT erased as days pass. Past entries remain in place indefinite
+ ly for future audit. Corrections and cancellations retain event identity
+ \; no rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122314039@codex
+DTSTAMP:20261219T122351Z
+LAST-MODIFIED:20261216T014925Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270430T141500
+DTEND;TZID=Europe/Rome:20270430T163000
+SUMMARY:EMBRYOLOGY (MATERNAL AND CHILD HEALTH RESIDENCY)
+LOCATION:Policlinico - 615
+DESCRIPTION:Course code: ML0159\nIntegrated course code: ML0153\nIntegrat
+ ed course: MATERNAL AND CHILD HEALTH RESIDENCY\nTeacher: D'ALESSIO ALESS
+ IO\nSource date: 30/04/2027\nBuilding: Policlinico\nRoom: 615\nDuration:
+  02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSou
+ rce kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExer
+ cise: no\n\nEntries are NOT erased as days pass. Past entries remain in 
+ place indefinitely for future audit. Corrections and cancellations retai
+ n event identity\; no rolling date cutoff is permitted for this or any f
+ uture station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122314043@codex
+DTSTAMP:20261219T122351Z
+LAST-MODIFIED:20261216T014925Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270503T141500
+DTEND;TZID=Europe/Rome:20270503T163000
+SUMMARY:EMBRYOLOGY (MATERNAL AND CHILD HEALTH RESIDENCY)
+LOCATION:Policlinico - 615
+DESCRIPTION:Course code: ML0159\nIntegrated course code: ML0153\nIntegrat
+ ed course: MATERNAL AND CHILD HEALTH RESIDENCY\nTeacher: D'ALESSIO ALESS
+ IO\nSource date: 03/05/2027\nBuilding: Policlinico\nRoom: 615\nDuration:
+  02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSou
+ rce kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExer
+ cise: no\n\nEntries are NOT erased as days pass. Past entries remain in 
+ place indefinitely for future audit. Corrections and cancellations retai
+ n event identity\; no rolling date cutoff is permitted for this or any f
+ uture station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122314048@codex
+DTSTAMP:20261219T122351Z
+LAST-MODIFIED:20261216T014925Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270507T141500
+DTEND;TZID=Europe/Rome:20270507T163000
+SUMMARY:EMBRYOLOGY (MATERNAL AND CHILD HEALTH RESIDENCY)
+LOCATION:Policlinico - 615
+DESCRIPTION:Course code: ML0159\nIntegrated course code: ML0153\nIntegrat
+ ed course: MATERNAL AND CHILD HEALTH RESIDENCY\nTeacher: D'ALESSIO ALESS
+ IO\nSource date: 07/05/2027\nBuilding: Policlinico\nRoom: 615\nDuration:
+  02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSou
+ rce kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExer
+ cise: no\n\nEntries are NOT erased as days pass. Past entries remain in 
+ place indefinitely for future audit. Corrections and cancellations retai
+ n event identity\; no rolling date cutoff is permitted for this or any f
+ uture station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122314052@codex
+DTSTAMP:20261219T122351Z
+LAST-MODIFIED:20261216T014925Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270514T141500
+DTEND;TZID=Europe/Rome:20270514T163000
+SUMMARY:EMBRYOLOGY (MATERNAL AND CHILD HEALTH RESIDENCY)
+LOCATION:Policlinico - 615
+DESCRIPTION:Course code: ML0159\nIntegrated course code: ML0153\nIntegrat
+ ed course: MATERNAL AND CHILD HEALTH RESIDENCY\nTeacher: D'ALESSIO ALESS
+ IO\nSource date: 14/05/2027\nBuilding: Policlinico\nRoom: 615\nDuration:
+  02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSou
+ rce kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExer
+ cise: no\n\nEntries are NOT erased as days pass. Past entries remain in 
+ place indefinitely for future audit. Corrections and cancellations retai
+ n event identity\; no rolling date cutoff is permitted for this or any f
+ uture station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

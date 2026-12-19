@@ -1,0 +1,4557 @@
+{
+  "version": 1,
+  "feed_id": "year5-lessons",
+  "updated_at_utc": "2026-12-19T12:23:51+00:00",
+  "last_successful_fetch_at_utc": "2026-12-19T12:23:51+00:00",
+  "last_publication_at_utc": "2026-12-19T12:23:51+00:00",
+  "last_failed_at_utc": null,
+  "last_error": null,
+  "consecutive_failures": 0,
+  "health": "healthy",
+  "stale": false,
+  "source_snapshot_hash": "ea9d0a78fd32bc1806435954cc9597de7d96bf9d7c188cb4152fd67edcc2313e",
+  "last_published_source_snapshot_hash": "ea9d0a78fd32bc1806435954cc9597de7d96bf9d7c188cb4152fd67edcc2313e",
+  "published_ics_hash": "45891bff5168103c9b521fa04aad995fb6d82fcd3fc019c04d618eb1ec5f286b",
+  "published_event_count": 63,
+  "published_events": [
+    {
+      "uid": "unicatt-lesson-occurrence-122360504@codex",
+      "summary": "RHEUMATOLOGY PROFESSIONAL TRAINING (MEDICINE RESIDENCY II)",
+      "start": "2027-01-07T09:00:00+01:00",
+      "end": "2027-01-07T11:30:00+01:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0198\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: BOSELLO SILVIA LAURA\nSource date: 07/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 02:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122360504",
+      "source_date": "07/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0198",
+        "codiceCorsoIntegrato": "ML0194",
+        "idLezione": 121191063,
+        "idCalendarioAula": 122360504,
+        "matchKey": [
+          "ML0198",
+          "07/01/2027",
+          "09:00",
+          "11:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:27+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122360508@codex",
+      "summary": "RHEUMATOLOGY PROFESSIONAL TRAINING (MEDICINE RESIDENCY II)",
+      "start": "2027-01-08T09:00:00+01:00",
+      "end": "2027-01-08T11:30:00+01:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0198\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: BOSELLO SILVIA LAURA\nSource date: 08/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 02:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122360508",
+      "source_date": "08/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0198",
+        "codiceCorsoIntegrato": "ML0194",
+        "idLezione": 121191063,
+        "idCalendarioAula": 122360508,
+        "matchKey": [
+          "ML0198",
+          "08/01/2027",
+          "09:00",
+          "11:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:27+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121890549@codex",
+      "summary": "ONCOLOGY (MEDICINE RESIDENCY II)",
+      "start": "2027-01-08T14:15:00+01:00",
+      "end": "2027-01-08T16:30:00+01:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0203\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: SCHINZARI GIOVANNI\nSource date: 08/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121890549",
+      "source_date": "08/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0203",
+        "codiceCorsoIntegrato": "ML0194",
+        "idLezione": 121190987,
+        "idCalendarioAula": 121890549,
+        "matchKey": [
+          "ML0203",
+          "08/01/2027",
+          "14:15",
+          "16:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:27+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121942932@codex",
+      "summary": "GENERAL SURGERY III (CLINICAL CENTER RESIDENCY II)",
+      "start": "2027-01-08T16:30:00+01:00",
+      "end": "2027-01-08T18:00:00+01:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0182\nIntegrated course code: ML0178\nIntegrated course: CLINICAL CENTER RESIDENCY II\nTeacher: COZZA VALERIO\nSource date: 08/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121942932",
+      "source_date": "08/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0182",
+        "codiceCorsoIntegrato": "ML0178",
+        "idLezione": 121190947,
+        "idCalendarioAula": 121942932,
+        "matchKey": [
+          "ML0182",
+          "08/01/2027",
+          "16:30",
+          "18:00"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:27+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122360512@codex",
+      "summary": "RHEUMATOLOGY PROFESSIONAL TRAINING (MEDICINE RESIDENCY II)",
+      "start": "2027-01-11T09:00:00+01:00",
+      "end": "2027-01-11T11:30:00+01:00",
+      "location": "Policlinico - 994",
+      "description": "Course code: ML0198\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: BOSELLO SILVIA LAURA\nSource date: 11/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 02:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122360512",
+      "source_date": "11/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0198",
+        "codiceCorsoIntegrato": "ML0194",
+        "idLezione": 121191063,
+        "idCalendarioAula": 122360512,
+        "matchKey": [
+          "ML0198",
+          "11/01/2027",
+          "09:00",
+          "11:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:27+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121854746@codex",
+      "summary": "PATHOLOGY III (FROM CLINICAL TO MOLECULAR BIOLOGY II)",
+      "start": "2027-01-11T14:15:00+01:00",
+      "end": "2027-01-11T15:45:00+01:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML5261\nIntegrated course code: ML5202\nIntegrated course: FROM CLINICAL TO MOLECULAR BIOLOGY II\nTeacher: ROSSI ESTHER\nSource date: 11/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121854746",
+      "source_date": "11/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML5261",
+        "codiceCorsoIntegrato": "ML5202",
+        "idLezione": 121190965,
+        "idCalendarioAula": 121854746,
+        "matchKey": [
+          "ML5261",
+          "11/01/2027",
+          "14:15",
+          "15:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:27+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121942984@codex",
+      "summary": "GENERAL SURGERY III (CLINICAL CENTER RESIDENCY II)",
+      "start": "2027-01-11T15:45:00+01:00",
+      "end": "2027-01-11T18:00:00+01:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0182\nIntegrated course code: ML0178\nIntegrated course: CLINICAL CENTER RESIDENCY II\nTeacher: ROSA FAUSTO\nSource date: 11/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121942984",
+      "source_date": "11/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0182",
+        "codiceCorsoIntegrato": "ML0178",
+        "idLezione": 121190946,
+        "idCalendarioAula": 121942984,
+        "matchKey": [
+          "ML0182",
+          "11/01/2027",
+          "15:45",
+          "18:00"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:27+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122360391@codex",
+      "summary": "DERMATOLOGY (MEDICINE RESIDENCY II)",
+      "start": "2027-01-11T18:00:00+01:00",
+      "end": "2027-01-11T19:30:00+01:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0211\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: PERIS KETTY\nSource date: 11/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122360391",
+      "source_date": "11/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0211",
+        "codiceCorsoIntegrato": "ML0194",
+        "idLezione": 121191025,
+        "idCalendarioAula": 122360391,
+        "matchKey": [
+          "ML0211",
+          "11/01/2027",
+          "18:00",
+          "19:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:27+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121918968@codex",
+      "summary": "ODONTOSTOMATOLOGY AND MAXILLOFACIAL SURGERY (SURGERY RESIDENCY I)",
+      "start": "2027-01-12T14:15:00+01:00",
+      "end": "2027-01-12T16:30:00+01:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0302\nIntegrated course code: ML0297\nIntegrated course: SURGERY RESIDENCY I\nTeacher: MORO ALESSANDRO\nSource date: 12/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121918968",
+      "source_date": "12/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0302",
+        "codiceCorsoIntegrato": "ML0297",
+        "idLezione": 121190962,
+        "idCalendarioAula": 121918968,
+        "matchKey": [
+          "ML0302",
+          "12/01/2027",
+          "14:15",
+          "16:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:27+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121890545@codex",
+      "summary": "ONCOLOGY (MEDICINE RESIDENCY II)",
+      "start": "2027-01-12T16:30:00+01:00",
+      "end": "2027-01-12T18:00:00+01:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0203\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: SCHINZARI GIOVANNI\nSource date: 12/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121890545",
+      "source_date": "12/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0203",
+        "codiceCorsoIntegrato": "ML0194",
+        "idLezione": 121190987,
+        "idCalendarioAula": 121890545,
+        "matchKey": [
+          "ML0203",
+          "12/01/2027",
+          "16:30",
+          "18:00"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:27+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121889521@codex",
+      "summary": "RHEUMATOLOGY (MEDICINE RESIDENCY II)",
+      "start": "2027-01-12T18:00:00+01:00",
+      "end": "2027-01-12T19:30:00+01:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0207\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: BOSELLO SILVIA LAURA\nSource date: 12/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121889521",
+      "source_date": "12/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0207",
+        "codiceCorsoIntegrato": "ML0194",
+        "idLezione": 121190981,
+        "idCalendarioAula": 121889521,
+        "matchKey": [
+          "ML0207",
+          "12/01/2027",
+          "18:00",
+          "19:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:27+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121942972@codex",
+      "summary": "FROM DIAGNOSIS TO CLINICAL CARE II (CLINICAL CENTER RESIDENCY II)",
+      "start": "2027-01-13T14:15:00+01:00",
+      "end": "2027-01-13T15:45:00+01:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML000117\nIntegrated course code: ML0178\nIntegrated course: CLINICAL CENTER RESIDENCY II\nTeacher: DE CRISTOFARO RAIMONDO\nSource date: 13/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121942972",
+      "source_date": "13/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML000117",
+        "codiceCorsoIntegrato": "ML0178",
+        "idLezione": 121190952,
+        "idCalendarioAula": 121942972,
+        "matchKey": [
+          "ML000117",
+          "13/01/2027",
+          "14:15",
+          "15:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:27+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121918976@codex",
+      "summary": "ODONTOSTOMATOLOGY AND MAXILLOFACIAL SURGERY (SURGERY RESIDENCY I)",
+      "start": "2027-01-13T15:45:00+01:00",
+      "end": "2027-01-13T18:00:00+01:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0302\nIntegrated course code: ML0297\nIntegrated course: SURGERY RESIDENCY I\nTeacher: MORO ALESSANDRO\nSource date: 13/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121918976",
+      "source_date": "13/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0302",
+        "codiceCorsoIntegrato": "ML0297",
+        "idLezione": 121190962,
+        "idCalendarioAula": 121918976,
+        "matchKey": [
+          "ML0302",
+          "13/01/2027",
+          "15:45",
+          "18:00"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:27+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121889525@codex",
+      "summary": "RHEUMATOLOGY (MEDICINE RESIDENCY II)",
+      "start": "2027-01-13T18:00:00+01:00",
+      "end": "2027-01-13T19:30:00+01:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0207\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: BOSELLO SILVIA LAURA\nSource date: 13/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121889525",
+      "source_date": "13/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0207",
+        "codiceCorsoIntegrato": "ML0194",
+        "idLezione": 121190981,
+        "idCalendarioAula": 121889525,
+        "matchKey": [
+          "ML0207",
+          "13/01/2027",
+          "18:00",
+          "19:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:27+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121890794@codex",
+      "summary": "ONCOLOGY (MEDICINE RESIDENCY II)",
+      "start": "2027-01-15T14:15:00+01:00",
+      "end": "2027-01-15T16:30:00+01:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0203\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: CASSANO ALESSANDRA\nSource date: 15/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121890794",
+      "source_date": "15/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0203",
+        "codiceCorsoIntegrato": "ML0194",
+        "idLezione": 121190985,
+        "idCalendarioAula": 121890794,
+        "matchKey": [
+          "ML0203",
+          "15/01/2027",
+          "14:15",
+          "16:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:27+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121942890@codex",
+      "summary": "GENERAL SURGERY III (CLINICAL CENTER RESIDENCY II)",
+      "start": "2027-01-15T16:30:00+01:00",
+      "end": "2027-01-15T18:00:00+01:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0182\nIntegrated course code: ML0178\nIntegrated course: CLINICAL CENTER RESIDENCY II\nTeacher: FAMILIARI PIETRO\nSource date: 15/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121942890",
+      "source_date": "15/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0182",
+        "codiceCorsoIntegrato": "ML0178",
+        "idLezione": 121190948,
+        "idCalendarioAula": 121942890,
+        "matchKey": [
+          "ML0182",
+          "15/01/2027",
+          "16:30",
+          "18:00"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:27+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122296907@codex",
+      "summary": "RHEUMATOLOGY (MEDICINE RESIDENCY II)",
+      "start": "2027-01-15T18:00:00+01:00",
+      "end": "2027-01-15T19:30:00+01:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0207\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: D'AGOSTINO MARIA ANTONIETTA\nSource date: 15/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122296907",
+      "source_date": "15/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0207",
+        "codiceCorsoIntegrato": "ML0194",
+        "idLezione": 121190980,
+        "idCalendarioAula": 122296907,
+        "matchKey": [
+          "ML0207",
+          "15/01/2027",
+          "18:00",
+          "19:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:27+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122360516@codex",
+      "summary": "RHEUMATOLOGY PROFESSIONAL TRAINING (MEDICINE RESIDENCY II)",
+      "start": "2027-01-18T09:00:00+01:00",
+      "end": "2027-01-18T11:30:00+01:00",
+      "location": "Policlinico - 994",
+      "description": "Course code: ML0198\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: BOSELLO SILVIA LAURA\nSource date: 18/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 02:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122360516",
+      "source_date": "18/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0198",
+        "codiceCorsoIntegrato": "ML0194",
+        "idLezione": 121191063,
+        "idCalendarioAula": 122360516,
+        "matchKey": [
+          "ML0198",
+          "18/01/2027",
+          "09:00",
+          "11:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:27+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121854750@codex",
+      "summary": "PATHOLOGY III (FROM CLINICAL TO MOLECULAR BIOLOGY II)",
+      "start": "2027-01-18T14:15:00+01:00",
+      "end": "2027-01-18T15:45:00+01:00",
+      "location": "Policlinico - 715",
+      "description": "Course code: ML5261\nIntegrated course code: ML5202\nIntegrated course: FROM CLINICAL TO MOLECULAR BIOLOGY II\nTeacher: ROSSI ESTHER\nSource date: 18/01/2027\nBuilding: Policlinico\nRoom: 715\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121854750",
+      "source_date": "18/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML5261",
+        "codiceCorsoIntegrato": "ML5202",
+        "idLezione": 121190965,
+        "idCalendarioAula": 121854750,
+        "matchKey": [
+          "ML5261",
+          "18/01/2027",
+          "14:15",
+          "15:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:27+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122040023@codex",
+      "summary": "OTOLARYNGOLOGY (SURGERY RESIDENCY I)",
+      "start": "2027-01-18T15:45:00+01:00",
+      "end": "2027-01-18T18:00:00+01:00",
+      "location": "Policlinico - 715",
+      "description": "Course code: ML0304\nIntegrated course code: ML0297\nIntegrated course: SURGERY RESIDENCY I\nTeacher: SERGI BRUNO\nSource date: 18/01/2027\nBuilding: Policlinico\nRoom: 715\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122040023",
+      "source_date": "18/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0304",
+        "codiceCorsoIntegrato": "ML0297",
+        "idLezione": 121190960,
+        "idCalendarioAula": 122040023,
+        "matchKey": [
+          "ML0304",
+          "18/01/2027",
+          "15:45",
+          "18:00"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:27+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122360404@codex",
+      "summary": "DERMATOLOGY (MEDICINE RESIDENCY II)",
+      "start": "2027-01-18T18:00:00+01:00",
+      "end": "2027-01-18T19:30:00+01:00",
+      "location": "Policlinico - 806",
+      "description": "Course code: ML0211\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: PERIS KETTY\nSource date: 18/01/2027\nBuilding: Policlinico\nRoom: 806\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122360404",
+      "source_date": "18/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0211",
+        "codiceCorsoIntegrato": "ML0194",
+        "idLezione": 121191025,
+        "idCalendarioAula": 122360404,
+        "matchKey": [
+          "ML0211",
+          "18/01/2027",
+          "18:00",
+          "19:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:27+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122360520@codex",
+      "summary": "RHEUMATOLOGY PROFESSIONAL TRAINING (MEDICINE RESIDENCY II)",
+      "start": "2027-01-19T09:00:00+01:00",
+      "end": "2027-01-19T11:30:00+01:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0198\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: BOSELLO SILVIA LAURA\nSource date: 19/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 02:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122360520",
+      "source_date": "19/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0198",
+        "codiceCorsoIntegrato": "ML0194",
+        "idLezione": 121191063,
+        "idCalendarioAula": 122360520,
+        "matchKey": [
+          "ML0198",
+          "19/01/2027",
+          "09:00",
+          "11:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:27+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121918996@codex",
+      "summary": "ODONTOSTOMATOLOGY AND MAXILLOFACIAL SURGERY (SURGERY RESIDENCY I)",
+      "start": "2027-01-19T14:15:00+01:00",
+      "end": "2027-01-19T16:30:00+01:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0302\nIntegrated course code: ML0297\nIntegrated course: SURGERY RESIDENCY I\nTeacher: PATINI ROMEO\nSource date: 19/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121918996",
+      "source_date": "19/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0302",
+        "codiceCorsoIntegrato": "ML0297",
+        "idLezione": 121190963,
+        "idCalendarioAula": 121918996,
+        "matchKey": [
+          "ML0302",
+          "19/01/2027",
+          "14:15",
+          "16:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:27+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121890798@codex",
+      "summary": "ONCOLOGY (MEDICINE RESIDENCY II)",
+      "start": "2027-01-19T16:30:00+01:00",
+      "end": "2027-01-19T18:00:00+01:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0203\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: CASSANO ALESSANDRA\nSource date: 19/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121890798",
+      "source_date": "19/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0203",
+        "codiceCorsoIntegrato": "ML0194",
+        "idLezione": 121190985,
+        "idCalendarioAula": 121890798,
+        "matchKey": [
+          "ML0203",
+          "19/01/2027",
+          "16:30",
+          "18:00"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:27+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122309340@codex",
+      "summary": "DERMATOLOGY (MEDICINE RESIDENCY II)",
+      "start": "2027-01-19T18:00:00+01:00",
+      "end": "2027-01-19T19:30:00+01:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0211\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: DE SIMONE CLARA\nSource date: 19/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122309340",
+      "source_date": "19/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0211",
+        "codiceCorsoIntegrato": "ML0194",
+        "idLezione": 121191024,
+        "idCalendarioAula": 122309340,
+        "matchKey": [
+          "ML0211",
+          "19/01/2027",
+          "18:00",
+          "19:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:27+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122360524@codex",
+      "summary": "RHEUMATOLOGY PROFESSIONAL TRAINING (MEDICINE RESIDENCY II)",
+      "start": "2027-01-20T09:00:00+01:00",
+      "end": "2027-01-20T11:30:00+01:00",
+      "location": "Policlinico - 615",
+      "description": "Course code: ML0198\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: BOSELLO SILVIA LAURA\nSource date: 20/01/2027\nBuilding: Policlinico\nRoom: 615\nDuration: 02:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122360524",
+      "source_date": "20/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0198",
+        "codiceCorsoIntegrato": "ML0194",
+        "idLezione": 121191063,
+        "idCalendarioAula": 122360524,
+        "matchKey": [
+          "ML0198",
+          "20/01/2027",
+          "09:00",
+          "11:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:27+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121919004@codex",
+      "summary": "ODONTOSTOMATOLOGY AND MAXILLOFACIAL SURGERY (SURGERY RESIDENCY I)",
+      "start": "2027-01-20T15:45:00+01:00",
+      "end": "2027-01-20T18:00:00+01:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0302\nIntegrated course code: ML0297\nIntegrated course: SURGERY RESIDENCY I\nTeacher: PATINI ROMEO\nSource date: 20/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121919004",
+      "source_date": "20/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0302",
+        "codiceCorsoIntegrato": "ML0297",
+        "idLezione": 121190963,
+        "idCalendarioAula": 121919004,
+        "matchKey": [
+          "ML0302",
+          "20/01/2027",
+          "15:45",
+          "18:00"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:27+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121890802@codex",
+      "summary": "ONCOLOGY (MEDICINE RESIDENCY II)",
+      "start": "2027-01-20T18:00:00+01:00",
+      "end": "2027-01-20T19:30:00+01:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0203\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: CASSANO ALESSANDRA\nSource date: 20/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121890802",
+      "source_date": "20/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0203",
+        "codiceCorsoIntegrato": "ML0194",
+        "idLezione": 121190985,
+        "idCalendarioAula": 121890802,
+        "matchKey": [
+          "ML0203",
+          "20/01/2027",
+          "18:00",
+          "19:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:27+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121890806@codex",
+      "summary": "ONCOLOGY (MEDICINE RESIDENCY II)",
+      "start": "2027-01-22T14:15:00+01:00",
+      "end": "2027-01-22T16:30:00+01:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0203\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: CASSANO ALESSANDRA\nSource date: 22/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121890806",
+      "source_date": "22/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0203",
+        "codiceCorsoIntegrato": "ML0194",
+        "idLezione": 121190985,
+        "idCalendarioAula": 121890806,
+        "matchKey": [
+          "ML0203",
+          "22/01/2027",
+          "14:15",
+          "16:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:27+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122162096@codex",
+      "summary": "OPHTHALMOLOGY (SURGERY RESIDENCY I)",
+      "start": "2027-01-22T16:30:00+01:00",
+      "end": "2027-01-22T18:00:00+01:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0303\nIntegrated course code: ML0297\nIntegrated course: SURGERY RESIDENCY I\nTeacher: PAGLIARA MONICA MARIA\nSource date: 22/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122162096",
+      "source_date": "22/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0303",
+        "codiceCorsoIntegrato": "ML0297",
+        "idLezione": 121941017,
+        "idCalendarioAula": 122162096,
+        "matchKey": [
+          "ML0303",
+          "22/01/2027",
+          "16:30",
+          "18:00"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:27+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122369459@codex",
+      "summary": "INFECTIOUS DISEASES III (MEDICINE RESIDENCY II)",
+      "start": "2027-03-01T17:15:00+01:00",
+      "end": "2027-03-01T18:45:00+01:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0210\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: LUCIA MOTHANJE BARBARA PATRICIA\nSource date: 01/03/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122369459",
+      "source_date": "01/03/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0210",
+        "codiceCorsoIntegrato": "ML0194",
+        "idLezione": 121190988,
+        "idCalendarioAula": 122369459,
+        "matchKey": [
+          "ML0210",
+          "01/03/2027",
+          "17:15",
+          "18:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-17T12:31:34+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122369463@codex",
+      "summary": "INFECTIOUS DISEASES III (MEDICINE RESIDENCY II)",
+      "start": "2027-03-03T14:15:00+01:00",
+      "end": "2027-03-03T15:45:00+01:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0210\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: LUCIA MOTHANJE BARBARA PATRICIA\nSource date: 03/03/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122369463",
+      "source_date": "03/03/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0210",
+        "codiceCorsoIntegrato": "ML0194",
+        "idLezione": 121190988,
+        "idCalendarioAula": 122369463,
+        "matchKey": [
+          "ML0210",
+          "03/03/2027",
+          "14:15",
+          "15:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-17T12:31:34+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122369467@codex",
+      "summary": "INFECTIOUS DISEASES III (MEDICINE RESIDENCY II)",
+      "start": "2027-03-05T14:15:00+01:00",
+      "end": "2027-03-05T15:45:00+01:00",
+      "location": "Policlinico - 994",
+      "description": "Course code: ML0210\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: LUCIA MOTHANJE BARBARA PATRICIA\nSource date: 05/03/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122369467",
+      "source_date": "05/03/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0210",
+        "codiceCorsoIntegrato": "ML0194",
+        "idLezione": 121190988,
+        "idCalendarioAula": 122369467,
+        "matchKey": [
+          "ML0210",
+          "05/03/2027",
+          "14:15",
+          "15:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-17T12:31:34+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122369532@codex",
+      "summary": "INFECTIOUS DISEASES III (MEDICINE RESIDENCY II)",
+      "start": "2027-03-08T17:15:00+01:00",
+      "end": "2027-03-08T18:45:00+01:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0210\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: CELANI LUIGI\nSource date: 08/03/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122369532",
+      "source_date": "08/03/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0210",
+        "codiceCorsoIntegrato": "ML0194",
+        "idLezione": 122308206,
+        "idCalendarioAula": 122369532,
+        "matchKey": [
+          "ML0210",
+          "08/03/2027",
+          "17:15",
+          "18:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-17T14:10:35+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122369537@codex",
+      "summary": "INFECTIOUS DISEASES III (MEDICINE RESIDENCY II)",
+      "start": "2027-03-10T14:15:00+01:00",
+      "end": "2027-03-10T15:45:00+01:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0210\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: CELANI LUIGI\nSource date: 10/03/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122369537",
+      "source_date": "10/03/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0210",
+        "codiceCorsoIntegrato": "ML0194",
+        "idLezione": 122308206,
+        "idCalendarioAula": 122369537,
+        "matchKey": [
+          "ML0210",
+          "10/03/2027",
+          "14:15",
+          "15:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-17T14:10:35+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122369542@codex",
+      "summary": "INFECTIOUS DISEASES III (MEDICINE RESIDENCY II)",
+      "start": "2027-03-12T14:15:00+01:00",
+      "end": "2027-03-12T15:45:00+01:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0210\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: CELANI LUIGI\nSource date: 12/03/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122369542",
+      "source_date": "12/03/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0210",
+        "codiceCorsoIntegrato": "ML0194",
+        "idLezione": 122308206,
+        "idCalendarioAula": 122369542,
+        "matchKey": [
+          "ML0210",
+          "12/03/2027",
+          "14:15",
+          "15:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-17T14:10:35+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122369582@codex",
+      "summary": "GERIATRICS (MEDICINE RESIDENCY II)",
+      "start": "2027-03-15T17:15:00+01:00",
+      "end": "2027-03-15T18:45:00+01:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0209\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: MARZETTI EMANUELE\nSource date: 15/03/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122369582",
+      "source_date": "15/03/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0209",
+        "codiceCorsoIntegrato": "ML0194",
+        "idLezione": 121191013,
+        "idCalendarioAula": 122369582,
+        "matchKey": [
+          "ML0209",
+          "15/03/2027",
+          "17:15",
+          "18:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-17T14:10:35+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122369586@codex",
+      "summary": "GERIATRICS (MEDICINE RESIDENCY II)",
+      "start": "2027-03-17T14:15:00+01:00",
+      "end": "2027-03-17T15:00:00+01:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0209\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: MARZETTI EMANUELE\nSource date: 17/03/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 00:45\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122369586",
+      "source_date": "17/03/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0209",
+        "codiceCorsoIntegrato": "ML0194",
+        "idLezione": 121191013,
+        "idCalendarioAula": 122369586,
+        "matchKey": [
+          "ML0209",
+          "17/03/2027",
+          "14:15",
+          "15:00"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-17T14:10:35+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122369590@codex",
+      "summary": "GERIATRICS (MEDICINE RESIDENCY II)",
+      "start": "2027-04-05T17:15:00+02:00",
+      "end": "2027-04-05T18:45:00+02:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0209\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: ZUCCALA' GIUSEPPE\nSource date: 05/04/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122369590",
+      "source_date": "05/04/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0209",
+        "codiceCorsoIntegrato": "ML0194",
+        "idLezione": 121191010,
+        "idCalendarioAula": 122369590,
+        "matchKey": [
+          "ML0209",
+          "05/04/2027",
+          "17:15",
+          "18:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-17T14:10:35+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122369598@codex",
+      "summary": "GERIATRICS (MEDICINE RESIDENCY II)",
+      "start": "2027-04-09T14:15:00+02:00",
+      "end": "2027-04-09T15:45:00+02:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0209\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: ONDER GRAZIANO\nSource date: 09/04/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122369598",
+      "source_date": "09/04/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0209",
+        "codiceCorsoIntegrato": "ML0194",
+        "idLezione": 121191012,
+        "idCalendarioAula": 122369598,
+        "matchKey": [
+          "ML0209",
+          "09/04/2027",
+          "14:15",
+          "15:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-17T14:10:35+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122369594@codex",
+      "summary": "GERIATRICS (MEDICINE RESIDENCY II)",
+      "start": "2027-04-12T17:15:00+02:00",
+      "end": "2027-04-12T18:00:00+02:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0209\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: ZUCCALA' GIUSEPPE\nSource date: 12/04/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 00:45\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122369594",
+      "source_date": "12/04/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0209",
+        "codiceCorsoIntegrato": "ML0194",
+        "idLezione": 121191010,
+        "idCalendarioAula": 122369594,
+        "matchKey": [
+          "ML0209",
+          "12/04/2027",
+          "17:15",
+          "18:00"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-17T14:10:35+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122369606@codex",
+      "summary": "GERIATRICS (MEDICINE RESIDENCY II)",
+      "start": "2027-04-14T14:15:00+02:00",
+      "end": "2027-04-14T15:45:00+02:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0209\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: LANDI FRANCESCO\nSource date: 14/04/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122369606",
+      "source_date": "14/04/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0209",
+        "codiceCorsoIntegrato": "ML0194",
+        "idLezione": 121191011,
+        "idCalendarioAula": 122369606,
+        "matchKey": [
+          "ML0209",
+          "14/04/2027",
+          "14:15",
+          "15:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-17T14:10:35+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122369610@codex",
+      "summary": "GERIATRICS (MEDICINE RESIDENCY II)",
+      "start": "2027-04-16T14:15:00+02:00",
+      "end": "2027-04-16T15:00:00+02:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0209\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: LANDI FRANCESCO\nSource date: 16/04/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 00:45\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122369610",
+      "source_date": "16/04/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0209",
+        "codiceCorsoIntegrato": "ML0194",
+        "idLezione": 121191011,
+        "idCalendarioAula": 122369610,
+        "matchKey": [
+          "ML0209",
+          "16/04/2027",
+          "14:15",
+          "15:00"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-17T14:10:35+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122369602@codex",
+      "summary": "GERIATRICS (MEDICINE RESIDENCY II)",
+      "start": "2027-04-16T15:00:00+02:00",
+      "end": "2027-04-16T15:45:00+02:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0209\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: ONDER GRAZIANO\nSource date: 16/04/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 00:45\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122369602",
+      "source_date": "16/04/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0209",
+        "codiceCorsoIntegrato": "ML0194",
+        "idLezione": 121191012,
+        "idCalendarioAula": 122369602,
+        "matchKey": [
+          "ML0209",
+          "16/04/2027",
+          "15:00",
+          "15:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-17T14:10:35+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122369614@codex",
+      "summary": "PNEUMOLOGY (MEDICINE RESIDENCY II)",
+      "start": "2027-04-19T17:15:00+02:00",
+      "end": "2027-04-19T18:45:00+02:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0204\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: COMES ALESSIA\nSource date: 19/04/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122369614",
+      "source_date": "19/04/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0204",
+        "codiceCorsoIntegrato": "ML0194",
+        "idLezione": 121191021,
+        "idCalendarioAula": 122369614,
+        "matchKey": [
+          "ML0204",
+          "19/04/2027",
+          "17:15",
+          "18:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-17T14:10:35+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122369618@codex",
+      "summary": "PNEUMOLOGY (MEDICINE RESIDENCY II)",
+      "start": "2027-04-21T14:15:00+02:00",
+      "end": "2027-04-21T15:45:00+02:00",
+      "location": "Policlinico - 994",
+      "description": "Course code: ML0204\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: SGALLA GIACOMO\nSource date: 21/04/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122369618",
+      "source_date": "21/04/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0204",
+        "codiceCorsoIntegrato": "ML0194",
+        "idLezione": 121191020,
+        "idCalendarioAula": 122369618,
+        "matchKey": [
+          "ML0204",
+          "21/04/2027",
+          "14:15",
+          "15:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-17T14:10:35+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122369622@codex",
+      "summary": "PNEUMOLOGY (MEDICINE RESIDENCY II)",
+      "start": "2027-04-23T14:15:00+02:00",
+      "end": "2027-04-23T15:45:00+02:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0204\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: SGALLA GIACOMO\nSource date: 23/04/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122369622",
+      "source_date": "23/04/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0204",
+        "codiceCorsoIntegrato": "ML0194",
+        "idLezione": 121191020,
+        "idCalendarioAula": 122369622,
+        "matchKey": [
+          "ML0204",
+          "23/04/2027",
+          "14:15",
+          "15:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-17T14:10:35+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122369634@codex",
+      "summary": "PNEUMOLOGY (MEDICINE RESIDENCY II)",
+      "start": "2027-04-26T17:15:00+02:00",
+      "end": "2027-04-26T18:45:00+02:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0204\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: SIMONETTI JACOPO\nSource date: 26/04/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122369634",
+      "source_date": "26/04/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0204",
+        "codiceCorsoIntegrato": "ML0194",
+        "idLezione": 121191022,
+        "idCalendarioAula": 122369634,
+        "matchKey": [
+          "ML0204",
+          "26/04/2027",
+          "17:15",
+          "18:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-17T14:10:35+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122369626@codex",
+      "summary": "PNEUMOLOGY (MEDICINE RESIDENCY II)",
+      "start": "2027-04-28T14:15:00+02:00",
+      "end": "2027-04-28T15:45:00+02:00",
+      "location": "Policlinico - 994",
+      "description": "Course code: ML0204\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: RICHELDI LUCA\nSource date: 28/04/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122369626",
+      "source_date": "28/04/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0204",
+        "codiceCorsoIntegrato": "ML0194",
+        "idLezione": 121191023,
+        "idCalendarioAula": 122369626,
+        "matchKey": [
+          "ML0204",
+          "28/04/2027",
+          "14:15",
+          "15:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-17T14:10:35+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122369630@codex",
+      "summary": "PNEUMOLOGY (MEDICINE RESIDENCY II)",
+      "start": "2027-04-30T14:15:00+02:00",
+      "end": "2027-04-30T15:45:00+02:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0204\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: RICHELDI LUCA\nSource date: 30/04/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122369630",
+      "source_date": "30/04/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0204",
+        "codiceCorsoIntegrato": "ML0194",
+        "idLezione": 121191023,
+        "idCalendarioAula": 122369630,
+        "matchKey": [
+          "ML0204",
+          "30/04/2027",
+          "14:15",
+          "15:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-17T14:10:35+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122369638@codex",
+      "summary": "CARDIOLOGY (MEDICINE RESIDENCY II)",
+      "start": "2027-05-03T17:15:00+02:00",
+      "end": "2027-05-03T18:45:00+02:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0205\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: ANDREOTTI FELICITA\nSource date: 03/05/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122369638",
+      "source_date": "03/05/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0205",
+        "codiceCorsoIntegrato": "ML0194",
+        "idLezione": 121190983,
+        "idCalendarioAula": 122369638,
+        "matchKey": [
+          "ML0205",
+          "03/05/2027",
+          "17:15",
+          "18:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-17T14:10:35+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122369642@codex",
+      "summary": "CARDIOLOGY (MEDICINE RESIDENCY II)",
+      "start": "2027-05-05T14:15:00+02:00",
+      "end": "2027-05-05T15:45:00+02:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0205\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: ANDREOTTI FELICITA\nSource date: 05/05/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122369642",
+      "source_date": "05/05/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0205",
+        "codiceCorsoIntegrato": "ML0194",
+        "idLezione": 121190983,
+        "idCalendarioAula": 122369642,
+        "matchKey": [
+          "ML0205",
+          "05/05/2027",
+          "14:15",
+          "15:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-17T14:10:35+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122369646@codex",
+      "summary": "CARDIOLOGY (MEDICINE RESIDENCY II)",
+      "start": "2027-05-10T17:15:00+02:00",
+      "end": "2027-05-10T18:45:00+02:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0205\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: ANDREOTTI FELICITA\nSource date: 10/05/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122369646",
+      "source_date": "10/05/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0205",
+        "codiceCorsoIntegrato": "ML0194",
+        "idLezione": 121190983,
+        "idCalendarioAula": 122369646,
+        "matchKey": [
+          "ML0205",
+          "10/05/2027",
+          "17:15",
+          "18:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-17T14:10:35+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122369650@codex",
+      "summary": "CARDIOLOGY (MEDICINE RESIDENCY II)",
+      "start": "2027-05-12T14:15:00+02:00",
+      "end": "2027-05-12T15:45:00+02:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0205\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: ANDREOTTI FELICITA\nSource date: 12/05/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122369650",
+      "source_date": "12/05/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0205",
+        "codiceCorsoIntegrato": "ML0194",
+        "idLezione": 121190983,
+        "idCalendarioAula": 122369650,
+        "matchKey": [
+          "ML0205",
+          "12/05/2027",
+          "14:15",
+          "15:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-17T14:10:35+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122369663@codex",
+      "summary": "CARDIOLOGY (MEDICINE RESIDENCY II)",
+      "start": "2027-05-14T14:15:00+02:00",
+      "end": "2027-05-14T15:45:00+02:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0205\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: LANZA GAETANO ANTONIO\nSource date: 14/05/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122369663",
+      "source_date": "14/05/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0205",
+        "codiceCorsoIntegrato": "ML0194",
+        "idLezione": 121190984,
+        "idCalendarioAula": 122369663,
+        "matchKey": [
+          "ML0205",
+          "14/05/2027",
+          "14:15",
+          "15:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-17T14:10:35+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122369667@codex",
+      "summary": "CARDIOLOGY (MEDICINE RESIDENCY II)",
+      "start": "2027-05-19T14:15:00+02:00",
+      "end": "2027-05-19T15:45:00+02:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0205\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: LANZA GAETANO ANTONIO\nSource date: 19/05/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122369667",
+      "source_date": "19/05/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0205",
+        "codiceCorsoIntegrato": "ML0194",
+        "idLezione": 121190984,
+        "idCalendarioAula": 122369667,
+        "matchKey": [
+          "ML0205",
+          "19/05/2027",
+          "14:15",
+          "15:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-17T14:10:35+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122369671@codex",
+      "summary": "CARDIOLOGY (MEDICINE RESIDENCY II)",
+      "start": "2027-05-21T14:15:00+02:00",
+      "end": "2027-05-21T15:45:00+02:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0205\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: LANZA GAETANO ANTONIO\nSource date: 21/05/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122369671",
+      "source_date": "21/05/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0205",
+        "codiceCorsoIntegrato": "ML0194",
+        "idLezione": 121190984,
+        "idCalendarioAula": 122369671,
+        "matchKey": [
+          "ML0205",
+          "21/05/2027",
+          "14:15",
+          "15:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-17T14:10:35+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122369679@codex",
+      "summary": "CARDIOLOGY (MEDICINE RESIDENCY II)",
+      "start": "2027-05-24T17:15:00+02:00",
+      "end": "2027-05-24T18:00:00+02:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0205\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: LANZA GAETANO ANTONIO\nSource date: 24/05/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 00:45\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122369679",
+      "source_date": "24/05/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0205",
+        "codiceCorsoIntegrato": "ML0194",
+        "idLezione": 121190984,
+        "idCalendarioAula": 122369679,
+        "matchKey": [
+          "ML0205",
+          "24/05/2027",
+          "17:15",
+          "18:00"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-17T14:10:35+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122369675@codex",
+      "summary": "CARDIOLOGY (MEDICINE RESIDENCY II)",
+      "start": "2027-05-26T14:15:00+02:00",
+      "end": "2027-05-26T15:45:00+02:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0205\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: LANZA GAETANO ANTONIO\nSource date: 26/05/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122369675",
+      "source_date": "26/05/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0205",
+        "codiceCorsoIntegrato": "ML0194",
+        "idLezione": 121190984,
+        "idCalendarioAula": 122369675,
+        "matchKey": [
+          "ML0205",
+          "26/05/2027",
+          "14:15",
+          "15:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-17T14:10:35+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122369683@codex",
+      "summary": "CARDIOLOGY (MEDICINE RESIDENCY II)",
+      "start": "2027-05-28T14:15:00+02:00",
+      "end": "2027-05-28T15:45:00+02:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0205\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: LIUZZO GIOVANNA\nSource date: 28/05/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122369683",
+      "source_date": "28/05/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0205",
+        "codiceCorsoIntegrato": "ML0194",
+        "idLezione": 121190982,
+        "idCalendarioAula": 122369683,
+        "matchKey": [
+          "ML0205",
+          "28/05/2027",
+          "14:15",
+          "15:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-17T14:10:35+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122369694@codex",
+      "summary": "CARDIOLOGY (MEDICINE RESIDENCY II)",
+      "start": "2027-05-31T17:15:00+02:00",
+      "end": "2027-05-31T18:45:00+02:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0205\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: LIUZZO GIOVANNA\nSource date: 31/05/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122369694",
+      "source_date": "31/05/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0205",
+        "codiceCorsoIntegrato": "ML0194",
+        "idLezione": 121190982,
+        "idCalendarioAula": 122369694,
+        "matchKey": [
+          "ML0205",
+          "31/05/2027",
+          "17:15",
+          "18:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-17T14:10:35+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122369687@codex",
+      "summary": "CARDIOLOGY (MEDICINE RESIDENCY II)",
+      "start": "2027-06-04T14:15:00+02:00",
+      "end": "2027-06-04T15:45:00+02:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0205\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: LIUZZO GIOVANNA\nSource date: 04/06/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122369687",
+      "source_date": "04/06/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0205",
+        "codiceCorsoIntegrato": "ML0194",
+        "idLezione": 121190982,
+        "idCalendarioAula": 122369687,
+        "matchKey": [
+          "ML0205",
+          "04/06/2027",
+          "14:15",
+          "15:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-17T14:10:35+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122369698@codex",
+      "summary": "CARDIOLOGY (MEDICINE RESIDENCY II)",
+      "start": "2027-06-07T14:15:00+02:00",
+      "end": "2027-06-07T15:45:00+02:00",
+      "location": "Policlinico - 616",
+      "description": "Course code: ML0205\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: LIUZZO GIOVANNA\nSource date: 07/06/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122369698",
+      "source_date": "07/06/2027",
+      "metadata": {
+        "codiceInsegnamento": "ML0205",
+        "codiceCorsoIntegrato": "ML0194",
+        "idLezione": 121190982,
+        "idCalendarioAula": 122369698,
+        "matchKey": [
+          "ML0205",
+          "07/06/2027",
+          "14:15",
+          "15:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-17T14:10:35+00:00"
+    }
+  ],
+  "ledger": {
+    "unicatt-lesson-occurrence-122369459@codex": {
+      "uid": "unicatt-lesson-occurrence-122369459@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-122369459@codex",
+        "summary": "INFECTIOUS DISEASES III (MEDICINE RESIDENCY II)",
+        "start": "2027-03-01T17:15:00+01:00",
+        "end": "2027-03-01T18:45:00+01:00",
+        "location": "Policlinico - 616",
+        "description": "Course code: ML0210\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: LUCIA MOTHANJE BARBARA PATRICIA\nSource date: 01/03/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "122369459",
+        "source_date": "01/03/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0210",
+          "codiceCorsoIntegrato": "ML0194",
+          "idLezione": 121190988,
+          "idCalendarioAula": 122369459,
+          "matchKey": [
+            "ML0210",
+            "01/03/2027",
+            "17:15",
+            "18:45"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-17T12:31:34+00:00"
+      },
+      "event_signature": "47bc0807d369938cb8b1a1ada819fa9e3546f3f3f7a6f61708911b210e3bb487",
+      "first_seen_at_utc": "2026-12-17T12:31:34+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-122369463@codex": {
+      "uid": "unicatt-lesson-occurrence-122369463@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-122369463@codex",
+        "summary": "INFECTIOUS DISEASES III (MEDICINE RESIDENCY II)",
+        "start": "2027-03-03T14:15:00+01:00",
+        "end": "2027-03-03T15:45:00+01:00",
+        "location": "Policlinico - 616",
+        "description": "Course code: ML0210\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: LUCIA MOTHANJE BARBARA PATRICIA\nSource date: 03/03/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "122369463",
+        "source_date": "03/03/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0210",
+          "codiceCorsoIntegrato": "ML0194",
+          "idLezione": 121190988,
+          "idCalendarioAula": 122369463,
+          "matchKey": [
+            "ML0210",
+            "03/03/2027",
+            "14:15",
+            "15:45"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-17T12:31:34+00:00"
+      },
+      "event_signature": "ebbcd35671a79468816caf2d6a17cd5b14e8a92e7ac71e371db579fa1dbccc82",
+      "first_seen_at_utc": "2026-12-17T12:31:34+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-122369638@codex": {
+      "uid": "unicatt-lesson-occurrence-122369638@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-122369638@codex",
+        "summary": "CARDIOLOGY (MEDICINE RESIDENCY II)",
+        "start": "2027-05-03T17:15:00+02:00",
+        "end": "2027-05-03T18:45:00+02:00",
+        "location": "Policlinico - 616",
+        "description": "Course code: ML0205\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: ANDREOTTI FELICITA\nSource date: 03/05/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "122369638",
+        "source_date": "03/05/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0205",
+          "codiceCorsoIntegrato": "ML0194",
+          "idLezione": 121190983,
+          "idCalendarioAula": 122369638,
+          "matchKey": [
+            "ML0205",
+            "03/05/2027",
+            "17:15",
+            "18:45"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-17T14:10:35+00:00"
+      },
+      "event_signature": "87fd9de3663df2c15eea631b799d4c155f76e5b6e036b9a156185e88654ae6b8",
+      "first_seen_at_utc": "2026-12-17T14:10:35+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-122369687@codex": {
+      "uid": "unicatt-lesson-occurrence-122369687@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-122369687@codex",
+        "summary": "CARDIOLOGY (MEDICINE RESIDENCY II)",
+        "start": "2027-06-04T14:15:00+02:00",
+        "end": "2027-06-04T15:45:00+02:00",
+        "location": "Policlinico - 616",
+        "description": "Course code: ML0205\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: LIUZZO GIOVANNA\nSource date: 04/06/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "122369687",
+        "source_date": "04/06/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0205",
+          "codiceCorsoIntegrato": "ML0194",
+          "idLezione": 121190982,
+          "idCalendarioAula": 122369687,
+          "matchKey": [
+            "ML0205",
+            "04/06/2027",
+            "14:15",
+            "15:45"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-17T14:10:35+00:00"
+      },
+      "event_signature": "43c8247ff77eac6bdf5f72d2579615800b0c254a64c04403527f652006170a38",
+      "first_seen_at_utc": "2026-12-17T14:10:35+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-122369467@codex": {
+      "uid": "unicatt-lesson-occurrence-122369467@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-122369467@codex",
+        "summary": "INFECTIOUS DISEASES III (MEDICINE RESIDENCY II)",
+        "start": "2027-03-05T14:15:00+01:00",
+        "end": "2027-03-05T15:45:00+01:00",
+        "location": "Policlinico - 994",
+        "description": "Course code: ML0210\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: LUCIA MOTHANJE BARBARA PATRICIA\nSource date: 05/03/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "122369467",
+        "source_date": "05/03/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0210",
+          "codiceCorsoIntegrato": "ML0194",
+          "idLezione": 121190988,
+          "idCalendarioAula": 122369467,
+          "matchKey": [
+            "ML0210",
+            "05/03/2027",
+            "14:15",
+            "15:45"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-17T12:31:34+00:00"
+      },
+      "event_signature": "4c715fd0f5324b8c022c7ae237ef3f60e8498f90314afabd9633599f26fdac92",
+      "first_seen_at_utc": "2026-12-17T12:31:34+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-122369590@codex": {
+      "uid": "unicatt-lesson-occurrence-122369590@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-122369590@codex",
+        "summary": "GERIATRICS (MEDICINE RESIDENCY II)",
+        "start": "2027-04-05T17:15:00+02:00",
+        "end": "2027-04-05T18:45:00+02:00",
+        "location": "Policlinico - 616",
+        "description": "Course code: ML0209\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: ZUCCALA' GIUSEPPE\nSource date: 05/04/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "122369590",
+        "source_date": "05/04/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0209",
+          "codiceCorsoIntegrato": "ML0194",
+          "idLezione": 121191010,
+          "idCalendarioAula": 122369590,
+          "matchKey": [
+            "ML0209",
+            "05/04/2027",
+            "17:15",
+            "18:45"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-17T14:10:35+00:00"
+      },
+      "event_signature": "c2965b026009da0fd94f02a5fa867ae5615ccee664d90ebf335ee33aeff0edc0",
+      "first_seen_at_utc": "2026-12-17T14:10:35+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-122369642@codex": {
+      "uid": "unicatt-lesson-occurrence-122369642@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-122369642@codex",
+        "summary": "CARDIOLOGY (MEDICINE RESIDENCY II)",
+        "start": "2027-05-05T14:15:00+02:00",
+        "end": "2027-05-05T15:45:00+02:00",
+        "location": "Policlinico - 616",
+        "description": "Course code: ML0205\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: ANDREOTTI FELICITA\nSource date: 05/05/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "122369642",
+        "source_date": "05/05/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0205",
+          "codiceCorsoIntegrato": "ML0194",
+          "idLezione": 121190983,
+          "idCalendarioAula": 122369642,
+          "matchKey": [
+            "ML0205",
+            "05/05/2027",
+            "14:15",
+            "15:45"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-17T14:10:35+00:00"
+      },
+      "event_signature": "c9158e217c93b6c14454cc33fe1d5ef4aa7dba387f36c501b8ab8d381815d609",
+      "first_seen_at_utc": "2026-12-17T14:10:35+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-122360504@codex": {
+      "uid": "unicatt-lesson-occurrence-122360504@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-122360504@codex",
+        "summary": "RHEUMATOLOGY PROFESSIONAL TRAINING (MEDICINE RESIDENCY II)",
+        "start": "2027-01-07T09:00:00+01:00",
+        "end": "2027-01-07T11:30:00+01:00",
+        "location": "Policlinico - 616",
+        "description": "Course code: ML0198\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: BOSELLO SILVIA LAURA\nSource date: 07/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 02:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "122360504",
+        "source_date": "07/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0198",
+          "codiceCorsoIntegrato": "ML0194",
+          "idLezione": 121191063,
+          "idCalendarioAula": 122360504,
+          "matchKey": [
+            "ML0198",
+            "07/01/2027",
+            "09:00",
+            "11:30"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:27+00:00"
+      },
+      "event_signature": "317e2a4a9666596ab96f8ff5352a749c4b8399a9aeb5e559af1dee9c8cd67308",
+      "first_seen_at_utc": "2026-12-16T01:49:27+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-122369698@codex": {
+      "uid": "unicatt-lesson-occurrence-122369698@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-122369698@codex",
+        "summary": "CARDIOLOGY (MEDICINE RESIDENCY II)",
+        "start": "2027-06-07T14:15:00+02:00",
+        "end": "2027-06-07T15:45:00+02:00",
+        "location": "Policlinico - 616",
+        "description": "Course code: ML0205\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: LIUZZO GIOVANNA\nSource date: 07/06/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "122369698",
+        "source_date": "07/06/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0205",
+          "codiceCorsoIntegrato": "ML0194",
+          "idLezione": 121190982,
+          "idCalendarioAula": 122369698,
+          "matchKey": [
+            "ML0205",
+            "07/06/2027",
+            "14:15",
+            "15:45"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-17T14:10:35+00:00"
+      },
+      "event_signature": "5da5ab5a409a74805af01f0bb4008614cd2e605c88bfe15ad0db70c2bcb42d7a",
+      "first_seen_at_utc": "2026-12-17T14:10:35+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-122360508@codex": {
+      "uid": "unicatt-lesson-occurrence-122360508@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-122360508@codex",
+        "summary": "RHEUMATOLOGY PROFESSIONAL TRAINING (MEDICINE RESIDENCY II)",
+        "start": "2027-01-08T09:00:00+01:00",
+        "end": "2027-01-08T11:30:00+01:00",
+        "location": "Policlinico - 616",
+        "description": "Course code: ML0198\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: BOSELLO SILVIA LAURA\nSource date: 08/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 02:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "122360508",
+        "source_date": "08/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0198",
+          "codiceCorsoIntegrato": "ML0194",
+          "idLezione": 121191063,
+          "idCalendarioAula": 122360508,
+          "matchKey": [
+            "ML0198",
+            "08/01/2027",
+            "09:00",
+            "11:30"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:27+00:00"
+      },
+      "event_signature": "8f4f71e6f6a6bd7b00a05bae4b370fe47e17a481528917d3330994f8055d5ac7",
+      "first_seen_at_utc": "2026-12-16T01:49:27+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-121890549@codex": {
+      "uid": "unicatt-lesson-occurrence-121890549@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-121890549@codex",
+        "summary": "ONCOLOGY (MEDICINE RESIDENCY II)",
+        "start": "2027-01-08T14:15:00+01:00",
+        "end": "2027-01-08T16:30:00+01:00",
+        "location": "Policlinico - 616",
+        "description": "Course code: ML0203\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: SCHINZARI GIOVANNI\nSource date: 08/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "121890549",
+        "source_date": "08/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0203",
+          "codiceCorsoIntegrato": "ML0194",
+          "idLezione": 121190987,
+          "idCalendarioAula": 121890549,
+          "matchKey": [
+            "ML0203",
+            "08/01/2027",
+            "14:15",
+            "16:30"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:27+00:00"
+      },
+      "event_signature": "8e12d588fe04563fb2bfb0edf4e7a6a2f91076656548c590c76bac136d3eaba2",
+      "first_seen_at_utc": "2026-12-16T01:49:27+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-121942932@codex": {
+      "uid": "unicatt-lesson-occurrence-121942932@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-121942932@codex",
+        "summary": "GENERAL SURGERY III (CLINICAL CENTER RESIDENCY II)",
+        "start": "2027-01-08T16:30:00+01:00",
+        "end": "2027-01-08T18:00:00+01:00",
+        "location": "Policlinico - 616",
+        "description": "Course code: ML0182\nIntegrated course code: ML0178\nIntegrated course: CLINICAL CENTER RESIDENCY II\nTeacher: COZZA VALERIO\nSource date: 08/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "121942932",
+        "source_date": "08/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0182",
+          "codiceCorsoIntegrato": "ML0178",
+          "idLezione": 121190947,
+          "idCalendarioAula": 121942932,
+          "matchKey": [
+            "ML0182",
+            "08/01/2027",
+            "16:30",
+            "18:00"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:27+00:00"
+      },
+      "event_signature": "79fc7c9762d7e2cd6f37a1ce96b957e002afe177f79377704368976404174f21",
+      "first_seen_at_utc": "2026-12-16T01:49:27+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-122369532@codex": {
+      "uid": "unicatt-lesson-occurrence-122369532@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-122369532@codex",
+        "summary": "INFECTIOUS DISEASES III (MEDICINE RESIDENCY II)",
+        "start": "2027-03-08T17:15:00+01:00",
+        "end": "2027-03-08T18:45:00+01:00",
+        "location": "Policlinico - 616",
+        "description": "Course code: ML0210\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: CELANI LUIGI\nSource date: 08/03/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "122369532",
+        "source_date": "08/03/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0210",
+          "codiceCorsoIntegrato": "ML0194",
+          "idLezione": 122308206,
+          "idCalendarioAula": 122369532,
+          "matchKey": [
+            "ML0210",
+            "08/03/2027",
+            "17:15",
+            "18:45"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-17T14:10:35+00:00"
+      },
+      "event_signature": "1143871c4f9dd8e8f03cec01bf90ed967994718d6a6ba84148658aaa70fa02bb",
+      "first_seen_at_utc": "2026-12-17T14:10:35+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-122369598@codex": {
+      "uid": "unicatt-lesson-occurrence-122369598@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-122369598@codex",
+        "summary": "GERIATRICS (MEDICINE RESIDENCY II)",
+        "start": "2027-04-09T14:15:00+02:00",
+        "end": "2027-04-09T15:45:00+02:00",
+        "location": "Policlinico - 616",
+        "description": "Course code: ML0209\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: ONDER GRAZIANO\nSource date: 09/04/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "122369598",
+        "source_date": "09/04/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0209",
+          "codiceCorsoIntegrato": "ML0194",
+          "idLezione": 121191012,
+          "idCalendarioAula": 122369598,
+          "matchKey": [
+            "ML0209",
+            "09/04/2027",
+            "14:15",
+            "15:45"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-17T14:10:35+00:00"
+      },
+      "event_signature": "984db52db05f62f76129042ed1f48b954486637edd3812eb89878ccea6b61517",
+      "first_seen_at_utc": "2026-12-17T14:10:35+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-122369537@codex": {
+      "uid": "unicatt-lesson-occurrence-122369537@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-122369537@codex",
+        "summary": "INFECTIOUS DISEASES III (MEDICINE RESIDENCY II)",
+        "start": "2027-03-10T14:15:00+01:00",
+        "end": "2027-03-10T15:45:00+01:00",
+        "location": "Policlinico - 616",
+        "description": "Course code: ML0210\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: CELANI LUIGI\nSource date: 10/03/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "122369537",
+        "source_date": "10/03/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0210",
+          "codiceCorsoIntegrato": "ML0194",
+          "idLezione": 122308206,
+          "idCalendarioAula": 122369537,
+          "matchKey": [
+            "ML0210",
+            "10/03/2027",
+            "14:15",
+            "15:45"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-17T14:10:35+00:00"
+      },
+      "event_signature": "55a0680f953e68fb9fc952c73f48cd054028cad56114a3411971e5cbc7e94c89",
+      "first_seen_at_utc": "2026-12-17T14:10:35+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-122369646@codex": {
+      "uid": "unicatt-lesson-occurrence-122369646@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-122369646@codex",
+        "summary": "CARDIOLOGY (MEDICINE RESIDENCY II)",
+        "start": "2027-05-10T17:15:00+02:00",
+        "end": "2027-05-10T18:45:00+02:00",
+        "location": "Policlinico - 616",
+        "description": "Course code: ML0205\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: ANDREOTTI FELICITA\nSource date: 10/05/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "122369646",
+        "source_date": "10/05/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0205",
+          "codiceCorsoIntegrato": "ML0194",
+          "idLezione": 121190983,
+          "idCalendarioAula": 122369646,
+          "matchKey": [
+            "ML0205",
+            "10/05/2027",
+            "17:15",
+            "18:45"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-17T14:10:35+00:00"
+      },
+      "event_signature": "8539705a7198d4321ce6fef63e9ade3b0dff74e67f7b523dbf424ae1699dbbba",
+      "first_seen_at_utc": "2026-12-17T14:10:35+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-122360512@codex": {
+      "uid": "unicatt-lesson-occurrence-122360512@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-122360512@codex",
+        "summary": "RHEUMATOLOGY PROFESSIONAL TRAINING (MEDICINE RESIDENCY II)",
+        "start": "2027-01-11T09:00:00+01:00",
+        "end": "2027-01-11T11:30:00+01:00",
+        "location": "Policlinico - 994",
+        "description": "Course code: ML0198\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: BOSELLO SILVIA LAURA\nSource date: 11/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 02:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "122360512",
+        "source_date": "11/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0198",
+          "codiceCorsoIntegrato": "ML0194",
+          "idLezione": 121191063,
+          "idCalendarioAula": 122360512,
+          "matchKey": [
+            "ML0198",
+            "11/01/2027",
+            "09:00",
+            "11:30"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:27+00:00"
+      },
+      "event_signature": "b8db541562fd72ae067a90d80eb407d21ae8b79b8a11a048286cd59777f7c041",
+      "first_seen_at_utc": "2026-12-16T01:49:27+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-121854746@codex": {
+      "uid": "unicatt-lesson-occurrence-121854746@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-121854746@codex",
+        "summary": "PATHOLOGY III (FROM CLINICAL TO MOLECULAR BIOLOGY II)",
+        "start": "2027-01-11T14:15:00+01:00",
+        "end": "2027-01-11T15:45:00+01:00",
+        "location": "Policlinico - 616",
+        "description": "Course code: ML5261\nIntegrated course code: ML5202\nIntegrated course: FROM CLINICAL TO MOLECULAR BIOLOGY II\nTeacher: ROSSI ESTHER\nSource date: 11/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "121854746",
+        "source_date": "11/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML5261",
+          "codiceCorsoIntegrato": "ML5202",
+          "idLezione": 121190965,
+          "idCalendarioAula": 121854746,
+          "matchKey": [
+            "ML5261",
+            "11/01/2027",
+            "14:15",
+            "15:45"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:27+00:00"
+      },
+      "event_signature": "e8499e7365ab83d80ebefebbd5e41804bc597d639ab2cb9af067907f3681074a",
+      "first_seen_at_utc": "2026-12-16T01:49:27+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-121942984@codex": {
+      "uid": "unicatt-lesson-occurrence-121942984@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-121942984@codex",
+        "summary": "GENERAL SURGERY III (CLINICAL CENTER RESIDENCY II)",
+        "start": "2027-01-11T15:45:00+01:00",
+        "end": "2027-01-11T18:00:00+01:00",
+        "location": "Policlinico - 616",
+        "description": "Course code: ML0182\nIntegrated course code: ML0178\nIntegrated course: CLINICAL CENTER RESIDENCY II\nTeacher: ROSA FAUSTO\nSource date: 11/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "121942984",
+        "source_date": "11/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0182",
+          "codiceCorsoIntegrato": "ML0178",
+          "idLezione": 121190946,
+          "idCalendarioAula": 121942984,
+          "matchKey": [
+            "ML0182",
+            "11/01/2027",
+            "15:45",
+            "18:00"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:27+00:00"
+      },
+      "event_signature": "b6d06c84e53c056982ac5aa75773faa86744b36e13a8c26e2e747440b2f4ebfd",
+      "first_seen_at_utc": "2026-12-16T01:49:27+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-122360391@codex": {
+      "uid": "unicatt-lesson-occurrence-122360391@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-122360391@codex",
+        "summary": "DERMATOLOGY (MEDICINE RESIDENCY II)",
+        "start": "2027-01-11T18:00:00+01:00",
+        "end": "2027-01-11T19:30:00+01:00",
+        "location": "Policlinico - 616",
+        "description": "Course code: ML0211\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: PERIS KETTY\nSource date: 11/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "122360391",
+        "source_date": "11/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0211",
+          "codiceCorsoIntegrato": "ML0194",
+          "idLezione": 121191025,
+          "idCalendarioAula": 122360391,
+          "matchKey": [
+            "ML0211",
+            "11/01/2027",
+            "18:00",
+            "19:30"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:27+00:00"
+      },
+      "event_signature": "0f6f8a20272e8197f3f190ec3c884bfea063c6cb14f7a7dc5a5aff9420fe7e03",
+      "first_seen_at_utc": "2026-12-16T01:49:27+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-121918968@codex": {
+      "uid": "unicatt-lesson-occurrence-121918968@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-121918968@codex",
+        "summary": "ODONTOSTOMATOLOGY AND MAXILLOFACIAL SURGERY (SURGERY RESIDENCY I)",
+        "start": "2027-01-12T14:15:00+01:00",
+        "end": "2027-01-12T16:30:00+01:00",
+        "location": "Policlinico - 616",
+        "description": "Course code: ML0302\nIntegrated course code: ML0297\nIntegrated course: SURGERY RESIDENCY I\nTeacher: MORO ALESSANDRO\nSource date: 12/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "121918968",
+        "source_date": "12/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0302",
+          "codiceCorsoIntegrato": "ML0297",
+          "idLezione": 121190962,
+          "idCalendarioAula": 121918968,
+          "matchKey": [
+            "ML0302",
+            "12/01/2027",
+            "14:15",
+            "16:30"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:27+00:00"
+      },
+      "event_signature": "62ed77ca2ed683005a88492c017109724973817f9f6b84df3bba3ece026e2a77",
+      "first_seen_at_utc": "2026-12-16T01:49:27+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-121890545@codex": {
+      "uid": "unicatt-lesson-occurrence-121890545@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-121890545@codex",
+        "summary": "ONCOLOGY (MEDICINE RESIDENCY II)",
+        "start": "2027-01-12T16:30:00+01:00",
+        "end": "2027-01-12T18:00:00+01:00",
+        "location": "Policlinico - 616",
+        "description": "Course code: ML0203\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: SCHINZARI GIOVANNI\nSource date: 12/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "121890545",
+        "source_date": "12/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0203",
+          "codiceCorsoIntegrato": "ML0194",
+          "idLezione": 121190987,
+          "idCalendarioAula": 121890545,
+          "matchKey": [
+            "ML0203",
+            "12/01/2027",
+            "16:30",
+            "18:00"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:27+00:00"
+      },
+      "event_signature": "3b61b5a715c34e49eb9185ca8d18836781aa0007cd7d0f60ed0c28936491cd1e",
+      "first_seen_at_utc": "2026-12-16T01:49:27+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-121889521@codex": {
+      "uid": "unicatt-lesson-occurrence-121889521@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-121889521@codex",
+        "summary": "RHEUMATOLOGY (MEDICINE RESIDENCY II)",
+        "start": "2027-01-12T18:00:00+01:00",
+        "end": "2027-01-12T19:30:00+01:00",
+        "location": "Policlinico - 616",
+        "description": "Course code: ML0207\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: BOSELLO SILVIA LAURA\nSource date: 12/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "121889521",
+        "source_date": "12/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0207",
+          "codiceCorsoIntegrato": "ML0194",
+          "idLezione": 121190981,
+          "idCalendarioAula": 121889521,
+          "matchKey": [
+            "ML0207",
+            "12/01/2027",
+            "18:00",
+            "19:30"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:27+00:00"
+      },
+      "event_signature": "e20827d02782e695c4dedd2d727231ec5dd0684557ffb4472c23ccf956c3a417",
+      "first_seen_at_utc": "2026-12-16T01:49:27+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-122369542@codex": {
+      "uid": "unicatt-lesson-occurrence-122369542@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-122369542@codex",
+        "summary": "INFECTIOUS DISEASES III (MEDICINE RESIDENCY II)",
+        "start": "2027-03-12T14:15:00+01:00",
+        "end": "2027-03-12T15:45:00+01:00",
+        "location": "Policlinico - 616",
+        "description": "Course code: ML0210\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: CELANI LUIGI\nSource date: 12/03/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "122369542",
+        "source_date": "12/03/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0210",
+          "codiceCorsoIntegrato": "ML0194",
+          "idLezione": 122308206,
+          "idCalendarioAula": 122369542,
+          "matchKey": [
+            "ML0210",
+            "12/03/2027",
+            "14:15",
+            "15:45"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-17T14:10:35+00:00"
+      },
+      "event_signature": "1f81377e5505e06be7118f4093faf4d459cecfb70ae50a62273e7c4ad91cd8cc",
+      "first_seen_at_utc": "2026-12-17T14:10:35+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-122369594@codex": {
+      "uid": "unicatt-lesson-occurrence-122369594@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-122369594@codex",
+        "summary": "GERIATRICS (MEDICINE RESIDENCY II)",
+        "start": "2027-04-12T17:15:00+02:00",
+        "end": "2027-04-12T18:00:00+02:00",
+        "location": "Policlinico - 616",
+        "description": "Course code: ML0209\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: ZUCCALA' GIUSEPPE\nSource date: 12/04/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 00:45\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "122369594",
+        "source_date": "12/04/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0209",
+          "codiceCorsoIntegrato": "ML0194",
+          "idLezione": 121191010,
+          "idCalendarioAula": 122369594,
+          "matchKey": [
+            "ML0209",
+            "12/04/2027",
+            "17:15",
+            "18:00"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-17T14:10:35+00:00"
+      },
+      "event_signature": "188cf84a10d15f26d3f81d0e697ad0ab0717425da9405482bc1328ffc3276374",
+      "first_seen_at_utc": "2026-12-17T14:10:35+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-122369650@codex": {
+      "uid": "unicatt-lesson-occurrence-122369650@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-122369650@codex",
+        "summary": "CARDIOLOGY (MEDICINE RESIDENCY II)",
+        "start": "2027-05-12T14:15:00+02:00",
+        "end": "2027-05-12T15:45:00+02:00",
+        "location": "Policlinico - 616",
+        "description": "Course code: ML0205\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: ANDREOTTI FELICITA\nSource date: 12/05/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "122369650",
+        "source_date": "12/05/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0205",
+          "codiceCorsoIntegrato": "ML0194",
+          "idLezione": 121190983,
+          "idCalendarioAula": 122369650,
+          "matchKey": [
+            "ML0205",
+            "12/05/2027",
+            "14:15",
+            "15:45"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-17T14:10:35+00:00"
+      },
+      "event_signature": "ffdf5ebb5e276d4560ed86ea749ee33445fcbcac8d8370c2ce2ac71dc611d153",
+      "first_seen_at_utc": "2026-12-17T14:10:35+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-121942972@codex": {
+      "uid": "unicatt-lesson-occurrence-121942972@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-121942972@codex",
+        "summary": "FROM DIAGNOSIS TO CLINICAL CARE II (CLINICAL CENTER RESIDENCY II)",
+        "start": "2027-01-13T14:15:00+01:00",
+        "end": "2027-01-13T15:45:00+01:00",
+        "location": "Policlinico - 616",
+        "description": "Course code: ML000117\nIntegrated course code: ML0178\nIntegrated course: CLINICAL CENTER RESIDENCY II\nTeacher: DE CRISTOFARO RAIMONDO\nSource date: 13/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "121942972",
+        "source_date": "13/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML000117",
+          "codiceCorsoIntegrato": "ML0178",
+          "idLezione": 121190952,
+          "idCalendarioAula": 121942972,
+          "matchKey": [
+            "ML000117",
+            "13/01/2027",
+            "14:15",
+            "15:45"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:27+00:00"
+      },
+      "event_signature": "4ed357d105a59e34e6aa1a6e6bb556965e44d0a71b2c0ef0f3c5000226f91e9b",
+      "first_seen_at_utc": "2026-12-16T01:49:27+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-121918976@codex": {
+      "uid": "unicatt-lesson-occurrence-121918976@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-121918976@codex",
+        "summary": "ODONTOSTOMATOLOGY AND MAXILLOFACIAL SURGERY (SURGERY RESIDENCY I)",
+        "start": "2027-01-13T15:45:00+01:00",
+        "end": "2027-01-13T18:00:00+01:00",
+        "location": "Policlinico - 616",
+        "description": "Course code: ML0302\nIntegrated course code: ML0297\nIntegrated course: SURGERY RESIDENCY I\nTeacher: MORO ALESSANDRO\nSource date: 13/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "121918976",
+        "source_date": "13/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0302",
+          "codiceCorsoIntegrato": "ML0297",
+          "idLezione": 121190962,
+          "idCalendarioAula": 121918976,
+          "matchKey": [
+            "ML0302",
+            "13/01/2027",
+            "15:45",
+            "18:00"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:27+00:00"
+      },
+      "event_signature": "528971a52d35e1081ec5dc3f97309bcb50e273e824ce41b1647bacfa1d9686f5",
+      "first_seen_at_utc": "2026-12-16T01:49:27+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-121889525@codex": {
+      "uid": "unicatt-lesson-occurrence-121889525@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-121889525@codex",
+        "summary": "RHEUMATOLOGY (MEDICINE RESIDENCY II)",
+        "start": "2027-01-13T18:00:00+01:00",
+        "end": "2027-01-13T19:30:00+01:00",
+        "location": "Policlinico - 616",
+        "description": "Course code: ML0207\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: BOSELLO SILVIA LAURA\nSource date: 13/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "121889525",
+        "source_date": "13/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0207",
+          "codiceCorsoIntegrato": "ML0194",
+          "idLezione": 121190981,
+          "idCalendarioAula": 121889525,
+          "matchKey": [
+            "ML0207",
+            "13/01/2027",
+            "18:00",
+            "19:30"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:27+00:00"
+      },
+      "event_signature": "ad03cc31aa1687efedc5f07626bbf5f5abb9d6086ca5a33e7d58626595016e58",
+      "first_seen_at_utc": "2026-12-16T01:49:27+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-122369606@codex": {
+      "uid": "unicatt-lesson-occurrence-122369606@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-122369606@codex",
+        "summary": "GERIATRICS (MEDICINE RESIDENCY II)",
+        "start": "2027-04-14T14:15:00+02:00",
+        "end": "2027-04-14T15:45:00+02:00",
+        "location": "Policlinico - 616",
+        "description": "Course code: ML0209\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: LANDI FRANCESCO\nSource date: 14/04/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "122369606",
+        "source_date": "14/04/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0209",
+          "codiceCorsoIntegrato": "ML0194",
+          "idLezione": 121191011,
+          "idCalendarioAula": 122369606,
+          "matchKey": [
+            "ML0209",
+            "14/04/2027",
+            "14:15",
+            "15:45"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-17T14:10:35+00:00"
+      },
+      "event_signature": "5920d79899ff88f154d31440fd020c814f9310cbb338bd8db8b92842781cc18b",
+      "first_seen_at_utc": "2026-12-17T14:10:35+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-122369663@codex": {
+      "uid": "unicatt-lesson-occurrence-122369663@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-122369663@codex",
+        "summary": "CARDIOLOGY (MEDICINE RESIDENCY II)",
+        "start": "2027-05-14T14:15:00+02:00",
+        "end": "2027-05-14T15:45:00+02:00",
+        "location": "Policlinico - 616",
+        "description": "Course code: ML0205\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: LANZA GAETANO ANTONIO\nSource date: 14/05/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "122369663",
+        "source_date": "14/05/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0205",
+          "codiceCorsoIntegrato": "ML0194",
+          "idLezione": 121190984,
+          "idCalendarioAula": 122369663,
+          "matchKey": [
+            "ML0205",
+            "14/05/2027",
+            "14:15",
+            "15:45"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-17T14:10:35+00:00"
+      },
+      "event_signature": "c6b14f1946295791b519c003732de965aaa1a1acd8288d41eefc4d0d33902bbf",
+      "first_seen_at_utc": "2026-12-17T14:10:35+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-121890794@codex": {
+      "uid": "unicatt-lesson-occurrence-121890794@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-121890794@codex",
+        "summary": "ONCOLOGY (MEDICINE RESIDENCY II)",
+        "start": "2027-01-15T14:15:00+01:00",
+        "end": "2027-01-15T16:30:00+01:00",
+        "location": "Policlinico - 616",
+        "description": "Course code: ML0203\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: CASSANO ALESSANDRA\nSource date: 15/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "121890794",
+        "source_date": "15/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0203",
+          "codiceCorsoIntegrato": "ML0194",
+          "idLezione": 121190985,
+          "idCalendarioAula": 121890794,
+          "matchKey": [
+            "ML0203",
+            "15/01/2027",
+            "14:15",
+            "16:30"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:27+00:00"
+      },
+      "event_signature": "9c1bf789c229c052bb3f2d2a1286de000e125e4fe2df9128e5880b7b9cbd1d29",
+      "first_seen_at_utc": "2026-12-16T01:49:27+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-121942890@codex": {
+      "uid": "unicatt-lesson-occurrence-121942890@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-121942890@codex",
+        "summary": "GENERAL SURGERY III (CLINICAL CENTER RESIDENCY II)",
+        "start": "2027-01-15T16:30:00+01:00",
+        "end": "2027-01-15T18:00:00+01:00",
+        "location": "Policlinico - 616",
+        "description": "Course code: ML0182\nIntegrated course code: ML0178\nIntegrated course: CLINICAL CENTER RESIDENCY II\nTeacher: FAMILIARI PIETRO\nSource date: 15/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "121942890",
+        "source_date": "15/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0182",
+          "codiceCorsoIntegrato": "ML0178",
+          "idLezione": 121190948,
+          "idCalendarioAula": 121942890,
+          "matchKey": [
+            "ML0182",
+            "15/01/2027",
+            "16:30",
+            "18:00"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:27+00:00"
+      },
+      "event_signature": "592832529dbc6548d7f4bbb3d943f6e38b2184c9b0cf3c10379289d5f13aeffe",
+      "first_seen_at_utc": "2026-12-16T01:49:27+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-122296907@codex": {
+      "uid": "unicatt-lesson-occurrence-122296907@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-122296907@codex",
+        "summary": "RHEUMATOLOGY (MEDICINE RESIDENCY II)",
+        "start": "2027-01-15T18:00:00+01:00",
+        "end": "2027-01-15T19:30:00+01:00",
+        "location": "Policlinico - 616",
+        "description": "Course code: ML0207\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: D'AGOSTINO MARIA ANTONIETTA\nSource date: 15/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "122296907",
+        "source_date": "15/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0207",
+          "codiceCorsoIntegrato": "ML0194",
+          "idLezione": 121190980,
+          "idCalendarioAula": 122296907,
+          "matchKey": [
+            "ML0207",
+            "15/01/2027",
+            "18:00",
+            "19:30"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:27+00:00"
+      },
+      "event_signature": "7cebcbddf2c5903ef4478420070ffddb3f8cb6c4b8709f98364b992b5d0ee0de",
+      "first_seen_at_utc": "2026-12-16T01:49:27+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-122369582@codex": {
+      "uid": "unicatt-lesson-occurrence-122369582@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-122369582@codex",
+        "summary": "GERIATRICS (MEDICINE RESIDENCY II)",
+        "start": "2027-03-15T17:15:00+01:00",
+        "end": "2027-03-15T18:45:00+01:00",
+        "location": "Policlinico - 616",
+        "description": "Course code: ML0209\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: MARZETTI EMANUELE\nSource date: 15/03/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "122369582",
+        "source_date": "15/03/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0209",
+          "codiceCorsoIntegrato": "ML0194",
+          "idLezione": 121191013,
+          "idCalendarioAula": 122369582,
+          "matchKey": [
+            "ML0209",
+            "15/03/2027",
+            "17:15",
+            "18:45"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-17T14:10:35+00:00"
+      },
+      "event_signature": "ed771c2267f7aff215af6fd95e5f246cbeaa3ddec0da1f11ade3b03c13fc0552",
+      "first_seen_at_utc": "2026-12-17T14:10:35+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-122369610@codex": {
+      "uid": "unicatt-lesson-occurrence-122369610@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-122369610@codex",
+        "summary": "GERIATRICS (MEDICINE RESIDENCY II)",
+        "start": "2027-04-16T14:15:00+02:00",
+        "end": "2027-04-16T15:00:00+02:00",
+        "location": "Policlinico - 616",
+        "description": "Course code: ML0209\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: LANDI FRANCESCO\nSource date: 16/04/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 00:45\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "122369610",
+        "source_date": "16/04/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0209",
+          "codiceCorsoIntegrato": "ML0194",
+          "idLezione": 121191011,
+          "idCalendarioAula": 122369610,
+          "matchKey": [
+            "ML0209",
+            "16/04/2027",
+            "14:15",
+            "15:00"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-17T14:10:35+00:00"
+      },
+      "event_signature": "f3f2c1e905f8fdaae70e0f1188271b1c572ea035a2307cff0c22e858129b4f83",
+      "first_seen_at_utc": "2026-12-17T14:10:35+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-122369602@codex": {
+      "uid": "unicatt-lesson-occurrence-122369602@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-122369602@codex",
+        "summary": "GERIATRICS (MEDICINE RESIDENCY II)",
+        "start": "2027-04-16T15:00:00+02:00",
+        "end": "2027-04-16T15:45:00+02:00",
+        "location": "Policlinico - 616",
+        "description": "Course code: ML0209\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: ONDER GRAZIANO\nSource date: 16/04/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 00:45\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "122369602",
+        "source_date": "16/04/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0209",
+          "codiceCorsoIntegrato": "ML0194",
+          "idLezione": 121191012,
+          "idCalendarioAula": 122369602,
+          "matchKey": [
+            "ML0209",
+            "16/04/2027",
+            "15:00",
+            "15:45"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-17T14:10:35+00:00"
+      },
+      "event_signature": "92dc496153df95525e4a4e70b3fc2bfbe4fdc8091911d38477977e8841e5c08b",
+      "first_seen_at_utc": "2026-12-17T14:10:35+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-122369586@codex": {
+      "uid": "unicatt-lesson-occurrence-122369586@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-122369586@codex",
+        "summary": "GERIATRICS (MEDICINE RESIDENCY II)",
+        "start": "2027-03-17T14:15:00+01:00",
+        "end": "2027-03-17T15:00:00+01:00",
+        "location": "Policlinico - 616",
+        "description": "Course code: ML0209\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: MARZETTI EMANUELE\nSource date: 17/03/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 00:45\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "122369586",
+        "source_date": "17/03/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0209",
+          "codiceCorsoIntegrato": "ML0194",
+          "idLezione": 121191013,
+          "idCalendarioAula": 122369586,
+          "matchKey": [
+            "ML0209",
+            "17/03/2027",
+            "14:15",
+            "15:00"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-17T14:10:35+00:00"
+      },
+      "event_signature": "2260b3f7f4d045109d5f65a9d41653b258ffdf7f63c9fecdc0b1067cdaa162ca",
+      "first_seen_at_utc": "2026-12-17T14:10:35+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-122360516@codex": {
+      "uid": "unicatt-lesson-occurrence-122360516@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-122360516@codex",
+        "summary": "RHEUMATOLOGY PROFESSIONAL TRAINING (MEDICINE RESIDENCY II)",
+        "start": "2027-01-18T09:00:00+01:00",
+        "end": "2027-01-18T11:30:00+01:00",
+        "location": "Policlinico - 994",
+        "description": "Course code: ML0198\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: BOSELLO SILVIA LAURA\nSource date: 18/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 02:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "122360516",
+        "source_date": "18/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0198",
+          "codiceCorsoIntegrato": "ML0194",
+          "idLezione": 121191063,
+          "idCalendarioAula": 122360516,
+          "matchKey": [
+            "ML0198",
+            "18/01/2027",
+            "09:00",
+            "11:30"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:27+00:00"
+      },
+      "event_signature": "1e4477f65758ec491f81e50909463fa026afd78e01277583e9c4642334476f27",
+      "first_seen_at_utc": "2026-12-16T01:49:27+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-121854750@codex": {
+      "uid": "unicatt-lesson-occurrence-121854750@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-121854750@codex",
+        "summary": "PATHOLOGY III (FROM CLINICAL TO MOLECULAR BIOLOGY II)",
+        "start": "2027-01-18T14:15:00+01:00",
+        "end": "2027-01-18T15:45:00+01:00",
+        "location": "Policlinico - 715",
+        "description": "Course code: ML5261\nIntegrated course code: ML5202\nIntegrated course: FROM CLINICAL TO MOLECULAR BIOLOGY II\nTeacher: ROSSI ESTHER\nSource date: 18/01/2027\nBuilding: Policlinico\nRoom: 715\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "121854750",
+        "source_date": "18/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML5261",
+          "codiceCorsoIntegrato": "ML5202",
+          "idLezione": 121190965,
+          "idCalendarioAula": 121854750,
+          "matchKey": [
+            "ML5261",
+            "18/01/2027",
+            "14:15",
+            "15:45"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:27+00:00"
+      },
+      "event_signature": "f399cbc6e08663d4d7889acdb4cd7e7deacebcd01eb070f1ab2e6701b312c46f",
+      "first_seen_at_utc": "2026-12-16T01:49:27+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-122040023@codex": {
+      "uid": "unicatt-lesson-occurrence-122040023@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-122040023@codex",
+        "summary": "OTOLARYNGOLOGY (SURGERY RESIDENCY I)",
+        "start": "2027-01-18T15:45:00+01:00",
+        "end": "2027-01-18T18:00:00+01:00",
+        "location": "Policlinico - 715",
+        "description": "Course code: ML0304\nIntegrated course code: ML0297\nIntegrated course: SURGERY RESIDENCY I\nTeacher: SERGI BRUNO\nSource date: 18/01/2027\nBuilding: Policlinico\nRoom: 715\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "122040023",
+        "source_date": "18/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0304",
+          "codiceCorsoIntegrato": "ML0297",
+          "idLezione": 121190960,
+          "idCalendarioAula": 122040023,
+          "matchKey": [
+            "ML0304",
+            "18/01/2027",
+            "15:45",
+            "18:00"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:27+00:00"
+      },
+      "event_signature": "d2f9dcd331e3519f1db1ed3d36c40f5f292691ff5256362564a0a9c5c348fd5f",
+      "first_seen_at_utc": "2026-12-16T01:49:27+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-122360404@codex": {
+      "uid": "unicatt-lesson-occurrence-122360404@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-122360404@codex",
+        "summary": "DERMATOLOGY (MEDICINE RESIDENCY II)",
+        "start": "2027-01-18T18:00:00+01:00",
+        "end": "2027-01-18T19:30:00+01:00",
+        "location": "Policlinico - 806",
+        "description": "Course code: ML0211\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: PERIS KETTY\nSource date: 18/01/2027\nBuilding: Policlinico\nRoom: 806\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "122360404",
+        "source_date": "18/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0211",
+          "codiceCorsoIntegrato": "ML0194",
+          "idLezione": 121191025,
+          "idCalendarioAula": 122360404,
+          "matchKey": [
+            "ML0211",
+            "18/01/2027",
+            "18:00",
+            "19:30"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:27+00:00"
+      },
+      "event_signature": "d2a757df4b7ad217cd6caafe65ccf1f48393086f03e98cc9a81f903850ac7666",
+      "first_seen_at_utc": "2026-12-16T01:49:27+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-122360520@codex": {
+      "uid": "unicatt-lesson-occurrence-122360520@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-122360520@codex",
+        "summary": "RHEUMATOLOGY PROFESSIONAL TRAINING (MEDICINE RESIDENCY II)",
+        "start": "2027-01-19T09:00:00+01:00",
+        "end": "2027-01-19T11:30:00+01:00",
+        "location": "Policlinico - 616",
+        "description": "Course code: ML0198\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: BOSELLO SILVIA LAURA\nSource date: 19/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 02:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "122360520",
+        "source_date": "19/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0198",
+          "codiceCorsoIntegrato": "ML0194",
+          "idLezione": 121191063,
+          "idCalendarioAula": 122360520,
+          "matchKey": [
+            "ML0198",
+            "19/01/2027",
+            "09:00",
+            "11:30"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:27+00:00"
+      },
+      "event_signature": "3aa0eaa5cafe805e63c568a461b595ca88b081bda30232442d80f40987ca3fbe",
+      "first_seen_at_utc": "2026-12-16T01:49:27+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-121918996@codex": {
+      "uid": "unicatt-lesson-occurrence-121918996@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-121918996@codex",
+        "summary": "ODONTOSTOMATOLOGY AND MAXILLOFACIAL SURGERY (SURGERY RESIDENCY I)",
+        "start": "2027-01-19T14:15:00+01:00",
+        "end": "2027-01-19T16:30:00+01:00",
+        "location": "Policlinico - 616",
+        "description": "Course code: ML0302\nIntegrated course code: ML0297\nIntegrated course: SURGERY RESIDENCY I\nTeacher: PATINI ROMEO\nSource date: 19/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "121918996",
+        "source_date": "19/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0302",
+          "codiceCorsoIntegrato": "ML0297",
+          "idLezione": 121190963,
+          "idCalendarioAula": 121918996,
+          "matchKey": [
+            "ML0302",
+            "19/01/2027",
+            "14:15",
+            "16:30"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:27+00:00"
+      },
+      "event_signature": "1da111a16c881c0be74aab82c88b300e3325b013c817b1998e66ada3b9b29dbb",
+      "first_seen_at_utc": "2026-12-16T01:49:27+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-121890798@codex": {
+      "uid": "unicatt-lesson-occurrence-121890798@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-121890798@codex",
+        "summary": "ONCOLOGY (MEDICINE RESIDENCY II)",
+        "start": "2027-01-19T16:30:00+01:00",
+        "end": "2027-01-19T18:00:00+01:00",
+        "location": "Policlinico - 616",
+        "description": "Course code: ML0203\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: CASSANO ALESSANDRA\nSource date: 19/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "121890798",
+        "source_date": "19/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0203",
+          "codiceCorsoIntegrato": "ML0194",
+          "idLezione": 121190985,
+          "idCalendarioAula": 121890798,
+          "matchKey": [
+            "ML0203",
+            "19/01/2027",
+            "16:30",
+            "18:00"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:27+00:00"
+      },
+      "event_signature": "398d7f1451777e183bb1d46e700ebe9f33873fdab55e7c7b11a3b5f60bc3b695",
+      "first_seen_at_utc": "2026-12-16T01:49:27+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-122309340@codex": {
+      "uid": "unicatt-lesson-occurrence-122309340@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-122309340@codex",
+        "summary": "DERMATOLOGY (MEDICINE RESIDENCY II)",
+        "start": "2027-01-19T18:00:00+01:00",
+        "end": "2027-01-19T19:30:00+01:00",
+        "location": "Policlinico - 616",
+        "description": "Course code: ML0211\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: DE SIMONE CLARA\nSource date: 19/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "122309340",
+        "source_date": "19/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0211",
+          "codiceCorsoIntegrato": "ML0194",
+          "idLezione": 121191024,
+          "idCalendarioAula": 122309340,
+          "matchKey": [
+            "ML0211",
+            "19/01/2027",
+            "18:00",
+            "19:30"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:27+00:00"
+      },
+      "event_signature": "7983c3ca3f0cbe9269f65cb5c52f5ce562229a33570a0fcdd39565b09b391c53",
+      "first_seen_at_utc": "2026-12-16T01:49:27+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-122369614@codex": {
+      "uid": "unicatt-lesson-occurrence-122369614@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-122369614@codex",
+        "summary": "PNEUMOLOGY (MEDICINE RESIDENCY II)",
+        "start": "2027-04-19T17:15:00+02:00",
+        "end": "2027-04-19T18:45:00+02:00",
+        "location": "Policlinico - 616",
+        "description": "Course code: ML0204\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: COMES ALESSIA\nSource date: 19/04/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "122369614",
+        "source_date": "19/04/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0204",
+          "codiceCorsoIntegrato": "ML0194",
+          "idLezione": 121191021,
+          "idCalendarioAula": 122369614,
+          "matchKey": [
+            "ML0204",
+            "19/04/2027",
+            "17:15",
+            "18:45"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-17T14:10:35+00:00"
+      },
+      "event_signature": "62ccc6326a01fbfed2ad70836d046e23413108f55c1ec76b095299191bc27e42",
+      "first_seen_at_utc": "2026-12-17T14:10:35+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-122369667@codex": {
+      "uid": "unicatt-lesson-occurrence-122369667@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-122369667@codex",
+        "summary": "CARDIOLOGY (MEDICINE RESIDENCY II)",
+        "start": "2027-05-19T14:15:00+02:00",
+        "end": "2027-05-19T15:45:00+02:00",
+        "location": "Policlinico - 616",
+        "description": "Course code: ML0205\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: LANZA GAETANO ANTONIO\nSource date: 19/05/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "122369667",
+        "source_date": "19/05/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0205",
+          "codiceCorsoIntegrato": "ML0194",
+          "idLezione": 121190984,
+          "idCalendarioAula": 122369667,
+          "matchKey": [
+            "ML0205",
+            "19/05/2027",
+            "14:15",
+            "15:45"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-17T14:10:35+00:00"
+      },
+      "event_signature": "92c40ec3865db7634576dd35cebabad261d4ac097ec0ce50b49f0a6c32da1184",
+      "first_seen_at_utc": "2026-12-17T14:10:35+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-122360524@codex": {
+      "uid": "unicatt-lesson-occurrence-122360524@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-122360524@codex",
+        "summary": "RHEUMATOLOGY PROFESSIONAL TRAINING (MEDICINE RESIDENCY II)",
+        "start": "2027-01-20T09:00:00+01:00",
+        "end": "2027-01-20T11:30:00+01:00",
+        "location": "Policlinico - 615",
+        "description": "Course code: ML0198\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: BOSELLO SILVIA LAURA\nSource date: 20/01/2027\nBuilding: Policlinico\nRoom: 615\nDuration: 02:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "122360524",
+        "source_date": "20/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0198",
+          "codiceCorsoIntegrato": "ML0194",
+          "idLezione": 121191063,
+          "idCalendarioAula": 122360524,
+          "matchKey": [
+            "ML0198",
+            "20/01/2027",
+            "09:00",
+            "11:30"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:27+00:00"
+      },
+      "event_signature": "e4c81eb7bd3fbb06309fcf669cf9c4a940b524cb0b1ca454b4c87ce4fb04c10d",
+      "first_seen_at_utc": "2026-12-16T01:49:27+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-121919004@codex": {
+      "uid": "unicatt-lesson-occurrence-121919004@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-121919004@codex",
+        "summary": "ODONTOSTOMATOLOGY AND MAXILLOFACIAL SURGERY (SURGERY RESIDENCY I)",
+        "start": "2027-01-20T15:45:00+01:00",
+        "end": "2027-01-20T18:00:00+01:00",
+        "location": "Policlinico - 616",
+        "description": "Course code: ML0302\nIntegrated course code: ML0297\nIntegrated course: SURGERY RESIDENCY I\nTeacher: PATINI ROMEO\nSource date: 20/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "121919004",
+        "source_date": "20/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0302",
+          "codiceCorsoIntegrato": "ML0297",
+          "idLezione": 121190963,
+          "idCalendarioAula": 121919004,
+          "matchKey": [
+            "ML0302",
+            "20/01/2027",
+            "15:45",
+            "18:00"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:27+00:00"
+      },
+      "event_signature": "ae66e707eab28cd87069b4279ad94173450a12b512b261af7b820522e76ecf54",
+      "first_seen_at_utc": "2026-12-16T01:49:27+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-121890802@codex": {
+      "uid": "unicatt-lesson-occurrence-121890802@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-121890802@codex",
+        "summary": "ONCOLOGY (MEDICINE RESIDENCY II)",
+        "start": "2027-01-20T18:00:00+01:00",
+        "end": "2027-01-20T19:30:00+01:00",
+        "location": "Policlinico - 616",
+        "description": "Course code: ML0203\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: CASSANO ALESSANDRA\nSource date: 20/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "121890802",
+        "source_date": "20/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0203",
+          "codiceCorsoIntegrato": "ML0194",
+          "idLezione": 121190985,
+          "idCalendarioAula": 121890802,
+          "matchKey": [
+            "ML0203",
+            "20/01/2027",
+            "18:00",
+            "19:30"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:27+00:00"
+      },
+      "event_signature": "c0b9ea0961df92349921ad0c6ac2a322cc3a177a8b9343994cdf45955dad11ce",
+      "first_seen_at_utc": "2026-12-16T01:49:27+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-122369618@codex": {
+      "uid": "unicatt-lesson-occurrence-122369618@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-122369618@codex",
+        "summary": "PNEUMOLOGY (MEDICINE RESIDENCY II)",
+        "start": "2027-04-21T14:15:00+02:00",
+        "end": "2027-04-21T15:45:00+02:00",
+        "location": "Policlinico - 994",
+        "description": "Course code: ML0204\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: SGALLA GIACOMO\nSource date: 21/04/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "122369618",
+        "source_date": "21/04/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0204",
+          "codiceCorsoIntegrato": "ML0194",
+          "idLezione": 121191020,
+          "idCalendarioAula": 122369618,
+          "matchKey": [
+            "ML0204",
+            "21/04/2027",
+            "14:15",
+            "15:45"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-17T14:10:35+00:00"
+      },
+      "event_signature": "c3bba55b6fb7e5f8518c41807abf7d6d28facc298a86f863805272864a3e24e6",
+      "first_seen_at_utc": "2026-12-17T14:10:35+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-122369671@codex": {
+      "uid": "unicatt-lesson-occurrence-122369671@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-122369671@codex",
+        "summary": "CARDIOLOGY (MEDICINE RESIDENCY II)",
+        "start": "2027-05-21T14:15:00+02:00",
+        "end": "2027-05-21T15:45:00+02:00",
+        "location": "Policlinico - 616",
+        "description": "Course code: ML0205\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: LANZA GAETANO ANTONIO\nSource date: 21/05/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "122369671",
+        "source_date": "21/05/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0205",
+          "codiceCorsoIntegrato": "ML0194",
+          "idLezione": 121190984,
+          "idCalendarioAula": 122369671,
+          "matchKey": [
+            "ML0205",
+            "21/05/2027",
+            "14:15",
+            "15:45"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-17T14:10:35+00:00"
+      },
+      "event_signature": "9f5385dbaa446808969d66ef6b993dd1a5af1977aef7a62c6f031b13f019b9d3",
+      "first_seen_at_utc": "2026-12-17T14:10:35+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-121890806@codex": {
+      "uid": "unicatt-lesson-occurrence-121890806@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-121890806@codex",
+        "summary": "ONCOLOGY (MEDICINE RESIDENCY II)",
+        "start": "2027-01-22T14:15:00+01:00",
+        "end": "2027-01-22T16:30:00+01:00",
+        "location": "Policlinico - 616",
+        "description": "Course code: ML0203\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: CASSANO ALESSANDRA\nSource date: 22/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "121890806",
+        "source_date": "22/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0203",
+          "codiceCorsoIntegrato": "ML0194",
+          "idLezione": 121190985,
+          "idCalendarioAula": 121890806,
+          "matchKey": [
+            "ML0203",
+            "22/01/2027",
+            "14:15",
+            "16:30"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:27+00:00"
+      },
+      "event_signature": "5b439e9c39793753415da5a26d5559a42149b4e143ea87167fd57ae4eefeef1e",
+      "first_seen_at_utc": "2026-12-16T01:49:27+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-122162096@codex": {
+      "uid": "unicatt-lesson-occurrence-122162096@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-122162096@codex",
+        "summary": "OPHTHALMOLOGY (SURGERY RESIDENCY I)",
+        "start": "2027-01-22T16:30:00+01:00",
+        "end": "2027-01-22T18:00:00+01:00",
+        "location": "Policlinico - 616",
+        "description": "Course code: ML0303\nIntegrated course code: ML0297\nIntegrated course: SURGERY RESIDENCY I\nTeacher: PAGLIARA MONICA MARIA\nSource date: 22/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "122162096",
+        "source_date": "22/01/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0303",
+          "codiceCorsoIntegrato": "ML0297",
+          "idLezione": 121941017,
+          "idCalendarioAula": 122162096,
+          "matchKey": [
+            "ML0303",
+            "22/01/2027",
+            "16:30",
+            "18:00"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-16T01:49:27+00:00"
+      },
+      "event_signature": "03fea3a94594878003a8cbc0274627b22c26bf5806cc0c172c9728cf1ba647cb",
+      "first_seen_at_utc": "2026-12-16T01:49:27+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-122369622@codex": {
+      "uid": "unicatt-lesson-occurrence-122369622@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-122369622@codex",
+        "summary": "PNEUMOLOGY (MEDICINE RESIDENCY II)",
+        "start": "2027-04-23T14:15:00+02:00",
+        "end": "2027-04-23T15:45:00+02:00",
+        "location": "Policlinico - 616",
+        "description": "Course code: ML0204\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: SGALLA GIACOMO\nSource date: 23/04/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "122369622",
+        "source_date": "23/04/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0204",
+          "codiceCorsoIntegrato": "ML0194",
+          "idLezione": 121191020,
+          "idCalendarioAula": 122369622,
+          "matchKey": [
+            "ML0204",
+            "23/04/2027",
+            "14:15",
+            "15:45"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-17T14:10:35+00:00"
+      },
+      "event_signature": "5a0007acec77f7b1bb08b3853386f987f42d9ea4813c0cebf4aa8ad395ab70b5",
+      "first_seen_at_utc": "2026-12-17T14:10:35+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-122369679@codex": {
+      "uid": "unicatt-lesson-occurrence-122369679@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-122369679@codex",
+        "summary": "CARDIOLOGY (MEDICINE RESIDENCY II)",
+        "start": "2027-05-24T17:15:00+02:00",
+        "end": "2027-05-24T18:00:00+02:00",
+        "location": "Policlinico - 616",
+        "description": "Course code: ML0205\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: LANZA GAETANO ANTONIO\nSource date: 24/05/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 00:45\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "122369679",
+        "source_date": "24/05/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0205",
+          "codiceCorsoIntegrato": "ML0194",
+          "idLezione": 121190984,
+          "idCalendarioAula": 122369679,
+          "matchKey": [
+            "ML0205",
+            "24/05/2027",
+            "17:15",
+            "18:00"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-17T14:10:35+00:00"
+      },
+      "event_signature": "36582e19fa357bf26f98a0ad96366731723226e3b2d2a9da50cc7dbc1277f547",
+      "first_seen_at_utc": "2026-12-17T14:10:35+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-122369634@codex": {
+      "uid": "unicatt-lesson-occurrence-122369634@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-122369634@codex",
+        "summary": "PNEUMOLOGY (MEDICINE RESIDENCY II)",
+        "start": "2027-04-26T17:15:00+02:00",
+        "end": "2027-04-26T18:45:00+02:00",
+        "location": "Policlinico - 616",
+        "description": "Course code: ML0204\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: SIMONETTI JACOPO\nSource date: 26/04/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "122369634",
+        "source_date": "26/04/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0204",
+          "codiceCorsoIntegrato": "ML0194",
+          "idLezione": 121191022,
+          "idCalendarioAula": 122369634,
+          "matchKey": [
+            "ML0204",
+            "26/04/2027",
+            "17:15",
+            "18:45"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-17T14:10:35+00:00"
+      },
+      "event_signature": "1665c2ab66043f9749d05321ec8bf6950b365ccc74651a430de5add8e2f2dc19",
+      "first_seen_at_utc": "2026-12-17T14:10:35+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-122369675@codex": {
+      "uid": "unicatt-lesson-occurrence-122369675@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-122369675@codex",
+        "summary": "CARDIOLOGY (MEDICINE RESIDENCY II)",
+        "start": "2027-05-26T14:15:00+02:00",
+        "end": "2027-05-26T15:45:00+02:00",
+        "location": "Policlinico - 616",
+        "description": "Course code: ML0205\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: LANZA GAETANO ANTONIO\nSource date: 26/05/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "122369675",
+        "source_date": "26/05/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0205",
+          "codiceCorsoIntegrato": "ML0194",
+          "idLezione": 121190984,
+          "idCalendarioAula": 122369675,
+          "matchKey": [
+            "ML0205",
+            "26/05/2027",
+            "14:15",
+            "15:45"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-17T14:10:35+00:00"
+      },
+      "event_signature": "88881f8a0a76b45754461a2ee6e148b980ebf8afa5519b583c31e7340ddf745d",
+      "first_seen_at_utc": "2026-12-17T14:10:35+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-122369626@codex": {
+      "uid": "unicatt-lesson-occurrence-122369626@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-122369626@codex",
+        "summary": "PNEUMOLOGY (MEDICINE RESIDENCY II)",
+        "start": "2027-04-28T14:15:00+02:00",
+        "end": "2027-04-28T15:45:00+02:00",
+        "location": "Policlinico - 994",
+        "description": "Course code: ML0204\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: RICHELDI LUCA\nSource date: 28/04/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "122369626",
+        "source_date": "28/04/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0204",
+          "codiceCorsoIntegrato": "ML0194",
+          "idLezione": 121191023,
+          "idCalendarioAula": 122369626,
+          "matchKey": [
+            "ML0204",
+            "28/04/2027",
+            "14:15",
+            "15:45"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-17T14:10:35+00:00"
+      },
+      "event_signature": "eb4df8660a5526d737569bbc80814fdfaccf3ef69c37c2a6d0ff2348884117de",
+      "first_seen_at_utc": "2026-12-17T14:10:35+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-122369683@codex": {
+      "uid": "unicatt-lesson-occurrence-122369683@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-122369683@codex",
+        "summary": "CARDIOLOGY (MEDICINE RESIDENCY II)",
+        "start": "2027-05-28T14:15:00+02:00",
+        "end": "2027-05-28T15:45:00+02:00",
+        "location": "Policlinico - 616",
+        "description": "Course code: ML0205\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: LIUZZO GIOVANNA\nSource date: 28/05/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "122369683",
+        "source_date": "28/05/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0205",
+          "codiceCorsoIntegrato": "ML0194",
+          "idLezione": 121190982,
+          "idCalendarioAula": 122369683,
+          "matchKey": [
+            "ML0205",
+            "28/05/2027",
+            "14:15",
+            "15:45"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-17T14:10:35+00:00"
+      },
+      "event_signature": "82f82327a66ca9ae43ba1737f28e7e1caa5bebeae6fa5583ab11c8b0a479d57e",
+      "first_seen_at_utc": "2026-12-17T14:10:35+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-122369630@codex": {
+      "uid": "unicatt-lesson-occurrence-122369630@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-122369630@codex",
+        "summary": "PNEUMOLOGY (MEDICINE RESIDENCY II)",
+        "start": "2027-04-30T14:15:00+02:00",
+        "end": "2027-04-30T15:45:00+02:00",
+        "location": "Policlinico - 616",
+        "description": "Course code: ML0204\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: RICHELDI LUCA\nSource date: 30/04/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "122369630",
+        "source_date": "30/04/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0204",
+          "codiceCorsoIntegrato": "ML0194",
+          "idLezione": 121191023,
+          "idCalendarioAula": 122369630,
+          "matchKey": [
+            "ML0204",
+            "30/04/2027",
+            "14:15",
+            "15:45"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-17T14:10:35+00:00"
+      },
+      "event_signature": "56c19dc1b51a1b53c29b67b3da84e453b9314879a67b4f405b809c6716daace2",
+      "first_seen_at_utc": "2026-12-17T14:10:35+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    },
+    "unicatt-lesson-occurrence-122369694@codex": {
+      "uid": "unicatt-lesson-occurrence-122369694@codex",
+      "event": {
+        "uid": "unicatt-lesson-occurrence-122369694@codex",
+        "summary": "CARDIOLOGY (MEDICINE RESIDENCY II)",
+        "start": "2027-05-31T17:15:00+02:00",
+        "end": "2027-05-31T18:45:00+02:00",
+        "location": "Policlinico - 616",
+        "description": "Course code: ML0205\nIntegrated course code: ML0194\nIntegrated course: MEDICINE RESIDENCY II\nTeacher: LIUZZO GIOVANNA\nSource date: 31/05/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+        "status": null,
+        "source_kind": "lesson",
+        "source_record_id": "122369694",
+        "source_date": "31/05/2027",
+        "metadata": {
+          "codiceInsegnamento": "ML0205",
+          "codiceCorsoIntegrato": "ML0194",
+          "idLezione": 121190982,
+          "idCalendarioAula": 122369694,
+          "matchKey": [
+            "ML0205",
+            "31/05/2027",
+            "17:15",
+            "18:45"
+          ],
+          "flags": {
+            "room_change": false,
+            "extra_lesson": false,
+            "suspension": false
+          }
+        },
+        "sequence": 0,
+        "last_modified_utc": "2026-12-17T14:10:35+00:00"
+      },
+      "event_signature": "8155db580ca01fee41bb997fd5fb584652b86253f4a564bd014f7a5cbf2d26bf",
+      "first_seen_at_utc": "2026-12-17T14:10:35+00:00",
+      "last_seen_at_utc": "2026-12-19T12:23:51+00:00",
+      "last_missing_at_utc": null,
+      "missing_successes": 0,
+      "last_snapshot_present": true,
+      "retention_state": "present_in_latest_snapshot"
+    }
+  },
+  "last_alerts": []
+}

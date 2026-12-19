@@ -1,0 +1,1326 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Codex Automation//UCSC Unicatt Calendar Broadcast//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UCSC Rome Medicine Year 5 Lessons
+X-WR-CALDESC:Current Rome LM-41 timetable for academic year 2026-27\; sou
+ rce course route 0H0B. Empty means no dates currently published\, not no
+  teaching. Entries are NOT erased as days pass. Past entries remain in p
+ lace indefinitely for future audit. Corrections and cancellations retain
+  event identity\; no rolling date cutoff is permitted for this or any fu
+ ture station.
+X-WR-TIMEZONE:Europe/Rome
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+X-LIC-LOCATION:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122360504@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261216T014927Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270107T090000
+DTEND;TZID=Europe/Rome:20270107T113000
+SUMMARY:RHEUMATOLOGY PROFESSIONAL TRAINING (MEDICINE RESIDENCY II)
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0198\nIntegrated course code: ML0194\nIntegrat
+ ed course: MEDICINE RESIDENCY II\nTeacher: BOSELLO SILVIA LAURA\nSource 
+ date: 07/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 02:30\nSou
+ rce: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: l
+ esson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\
+ nEntries are NOT erased as days pass. Past entries remain in place indef
+ initely for future audit. Corrections and cancellations retain event ide
+ ntity\; no rolling date cutoff is permitted for this or any future stati
+ on.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122360508@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261216T014927Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270108T090000
+DTEND;TZID=Europe/Rome:20270108T113000
+SUMMARY:RHEUMATOLOGY PROFESSIONAL TRAINING (MEDICINE RESIDENCY II)
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0198\nIntegrated course code: ML0194\nIntegrat
+ ed course: MEDICINE RESIDENCY II\nTeacher: BOSELLO SILVIA LAURA\nSource 
+ date: 08/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 02:30\nSou
+ rce: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: l
+ esson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\
+ nEntries are NOT erased as days pass. Past entries remain in place indef
+ initely for future audit. Corrections and cancellations retain event ide
+ ntity\; no rolling date cutoff is permitted for this or any future stati
+ on.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121890549@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261216T014927Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270108T141500
+DTEND;TZID=Europe/Rome:20270108T163000
+SUMMARY:ONCOLOGY (MEDICINE RESIDENCY II)
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0203\nIntegrated course code: ML0194\nIntegrat
+ ed course: MEDICINE RESIDENCY II\nTeacher: SCHINZARI GIOVANNI\nSource da
+ te: 08/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 02:15\nSourc
+ e: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: les
+ son\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nE
+ ntries are NOT erased as days pass. Past entries remain in place indefin
+ itely for future audit. Corrections and cancellations retain event ident
+ ity\; no rolling date cutoff is permitted for this or any future station
+ .
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121942932@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261216T014927Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270108T163000
+DTEND;TZID=Europe/Rome:20270108T180000
+SUMMARY:GENERAL SURGERY III (CLINICAL CENTER RESIDENCY II)
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0182\nIntegrated course code: ML0178\nIntegrat
+ ed course: CLINICAL CENTER RESIDENCY II\nTeacher: COZZA VALERIO\nSource 
+ date: 08/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSou
+ rce: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: l
+ esson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\
+ nEntries are NOT erased as days pass. Past entries remain in place indef
+ initely for future audit. Corrections and cancellations retain event ide
+ ntity\; no rolling date cutoff is permitted for this or any future stati
+ on.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122360512@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261216T014927Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270111T090000
+DTEND;TZID=Europe/Rome:20270111T113000
+SUMMARY:RHEUMATOLOGY PROFESSIONAL TRAINING (MEDICINE RESIDENCY II)
+LOCATION:Policlinico - 994
+DESCRIPTION:Course code: ML0198\nIntegrated course code: ML0194\nIntegrat
+ ed course: MEDICINE RESIDENCY II\nTeacher: BOSELLO SILVIA LAURA\nSource 
+ date: 11/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 02:30\nSou
+ rce: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: l
+ esson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\
+ nEntries are NOT erased as days pass. Past entries remain in place indef
+ initely for future audit. Corrections and cancellations retain event ide
+ ntity\; no rolling date cutoff is permitted for this or any future stati
+ on.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121854746@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261216T014927Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270111T141500
+DTEND;TZID=Europe/Rome:20270111T154500
+SUMMARY:PATHOLOGY III (FROM CLINICAL TO MOLECULAR BIOLOGY II)
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML5261\nIntegrated course code: ML5202\nIntegrat
+ ed course: FROM CLINICAL TO MOLECULAR BIOLOGY II\nTeacher: ROSSI ESTHER\
+ nSource date: 11/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01
+ :30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource
+  kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercis
+ e: no\n\nEntries are NOT erased as days pass. Past entries remain in pla
+ ce indefinitely for future audit. Corrections and cancellations retain e
+ vent identity\; no rolling date cutoff is permitted for this or any futu
+ re station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121942984@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261216T014927Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270111T154500
+DTEND;TZID=Europe/Rome:20270111T180000
+SUMMARY:GENERAL SURGERY III (CLINICAL CENTER RESIDENCY II)
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0182\nIntegrated course code: ML0178\nIntegrat
+ ed course: CLINICAL CENTER RESIDENCY II\nTeacher: ROSA FAUSTO\nSource da
+ te: 11/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 02:15\nSourc
+ e: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: les
+ son\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nE
+ ntries are NOT erased as days pass. Past entries remain in place indefin
+ itely for future audit. Corrections and cancellations retain event ident
+ ity\; no rolling date cutoff is permitted for this or any future station
+ .
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122360391@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261216T014927Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270111T180000
+DTEND;TZID=Europe/Rome:20270111T193000
+SUMMARY:DERMATOLOGY (MEDICINE RESIDENCY II)
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0211\nIntegrated course code: ML0194\nIntegrat
+ ed course: MEDICINE RESIDENCY II\nTeacher: PERIS KETTY\nSource date: 11/
+ 01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: http
+ s://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRo
+ om change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEntries 
+ are NOT erased as days pass. Past entries remain in place indefinitely f
+ or future audit. Corrections and cancellations retain event identity\; n
+ o rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121918968@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261216T014927Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270112T141500
+DTEND;TZID=Europe/Rome:20270112T163000
+SUMMARY:ODONTOSTOMATOLOGY AND MAXILLOFACIAL SURGERY (SURGERY RESIDENCY I)
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0302\nIntegrated course code: ML0297\nIntegrat
+ ed course: SURGERY RESIDENCY I\nTeacher: MORO ALESSANDRO\nSource date: 1
+ 2/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 02:15\nSource: ht
+ tps://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\n
+ Room change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEntrie
+ s are NOT erased as days pass. Past entries remain in place indefinitely
+  for future audit. Corrections and cancellations retain event identity\;
+  no rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121890545@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261216T014927Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270112T163000
+DTEND;TZID=Europe/Rome:20270112T180000
+SUMMARY:ONCOLOGY (MEDICINE RESIDENCY II)
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0203\nIntegrated course code: ML0194\nIntegrat
+ ed course: MEDICINE RESIDENCY II\nTeacher: SCHINZARI GIOVANNI\nSource da
+ te: 12/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSourc
+ e: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: les
+ son\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nE
+ ntries are NOT erased as days pass. Past entries remain in place indefin
+ itely for future audit. Corrections and cancellations retain event ident
+ ity\; no rolling date cutoff is permitted for this or any future station
+ .
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121889521@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261216T014927Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270112T180000
+DTEND;TZID=Europe/Rome:20270112T193000
+SUMMARY:RHEUMATOLOGY (MEDICINE RESIDENCY II)
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0207\nIntegrated course code: ML0194\nIntegrat
+ ed course: MEDICINE RESIDENCY II\nTeacher: BOSELLO SILVIA LAURA\nSource 
+ date: 12/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSou
+ rce: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: l
+ esson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\
+ nEntries are NOT erased as days pass. Past entries remain in place indef
+ initely for future audit. Corrections and cancellations retain event ide
+ ntity\; no rolling date cutoff is permitted for this or any future stati
+ on.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121942972@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261216T014927Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270113T141500
+DTEND;TZID=Europe/Rome:20270113T154500
+SUMMARY:FROM DIAGNOSIS TO CLINICAL CARE II (CLINICAL CENTER RESIDENCY II)
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML000117\nIntegrated course code: ML0178\nIntegr
+ ated course: CLINICAL CENTER RESIDENCY II\nTeacher: DE CRISTOFARO RAIMON
+ DO\nSource date: 13/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration:
+  01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSou
+ rce kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExer
+ cise: no\n\nEntries are NOT erased as days pass. Past entries remain in 
+ place indefinitely for future audit. Corrections and cancellations retai
+ n event identity\; no rolling date cutoff is permitted for this or any f
+ uture station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121918976@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261216T014927Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270113T154500
+DTEND;TZID=Europe/Rome:20270113T180000
+SUMMARY:ODONTOSTOMATOLOGY AND MAXILLOFACIAL SURGERY (SURGERY RESIDENCY I)
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0302\nIntegrated course code: ML0297\nIntegrat
+ ed course: SURGERY RESIDENCY I\nTeacher: MORO ALESSANDRO\nSource date: 1
+ 3/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 02:15\nSource: ht
+ tps://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\n
+ Room change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEntrie
+ s are NOT erased as days pass. Past entries remain in place indefinitely
+  for future audit. Corrections and cancellations retain event identity\;
+  no rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121889525@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261216T014927Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270113T180000
+DTEND;TZID=Europe/Rome:20270113T193000
+SUMMARY:RHEUMATOLOGY (MEDICINE RESIDENCY II)
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0207\nIntegrated course code: ML0194\nIntegrat
+ ed course: MEDICINE RESIDENCY II\nTeacher: BOSELLO SILVIA LAURA\nSource 
+ date: 13/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSou
+ rce: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: l
+ esson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\
+ nEntries are NOT erased as days pass. Past entries remain in place indef
+ initely for future audit. Corrections and cancellations retain event ide
+ ntity\; no rolling date cutoff is permitted for this or any future stati
+ on.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121890794@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261216T014927Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270115T141500
+DTEND;TZID=Europe/Rome:20270115T163000
+SUMMARY:ONCOLOGY (MEDICINE RESIDENCY II)
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0203\nIntegrated course code: ML0194\nIntegrat
+ ed course: MEDICINE RESIDENCY II\nTeacher: CASSANO ALESSANDRA\nSource da
+ te: 15/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 02:15\nSourc
+ e: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: les
+ son\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nE
+ ntries are NOT erased as days pass. Past entries remain in place indefin
+ itely for future audit. Corrections and cancellations retain event ident
+ ity\; no rolling date cutoff is permitted for this or any future station
+ .
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121942890@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261216T014927Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270115T163000
+DTEND;TZID=Europe/Rome:20270115T180000
+SUMMARY:GENERAL SURGERY III (CLINICAL CENTER RESIDENCY II)
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0182\nIntegrated course code: ML0178\nIntegrat
+ ed course: CLINICAL CENTER RESIDENCY II\nTeacher: FAMILIARI PIETRO\nSour
+ ce date: 15/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\n
+ Source: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind
+ : lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no
+ \n\nEntries are NOT erased as days pass. Past entries remain in place in
+ definitely for future audit. Corrections and cancellations retain event 
+ identity\; no rolling date cutoff is permitted for this or any future st
+ ation.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122296907@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261216T014927Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270115T180000
+DTEND;TZID=Europe/Rome:20270115T193000
+SUMMARY:RHEUMATOLOGY (MEDICINE RESIDENCY II)
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0207\nIntegrated course code: ML0194\nIntegrat
+ ed course: MEDICINE RESIDENCY II\nTeacher: D'AGOSTINO MARIA ANTONIETTA\n
+ Source date: 15/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:
+ 30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource 
+ kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise
+ : no\n\nEntries are NOT erased as days pass. Past entries remain in plac
+ e indefinitely for future audit. Corrections and cancellations retain ev
+ ent identity\; no rolling date cutoff is permitted for this or any futur
+ e station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122360516@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261216T014927Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270118T090000
+DTEND;TZID=Europe/Rome:20270118T113000
+SUMMARY:RHEUMATOLOGY PROFESSIONAL TRAINING (MEDICINE RESIDENCY II)
+LOCATION:Policlinico - 994
+DESCRIPTION:Course code: ML0198\nIntegrated course code: ML0194\nIntegrat
+ ed course: MEDICINE RESIDENCY II\nTeacher: BOSELLO SILVIA LAURA\nSource 
+ date: 18/01/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 02:30\nSou
+ rce: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: l
+ esson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\
+ nEntries are NOT erased as days pass. Past entries remain in place indef
+ initely for future audit. Corrections and cancellations retain event ide
+ ntity\; no rolling date cutoff is permitted for this or any future stati
+ on.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121854750@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261216T014927Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270118T141500
+DTEND;TZID=Europe/Rome:20270118T154500
+SUMMARY:PATHOLOGY III (FROM CLINICAL TO MOLECULAR BIOLOGY II)
+LOCATION:Policlinico - 715
+DESCRIPTION:Course code: ML5261\nIntegrated course code: ML5202\nIntegrat
+ ed course: FROM CLINICAL TO MOLECULAR BIOLOGY II\nTeacher: ROSSI ESTHER\
+ nSource date: 18/01/2027\nBuilding: Policlinico\nRoom: 715\nDuration: 01
+ :30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource
+  kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercis
+ e: no\n\nEntries are NOT erased as days pass. Past entries remain in pla
+ ce indefinitely for future audit. Corrections and cancellations retain e
+ vent identity\; no rolling date cutoff is permitted for this or any futu
+ re station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122040023@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261216T014927Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270118T154500
+DTEND;TZID=Europe/Rome:20270118T180000
+SUMMARY:OTOLARYNGOLOGY (SURGERY RESIDENCY I)
+LOCATION:Policlinico - 715
+DESCRIPTION:Course code: ML0304\nIntegrated course code: ML0297\nIntegrat
+ ed course: SURGERY RESIDENCY I\nTeacher: SERGI BRUNO\nSource date: 18/01
+ /2027\nBuilding: Policlinico\nRoom: 715\nDuration: 02:15\nSource: https:
+ //secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom
+  change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEntries ar
+ e NOT erased as days pass. Past entries remain in place indefinitely for
+  future audit. Corrections and cancellations retain event identity\; no 
+ rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122360404@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261216T014927Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270118T180000
+DTEND;TZID=Europe/Rome:20270118T193000
+SUMMARY:DERMATOLOGY (MEDICINE RESIDENCY II)
+LOCATION:Policlinico - 806
+DESCRIPTION:Course code: ML0211\nIntegrated course code: ML0194\nIntegrat
+ ed course: MEDICINE RESIDENCY II\nTeacher: PERIS KETTY\nSource date: 18/
+ 01/2027\nBuilding: Policlinico\nRoom: 806\nDuration: 01:30\nSource: http
+ s://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRo
+ om change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEntries 
+ are NOT erased as days pass. Past entries remain in place indefinitely f
+ or future audit. Corrections and cancellations retain event identity\; n
+ o rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122360520@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261216T014927Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270119T090000
+DTEND;TZID=Europe/Rome:20270119T113000
+SUMMARY:RHEUMATOLOGY PROFESSIONAL TRAINING (MEDICINE RESIDENCY II)
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0198\nIntegrated course code: ML0194\nIntegrat
+ ed course: MEDICINE RESIDENCY II\nTeacher: BOSELLO SILVIA LAURA\nSource 
+ date: 19/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 02:30\nSou
+ rce: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: l
+ esson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\
+ nEntries are NOT erased as days pass. Past entries remain in place indef
+ initely for future audit. Corrections and cancellations retain event ide
+ ntity\; no rolling date cutoff is permitted for this or any future stati
+ on.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121918996@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261216T014927Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270119T141500
+DTEND;TZID=Europe/Rome:20270119T163000
+SUMMARY:ODONTOSTOMATOLOGY AND MAXILLOFACIAL SURGERY (SURGERY RESIDENCY I)
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0302\nIntegrated course code: ML0297\nIntegrat
+ ed course: SURGERY RESIDENCY I\nTeacher: PATINI ROMEO\nSource date: 19/0
+ 1/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 02:15\nSource: https
+ ://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoo
+ m change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEntries a
+ re NOT erased as days pass. Past entries remain in place indefinitely fo
+ r future audit. Corrections and cancellations retain event identity\; no
+  rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121890798@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261216T014927Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270119T163000
+DTEND;TZID=Europe/Rome:20270119T180000
+SUMMARY:ONCOLOGY (MEDICINE RESIDENCY II)
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0203\nIntegrated course code: ML0194\nIntegrat
+ ed course: MEDICINE RESIDENCY II\nTeacher: CASSANO ALESSANDRA\nSource da
+ te: 19/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSourc
+ e: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: les
+ son\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nE
+ ntries are NOT erased as days pass. Past entries remain in place indefin
+ itely for future audit. Corrections and cancellations retain event ident
+ ity\; no rolling date cutoff is permitted for this or any future station
+ .
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122309340@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261216T014927Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270119T180000
+DTEND;TZID=Europe/Rome:20270119T193000
+SUMMARY:DERMATOLOGY (MEDICINE RESIDENCY II)
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0211\nIntegrated course code: ML0194\nIntegrat
+ ed course: MEDICINE RESIDENCY II\nTeacher: DE SIMONE CLARA\nSource date:
+  19/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: 
+ https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson
+ \nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEntr
+ ies are NOT erased as days pass. Past entries remain in place indefinite
+ ly for future audit. Corrections and cancellations retain event identity
+ \; no rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122360524@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261216T014927Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270120T090000
+DTEND;TZID=Europe/Rome:20270120T113000
+SUMMARY:RHEUMATOLOGY PROFESSIONAL TRAINING (MEDICINE RESIDENCY II)
+LOCATION:Policlinico - 615
+DESCRIPTION:Course code: ML0198\nIntegrated course code: ML0194\nIntegrat
+ ed course: MEDICINE RESIDENCY II\nTeacher: BOSELLO SILVIA LAURA\nSource 
+ date: 20/01/2027\nBuilding: Policlinico\nRoom: 615\nDuration: 02:30\nSou
+ rce: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: l
+ esson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\
+ nEntries are NOT erased as days pass. Past entries remain in place indef
+ initely for future audit. Corrections and cancellations retain event ide
+ ntity\; no rolling date cutoff is permitted for this or any future stati
+ on.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121919004@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261216T014927Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270120T154500
+DTEND;TZID=Europe/Rome:20270120T180000
+SUMMARY:ODONTOSTOMATOLOGY AND MAXILLOFACIAL SURGERY (SURGERY RESIDENCY I)
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0302\nIntegrated course code: ML0297\nIntegrat
+ ed course: SURGERY RESIDENCY I\nTeacher: PATINI ROMEO\nSource date: 20/0
+ 1/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 02:15\nSource: https
+ ://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoo
+ m change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEntries a
+ re NOT erased as days pass. Past entries remain in place indefinitely fo
+ r future audit. Corrections and cancellations retain event identity\; no
+  rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121890802@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261216T014927Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270120T180000
+DTEND;TZID=Europe/Rome:20270120T193000
+SUMMARY:ONCOLOGY (MEDICINE RESIDENCY II)
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0203\nIntegrated course code: ML0194\nIntegrat
+ ed course: MEDICINE RESIDENCY II\nTeacher: CASSANO ALESSANDRA\nSource da
+ te: 20/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSourc
+ e: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: les
+ son\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nE
+ ntries are NOT erased as days pass. Past entries remain in place indefin
+ itely for future audit. Corrections and cancellations retain event ident
+ ity\; no rolling date cutoff is permitted for this or any future station
+ .
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121890806@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261216T014927Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270122T141500
+DTEND;TZID=Europe/Rome:20270122T163000
+SUMMARY:ONCOLOGY (MEDICINE RESIDENCY II)
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0203\nIntegrated course code: ML0194\nIntegrat
+ ed course: MEDICINE RESIDENCY II\nTeacher: CASSANO ALESSANDRA\nSource da
+ te: 22/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 02:15\nSourc
+ e: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: les
+ son\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nE
+ ntries are NOT erased as days pass. Past entries remain in place indefin
+ itely for future audit. Corrections and cancellations retain event ident
+ ity\; no rolling date cutoff is permitted for this or any future station
+ .
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122162096@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261216T014927Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270122T163000
+DTEND;TZID=Europe/Rome:20270122T180000
+SUMMARY:OPHTHALMOLOGY (SURGERY RESIDENCY I)
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0303\nIntegrated course code: ML0297\nIntegrat
+ ed course: SURGERY RESIDENCY I\nTeacher: PAGLIARA MONICA MARIA\nSource d
+ ate: 22/01/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSour
+ ce: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: le
+ sson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\n
+ Entries are NOT erased as days pass. Past entries remain in place indefi
+ nitely for future audit. Corrections and cancellations retain event iden
+ tity\; no rolling date cutoff is permitted for this or any future statio
+ n.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122369459@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261217T123134Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270301T171500
+DTEND;TZID=Europe/Rome:20270301T184500
+SUMMARY:INFECTIOUS DISEASES III (MEDICINE RESIDENCY II)
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0210\nIntegrated course code: ML0194\nIntegrat
+ ed course: MEDICINE RESIDENCY II\nTeacher: LUCIA MOTHANJE BARBARA PATRIC
+ IA\nSource date: 01/03/2027\nBuilding: Policlinico\nRoom: 616\nDuration:
+  01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSou
+ rce kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExer
+ cise: no\n\nEntries are NOT erased as days pass. Past entries remain in 
+ place indefinitely for future audit. Corrections and cancellations retai
+ n event identity\; no rolling date cutoff is permitted for this or any f
+ uture station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122369463@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261217T123134Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270303T141500
+DTEND;TZID=Europe/Rome:20270303T154500
+SUMMARY:INFECTIOUS DISEASES III (MEDICINE RESIDENCY II)
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0210\nIntegrated course code: ML0194\nIntegrat
+ ed course: MEDICINE RESIDENCY II\nTeacher: LUCIA MOTHANJE BARBARA PATRIC
+ IA\nSource date: 03/03/2027\nBuilding: Policlinico\nRoom: 616\nDuration:
+  01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSou
+ rce kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExer
+ cise: no\n\nEntries are NOT erased as days pass. Past entries remain in 
+ place indefinitely for future audit. Corrections and cancellations retai
+ n event identity\; no rolling date cutoff is permitted for this or any f
+ uture station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122369467@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261217T123134Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270305T141500
+DTEND;TZID=Europe/Rome:20270305T154500
+SUMMARY:INFECTIOUS DISEASES III (MEDICINE RESIDENCY II)
+LOCATION:Policlinico - 994
+DESCRIPTION:Course code: ML0210\nIntegrated course code: ML0194\nIntegrat
+ ed course: MEDICINE RESIDENCY II\nTeacher: LUCIA MOTHANJE BARBARA PATRIC
+ IA\nSource date: 05/03/2027\nBuilding: Policlinico\nRoom: 994\nDuration:
+  01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSou
+ rce kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExer
+ cise: no\n\nEntries are NOT erased as days pass. Past entries remain in 
+ place indefinitely for future audit. Corrections and cancellations retai
+ n event identity\; no rolling date cutoff is permitted for this or any f
+ uture station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122369532@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261217T141035Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270308T171500
+DTEND;TZID=Europe/Rome:20270308T184500
+SUMMARY:INFECTIOUS DISEASES III (MEDICINE RESIDENCY II)
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0210\nIntegrated course code: ML0194\nIntegrat
+ ed course: MEDICINE RESIDENCY II\nTeacher: CELANI LUIGI\nSource date: 08
+ /03/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: htt
+ ps://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nR
+ oom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEntries
+  are NOT erased as days pass. Past entries remain in place indefinitely 
+ for future audit. Corrections and cancellations retain event identity\; 
+ no rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122369537@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261217T141035Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270310T141500
+DTEND;TZID=Europe/Rome:20270310T154500
+SUMMARY:INFECTIOUS DISEASES III (MEDICINE RESIDENCY II)
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0210\nIntegrated course code: ML0194\nIntegrat
+ ed course: MEDICINE RESIDENCY II\nTeacher: CELANI LUIGI\nSource date: 10
+ /03/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: htt
+ ps://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nR
+ oom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEntries
+  are NOT erased as days pass. Past entries remain in place indefinitely 
+ for future audit. Corrections and cancellations retain event identity\; 
+ no rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122369542@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261217T141035Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270312T141500
+DTEND;TZID=Europe/Rome:20270312T154500
+SUMMARY:INFECTIOUS DISEASES III (MEDICINE RESIDENCY II)
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0210\nIntegrated course code: ML0194\nIntegrat
+ ed course: MEDICINE RESIDENCY II\nTeacher: CELANI LUIGI\nSource date: 12
+ /03/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: htt
+ ps://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nR
+ oom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEntries
+  are NOT erased as days pass. Past entries remain in place indefinitely 
+ for future audit. Corrections and cancellations retain event identity\; 
+ no rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122369582@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261217T141035Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270315T171500
+DTEND;TZID=Europe/Rome:20270315T184500
+SUMMARY:GERIATRICS (MEDICINE RESIDENCY II)
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0209\nIntegrated course code: ML0194\nIntegrat
+ ed course: MEDICINE RESIDENCY II\nTeacher: MARZETTI EMANUELE\nSource dat
+ e: 15/03/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource
+ : https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: less
+ on\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEn
+ tries are NOT erased as days pass. Past entries remain in place indefini
+ tely for future audit. Corrections and cancellations retain event identi
+ ty\; no rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122369586@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261217T141035Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270317T141500
+DTEND;TZID=Europe/Rome:20270317T150000
+SUMMARY:GERIATRICS (MEDICINE RESIDENCY II)
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0209\nIntegrated course code: ML0194\nIntegrat
+ ed course: MEDICINE RESIDENCY II\nTeacher: MARZETTI EMANUELE\nSource dat
+ e: 17/03/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 00:45\nSource
+ : https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: less
+ on\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEn
+ tries are NOT erased as days pass. Past entries remain in place indefini
+ tely for future audit. Corrections and cancellations retain event identi
+ ty\; no rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122369590@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261217T141035Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270405T171500
+DTEND;TZID=Europe/Rome:20270405T184500
+SUMMARY:GERIATRICS (MEDICINE RESIDENCY II)
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0209\nIntegrated course code: ML0194\nIntegrat
+ ed course: MEDICINE RESIDENCY II\nTeacher: ZUCCALA' GIUSEPPE\nSource dat
+ e: 05/04/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource
+ : https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: less
+ on\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEn
+ tries are NOT erased as days pass. Past entries remain in place indefini
+ tely for future audit. Corrections and cancellations retain event identi
+ ty\; no rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122369598@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261217T141035Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270409T141500
+DTEND;TZID=Europe/Rome:20270409T154500
+SUMMARY:GERIATRICS (MEDICINE RESIDENCY II)
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0209\nIntegrated course code: ML0194\nIntegrat
+ ed course: MEDICINE RESIDENCY II\nTeacher: ONDER GRAZIANO\nSource date: 
+ 09/04/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: h
+ ttps://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\
+ nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEntri
+ es are NOT erased as days pass. Past entries remain in place indefinitel
+ y for future audit. Corrections and cancellations retain event identity\
+ ; no rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122369594@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261217T141035Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270412T171500
+DTEND;TZID=Europe/Rome:20270412T180000
+SUMMARY:GERIATRICS (MEDICINE RESIDENCY II)
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0209\nIntegrated course code: ML0194\nIntegrat
+ ed course: MEDICINE RESIDENCY II\nTeacher: ZUCCALA' GIUSEPPE\nSource dat
+ e: 12/04/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 00:45\nSource
+ : https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: less
+ on\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEn
+ tries are NOT erased as days pass. Past entries remain in place indefini
+ tely for future audit. Corrections and cancellations retain event identi
+ ty\; no rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122369606@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261217T141035Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270414T141500
+DTEND;TZID=Europe/Rome:20270414T154500
+SUMMARY:GERIATRICS (MEDICINE RESIDENCY II)
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0209\nIntegrated course code: ML0194\nIntegrat
+ ed course: MEDICINE RESIDENCY II\nTeacher: LANDI FRANCESCO\nSource date:
+  14/04/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: 
+ https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson
+ \nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEntr
+ ies are NOT erased as days pass. Past entries remain in place indefinite
+ ly for future audit. Corrections and cancellations retain event identity
+ \; no rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122369610@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261217T141035Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270416T141500
+DTEND;TZID=Europe/Rome:20270416T150000
+SUMMARY:GERIATRICS (MEDICINE RESIDENCY II)
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0209\nIntegrated course code: ML0194\nIntegrat
+ ed course: MEDICINE RESIDENCY II\nTeacher: LANDI FRANCESCO\nSource date:
+  16/04/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 00:45\nSource: 
+ https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson
+ \nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEntr
+ ies are NOT erased as days pass. Past entries remain in place indefinite
+ ly for future audit. Corrections and cancellations retain event identity
+ \; no rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122369602@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261217T141035Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270416T150000
+DTEND;TZID=Europe/Rome:20270416T154500
+SUMMARY:GERIATRICS (MEDICINE RESIDENCY II)
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0209\nIntegrated course code: ML0194\nIntegrat
+ ed course: MEDICINE RESIDENCY II\nTeacher: ONDER GRAZIANO\nSource date: 
+ 16/04/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 00:45\nSource: h
+ ttps://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\
+ nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEntri
+ es are NOT erased as days pass. Past entries remain in place indefinitel
+ y for future audit. Corrections and cancellations retain event identity\
+ ; no rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122369614@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261217T141035Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270419T171500
+DTEND;TZID=Europe/Rome:20270419T184500
+SUMMARY:PNEUMOLOGY (MEDICINE RESIDENCY II)
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0204\nIntegrated course code: ML0194\nIntegrat
+ ed course: MEDICINE RESIDENCY II\nTeacher: COMES ALESSIA\nSource date: 1
+ 9/04/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: ht
+ tps://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\n
+ Room change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEntrie
+ s are NOT erased as days pass. Past entries remain in place indefinitely
+  for future audit. Corrections and cancellations retain event identity\;
+  no rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122369618@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261217T141035Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270421T141500
+DTEND;TZID=Europe/Rome:20270421T154500
+SUMMARY:PNEUMOLOGY (MEDICINE RESIDENCY II)
+LOCATION:Policlinico - 994
+DESCRIPTION:Course code: ML0204\nIntegrated course code: ML0194\nIntegrat
+ ed course: MEDICINE RESIDENCY II\nTeacher: SGALLA GIACOMO\nSource date: 
+ 21/04/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 01:30\nSource: h
+ ttps://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\
+ nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEntri
+ es are NOT erased as days pass. Past entries remain in place indefinitel
+ y for future audit. Corrections and cancellations retain event identity\
+ ; no rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122369622@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261217T141035Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270423T141500
+DTEND;TZID=Europe/Rome:20270423T154500
+SUMMARY:PNEUMOLOGY (MEDICINE RESIDENCY II)
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0204\nIntegrated course code: ML0194\nIntegrat
+ ed course: MEDICINE RESIDENCY II\nTeacher: SGALLA GIACOMO\nSource date: 
+ 23/04/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: h
+ ttps://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\
+ nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEntri
+ es are NOT erased as days pass. Past entries remain in place indefinitel
+ y for future audit. Corrections and cancellations retain event identity\
+ ; no rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122369634@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261217T141035Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270426T171500
+DTEND;TZID=Europe/Rome:20270426T184500
+SUMMARY:PNEUMOLOGY (MEDICINE RESIDENCY II)
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0204\nIntegrated course code: ML0194\nIntegrat
+ ed course: MEDICINE RESIDENCY II\nTeacher: SIMONETTI JACOPO\nSource date
+ : 26/04/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource:
+  https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesso
+ n\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEnt
+ ries are NOT erased as days pass. Past entries remain in place indefinit
+ ely for future audit. Corrections and cancellations retain event identit
+ y\; no rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122369626@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261217T141035Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270428T141500
+DTEND;TZID=Europe/Rome:20270428T154500
+SUMMARY:PNEUMOLOGY (MEDICINE RESIDENCY II)
+LOCATION:Policlinico - 994
+DESCRIPTION:Course code: ML0204\nIntegrated course code: ML0194\nIntegrat
+ ed course: MEDICINE RESIDENCY II\nTeacher: RICHELDI LUCA\nSource date: 2
+ 8/04/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 01:30\nSource: ht
+ tps://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\n
+ Room change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEntrie
+ s are NOT erased as days pass. Past entries remain in place indefinitely
+  for future audit. Corrections and cancellations retain event identity\;
+  no rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122369630@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261217T141035Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270430T141500
+DTEND;TZID=Europe/Rome:20270430T154500
+SUMMARY:PNEUMOLOGY (MEDICINE RESIDENCY II)
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0204\nIntegrated course code: ML0194\nIntegrat
+ ed course: MEDICINE RESIDENCY II\nTeacher: RICHELDI LUCA\nSource date: 3
+ 0/04/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: ht
+ tps://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\n
+ Room change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEntrie
+ s are NOT erased as days pass. Past entries remain in place indefinitely
+  for future audit. Corrections and cancellations retain event identity\;
+  no rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122369638@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261217T141035Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270503T171500
+DTEND;TZID=Europe/Rome:20270503T184500
+SUMMARY:CARDIOLOGY (MEDICINE RESIDENCY II)
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0205\nIntegrated course code: ML0194\nIntegrat
+ ed course: MEDICINE RESIDENCY II\nTeacher: ANDREOTTI FELICITA\nSource da
+ te: 03/05/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSourc
+ e: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: les
+ son\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nE
+ ntries are NOT erased as days pass. Past entries remain in place indefin
+ itely for future audit. Corrections and cancellations retain event ident
+ ity\; no rolling date cutoff is permitted for this or any future station
+ .
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122369642@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261217T141035Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270505T141500
+DTEND;TZID=Europe/Rome:20270505T154500
+SUMMARY:CARDIOLOGY (MEDICINE RESIDENCY II)
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0205\nIntegrated course code: ML0194\nIntegrat
+ ed course: MEDICINE RESIDENCY II\nTeacher: ANDREOTTI FELICITA\nSource da
+ te: 05/05/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSourc
+ e: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: les
+ son\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nE
+ ntries are NOT erased as days pass. Past entries remain in place indefin
+ itely for future audit. Corrections and cancellations retain event ident
+ ity\; no rolling date cutoff is permitted for this or any future station
+ .
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122369646@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261217T141035Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270510T171500
+DTEND;TZID=Europe/Rome:20270510T184500
+SUMMARY:CARDIOLOGY (MEDICINE RESIDENCY II)
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0205\nIntegrated course code: ML0194\nIntegrat
+ ed course: MEDICINE RESIDENCY II\nTeacher: ANDREOTTI FELICITA\nSource da
+ te: 10/05/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSourc
+ e: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: les
+ son\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nE
+ ntries are NOT erased as days pass. Past entries remain in place indefin
+ itely for future audit. Corrections and cancellations retain event ident
+ ity\; no rolling date cutoff is permitted for this or any future station
+ .
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122369650@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261217T141035Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270512T141500
+DTEND;TZID=Europe/Rome:20270512T154500
+SUMMARY:CARDIOLOGY (MEDICINE RESIDENCY II)
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0205\nIntegrated course code: ML0194\nIntegrat
+ ed course: MEDICINE RESIDENCY II\nTeacher: ANDREOTTI FELICITA\nSource da
+ te: 12/05/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSourc
+ e: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: les
+ son\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nE
+ ntries are NOT erased as days pass. Past entries remain in place indefin
+ itely for future audit. Corrections and cancellations retain event ident
+ ity\; no rolling date cutoff is permitted for this or any future station
+ .
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122369663@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261217T141035Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270514T141500
+DTEND;TZID=Europe/Rome:20270514T154500
+SUMMARY:CARDIOLOGY (MEDICINE RESIDENCY II)
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0205\nIntegrated course code: ML0194\nIntegrat
+ ed course: MEDICINE RESIDENCY II\nTeacher: LANZA GAETANO ANTONIO\nSource
+  date: 14/05/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSo
+ urce: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: 
+ lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n
+ \nEntries are NOT erased as days pass. Past entries remain in place inde
+ finitely for future audit. Corrections and cancellations retain event id
+ entity\; no rolling date cutoff is permitted for this or any future stat
+ ion.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122369667@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261217T141035Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270519T141500
+DTEND;TZID=Europe/Rome:20270519T154500
+SUMMARY:CARDIOLOGY (MEDICINE RESIDENCY II)
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0205\nIntegrated course code: ML0194\nIntegrat
+ ed course: MEDICINE RESIDENCY II\nTeacher: LANZA GAETANO ANTONIO\nSource
+  date: 19/05/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSo
+ urce: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: 
+ lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n
+ \nEntries are NOT erased as days pass. Past entries remain in place inde
+ finitely for future audit. Corrections and cancellations retain event id
+ entity\; no rolling date cutoff is permitted for this or any future stat
+ ion.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122369671@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261217T141035Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270521T141500
+DTEND;TZID=Europe/Rome:20270521T154500
+SUMMARY:CARDIOLOGY (MEDICINE RESIDENCY II)
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0205\nIntegrated course code: ML0194\nIntegrat
+ ed course: MEDICINE RESIDENCY II\nTeacher: LANZA GAETANO ANTONIO\nSource
+  date: 21/05/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSo
+ urce: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: 
+ lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n
+ \nEntries are NOT erased as days pass. Past entries remain in place inde
+ finitely for future audit. Corrections and cancellations retain event id
+ entity\; no rolling date cutoff is permitted for this or any future stat
+ ion.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122369679@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261217T141035Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270524T171500
+DTEND;TZID=Europe/Rome:20270524T180000
+SUMMARY:CARDIOLOGY (MEDICINE RESIDENCY II)
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0205\nIntegrated course code: ML0194\nIntegrat
+ ed course: MEDICINE RESIDENCY II\nTeacher: LANZA GAETANO ANTONIO\nSource
+  date: 24/05/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 00:45\nSo
+ urce: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: 
+ lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n
+ \nEntries are NOT erased as days pass. Past entries remain in place inde
+ finitely for future audit. Corrections and cancellations retain event id
+ entity\; no rolling date cutoff is permitted for this or any future stat
+ ion.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122369675@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261217T141035Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270526T141500
+DTEND;TZID=Europe/Rome:20270526T154500
+SUMMARY:CARDIOLOGY (MEDICINE RESIDENCY II)
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0205\nIntegrated course code: ML0194\nIntegrat
+ ed course: MEDICINE RESIDENCY II\nTeacher: LANZA GAETANO ANTONIO\nSource
+  date: 26/05/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSo
+ urce: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: 
+ lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n
+ \nEntries are NOT erased as days pass. Past entries remain in place inde
+ finitely for future audit. Corrections and cancellations retain event id
+ entity\; no rolling date cutoff is permitted for this or any future stat
+ ion.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122369683@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261217T141035Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270528T141500
+DTEND;TZID=Europe/Rome:20270528T154500
+SUMMARY:CARDIOLOGY (MEDICINE RESIDENCY II)
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0205\nIntegrated course code: ML0194\nIntegrat
+ ed course: MEDICINE RESIDENCY II\nTeacher: LIUZZO GIOVANNA\nSource date:
+  28/05/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: 
+ https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson
+ \nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEntr
+ ies are NOT erased as days pass. Past entries remain in place indefinite
+ ly for future audit. Corrections and cancellations retain event identity
+ \; no rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122369694@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261217T141035Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270531T171500
+DTEND;TZID=Europe/Rome:20270531T184500
+SUMMARY:CARDIOLOGY (MEDICINE RESIDENCY II)
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0205\nIntegrated course code: ML0194\nIntegrat
+ ed course: MEDICINE RESIDENCY II\nTeacher: LIUZZO GIOVANNA\nSource date:
+  31/05/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: 
+ https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson
+ \nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEntr
+ ies are NOT erased as days pass. Past entries remain in place indefinite
+ ly for future audit. Corrections and cancellations retain event identity
+ \; no rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122369687@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261217T141035Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270604T141500
+DTEND;TZID=Europe/Rome:20270604T154500
+SUMMARY:CARDIOLOGY (MEDICINE RESIDENCY II)
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0205\nIntegrated course code: ML0194\nIntegrat
+ ed course: MEDICINE RESIDENCY II\nTeacher: LIUZZO GIOVANNA\nSource date:
+  04/06/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: 
+ https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson
+ \nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEntr
+ ies are NOT erased as days pass. Past entries remain in place indefinite
+ ly for future audit. Corrections and cancellations retain event identity
+ \; no rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122369698@codex
+DTSTAMP:20261219T122353Z
+LAST-MODIFIED:20261217T141035Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270607T141500
+DTEND;TZID=Europe/Rome:20270607T154500
+SUMMARY:CARDIOLOGY (MEDICINE RESIDENCY II)
+LOCATION:Policlinico - 616
+DESCRIPTION:Course code: ML0205\nIntegrated course code: ML0194\nIntegrat
+ ed course: MEDICINE RESIDENCY II\nTeacher: LIUZZO GIOVANNA\nSource date:
+  07/06/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 01:30\nSource: 
+ https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson
+ \nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEntr
+ ies are NOT erased as days pass. Past entries remain in place indefinite
+ ly for future audit. Corrections and cancellations retain event identity
+ \; no rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

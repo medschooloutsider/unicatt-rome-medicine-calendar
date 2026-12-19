@@ -1,30 +1,30 @@
 {
   "feed_id": "year2-lessons",
   "calendar_name": "UCSC Rome Medicine Year 2 Lessons",
-  "generated_at_utc": "2026-12-19T12:00:49+00:00",
-  "last_successful_fetch_at_utc": "2026-12-19T12:00:49+00:00",
-  "last_publication_at_utc": "2026-12-19T12:00:49+00:00",
+  "generated_at_utc": "2026-12-19T12:23:43+00:00",
+  "last_successful_fetch_at_utc": "2026-12-19T12:23:43+00:00",
+  "last_publication_at_utc": "2026-12-19T12:23:43+00:00",
   "freshness_lease": {
     "max_age_seconds": 2700,
-    "issued_at_utc": "2026-12-19T12:00:49+00:00",
-    "expires_at_utc": "2026-12-19T12:45:49+00:00"
+    "issued_at_utc": "2026-12-19T12:23:43+00:00",
+    "expires_at_utc": "2026-12-19T13:08:43+00:00"
   },
   "generated_age_seconds": 0,
-  "event_count": 264,
+  "event_count": 322,
   "cancelled_count": 6,
   "tentative_count": 0,
   "source_counts": {
-    "base_lessons": 0,
-    "room_changes": 0,
+    "base_lessons": 58,
+    "room_changes": 4,
     "extra_lessons": 0,
     "suspensions": 0,
-    "merge_notes": 0
+    "merge_notes": 4
   },
   "source_payload": {
     "codiceSede": "RM",
-    "annoAccademico": "2025",
+    "annoAccademico": "2026",
     "codiceFacolta": "75012",
-    "codiceCorsoDiLaurea": "0H0B",
+    "codiceCorsoDiLaurea": "0H0D",
     "annoDiCorso": "2"
   },
   "source_urls": [
@@ -33,9 +33,9 @@
     "https://secure.unicatt.it/didatticaweb2/lezionistraordinarie/",
     "https://secure.unicatt.it/didatticaweb2/sospensioni/"
   ],
-  "source_snapshot_hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-  "last_published_source_snapshot_hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-  "content_hash": "245eddc5b33766d834cdae2acc188dc25b3b3452fadd1b5f8742b07ef7441392",
+  "source_snapshot_hash": "8b7a0edb258056d141774aec2166347fa63583633077d71ba3274de163375fed",
+  "last_published_source_snapshot_hash": "8b7a0edb258056d141774aec2166347fa63583633077d71ba3274de163375fed",
+  "content_hash": "4b7c962c05a245babd1d9cbeb6c2a91f624f9e1879ed3116829bbfadc7a100cf",
   "publication_mode": "github-pages-static",
   "dynamic_refresh": "GitHub Actions poller; no Vercel Blob dependency",
   "health": "healthy",
@@ -7176,6 +7176,1804 @@
       },
       "sequence": 3,
       "last_modified_utc": "2026-10-27T08:32:13+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122296973@codex",
+      "summary": "URINARY SYSTEM PHYSIOLOGY (FUNCTIONAL ARCHITECTURE OF THE HUMAN BODY 2 (RESPIRATORY/DIGESTIVE/URINARY/REPRODUCTIVE))",
+      "start": "2027-01-07T08:30:00+01:00",
+      "end": "2027-01-07T10:00:00+01:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002338\nIntegrated course code: A002245\nIntegrated course: FUNCTIONAL ARCHITECTURE OF THE HUMAN BODY 2 (RESPIRATORY/DIGESTIVE/URINARY/REPRODUCTIVE)\nTeacher: GRASSI CLAUDIO\nSource date: 07/01/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122296973",
+      "source_date": "07/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002338",
+        "codiceCorsoIntegrato": "A002245",
+        "idLezione": 121324323,
+        "idCalendarioAula": 122296973,
+        "matchKey": [
+          "A002338",
+          "07/01/2027",
+          "08:30",
+          "10:00"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:17+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121924324@codex",
+      "summary": "MEDICAL MICROBIOLOGY (MICROBE - HOST INTERACTION)",
+      "start": "2027-01-07T10:00:00+01:00",
+      "end": "2027-01-07T12:15:00+01:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002344\nIntegrated course code: A002249\nIntegrated course: MICROBE - HOST INTERACTION\nTeacher: PALUCCI IVANA\nSource date: 07/01/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121924324",
+      "source_date": "07/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002344",
+        "codiceCorsoIntegrato": "A002249",
+        "idLezione": 121323657,
+        "idCalendarioAula": 121924324,
+        "matchKey": [
+          "A002344",
+          "07/01/2027",
+          "10:00",
+          "12:15"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:17+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122259949@codex",
+      "summary": "HUMAN EMBRIOLOGY AND BIOETHICS",
+      "start": "2027-01-07T16:30:00+01:00",
+      "end": "2027-01-07T18:00:00+01:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: AS000004\nTeacher: SACCHINI DARIO\nSource date: 07/01/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122259949",
+      "source_date": "07/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "AS000004",
+        "codiceCorsoIntegrato": null,
+        "idLezione": 121941054,
+        "idCalendarioAula": 122259949,
+        "matchKey": [
+          "AS000004",
+          "07/01/2027",
+          "16:30",
+          "18:00"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:17+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121924823@codex",
+      "summary": "MEDICAL MICROBIOLOGY (MICROBE - HOST INTERACTION)",
+      "start": "2027-01-08T08:30:00+01:00",
+      "end": "2027-01-08T10:45:00+01:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002344\nIntegrated course code: A002249\nIntegrated course: MICROBE - HOST INTERACTION\nTeacher: SANGUINETTI MAURIZIO\nSource date: 08/01/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121924823",
+      "source_date": "08/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002344",
+        "codiceCorsoIntegrato": "A002249",
+        "idLezione": 121323659,
+        "idCalendarioAula": 121924823,
+        "matchKey": [
+          "A002344",
+          "08/01/2027",
+          "08:30",
+          "10:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:17+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122257754@codex",
+      "summary": "MEDICAL MICROBIOLOGY (MICROBE - HOST INTERACTION)",
+      "start": "2027-01-08T10:45:00+01:00",
+      "end": "2027-01-08T12:15:00+01:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002344\nIntegrated course code: A002249\nIntegrated course: MICROBE - HOST INTERACTION\nTeacher: SANTANGELO ROSARIA\nSource date: 08/01/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122257754",
+      "source_date": "08/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002344",
+        "codiceCorsoIntegrato": "A002249",
+        "idLezione": 121323451,
+        "idCalendarioAula": 122257754,
+        "matchKey": [
+          "A002344",
+          "08/01/2027",
+          "10:45",
+          "12:15"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:17+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121924708@codex",
+      "summary": "INFLAMMATION AND IMMUNITY (MICROBE - HOST INTERACTION)",
+      "start": "2027-01-11T08:30:00+01:00",
+      "end": "2027-01-11T10:45:00+01:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002346\nIntegrated course code: A002249\nIntegrated course: MICROBE - HOST INTERACTION\nTeacher: RIA FRANCESCO\nSource date: 11/01/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121924708",
+      "source_date": "11/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002346",
+        "codiceCorsoIntegrato": "A002249",
+        "idLezione": 121324338,
+        "idCalendarioAula": 121924708,
+        "matchKey": [
+          "A002346",
+          "11/01/2027",
+          "08:30",
+          "10:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:17+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121941908@codex",
+      "summary": "URINARY SYSTEM PHYSIOLOGY (FUNCTIONAL ARCHITECTURE OF THE HUMAN BODY 2 (RESPIRATORY/DIGESTIVE/URINARY/REPRODUCTIVE))",
+      "start": "2027-01-11T10:45:00+01:00",
+      "end": "2027-01-11T12:15:00+01:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002338\nIntegrated course code: A002245\nIntegrated course: FUNCTIONAL ARCHITECTURE OF THE HUMAN BODY 2 (RESPIRATORY/DIGESTIVE/URINARY/REPRODUCTIVE)\nTeacher: GRASSI CLAUDIO\nSource date: 11/01/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121941908",
+      "source_date": "11/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002338",
+        "codiceCorsoIntegrato": "A002245",
+        "idLezione": 121324323,
+        "idCalendarioAula": 121941908,
+        "matchKey": [
+          "A002338",
+          "11/01/2027",
+          "10:45",
+          "12:15"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:17+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121925389@codex",
+      "summary": "ITALIAN LANGUAGE II",
+      "start": "2027-01-11T12:30:00+01:00",
+      "end": "2027-01-11T14:00:00+01:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002235\nTeacher: DADO' NICOLA FRANCESCA MARIE\nSource date: 11/01/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121925389",
+      "source_date": "11/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002235",
+        "codiceCorsoIntegrato": null,
+        "idLezione": 121838545,
+        "idCalendarioAula": 121925389,
+        "matchKey": [
+          "A002235",
+          "11/01/2027",
+          "12:30",
+          "14:00"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:17+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121954378@codex",
+      "summary": "ITALIAN LANGUAGE II",
+      "start": "2027-01-11T12:30:00+01:00",
+      "end": "2027-01-11T14:00:00+01:00",
+      "location": "Economia - 12",
+      "description": "Course code: A002235\nTeacher: RICCI ALFONSO\nSource date: 11/01/2027\nBuilding: Economia\nRoom: 12\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121954378",
+      "source_date": "11/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002235",
+        "codiceCorsoIntegrato": null,
+        "idLezione": 121838547,
+        "idCalendarioAula": 121954378,
+        "matchKey": [
+          "A002235",
+          "11/01/2027",
+          "12:30",
+          "14:00"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:17+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121954560@codex",
+      "summary": "ITALIAN LANGUAGE II",
+      "start": "2027-01-11T12:30:00+01:00",
+      "end": "2027-01-11T14:00:00+01:00",
+      "location": "Economia - 14",
+      "description": "Course code: A002235\nTeacher: KORAL MARTA AGNIESZKA\nSource date: 11/01/2027\nBuilding: Economia\nRoom: 14\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121954560",
+      "source_date": "11/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002235",
+        "codiceCorsoIntegrato": null,
+        "idLezione": 121838543,
+        "idCalendarioAula": 121954560,
+        "matchKey": [
+          "A002235",
+          "11/01/2027",
+          "12:30",
+          "14:00"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:17+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122302171@codex",
+      "summary": "REPRODUCTIVE SYSTEM PHYSIOLOGY (FUNCTIONAL ARCHITECTURE OF THE HUMAN BODY 2 (RESPIRATORY/DIGESTIVE/URINARY/REPRODUCTIVE))",
+      "start": "2027-01-11T15:00:00+01:00",
+      "end": "2027-01-11T17:15:00+01:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002343\nIntegrated course code: A002245\nIntegrated course: FUNCTIONAL ARCHITECTURE OF THE HUMAN BODY 2 (RESPIRATORY/DIGESTIVE/URINARY/REPRODUCTIVE)\nTeacher: RIPOLI CRISTIAN\nSource date: 11/01/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122302171",
+      "source_date": "11/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002343",
+        "codiceCorsoIntegrato": "A002245",
+        "idLezione": 121324319,
+        "idCalendarioAula": 122302171,
+        "matchKey": [
+          "A002343",
+          "11/01/2027",
+          "15:00",
+          "17:15"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:17+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121941912@codex",
+      "summary": "URINARY SYSTEM PHYSIOLOGY (FUNCTIONAL ARCHITECTURE OF THE HUMAN BODY 2 (RESPIRATORY/DIGESTIVE/URINARY/REPRODUCTIVE))",
+      "start": "2027-01-12T08:30:00+01:00",
+      "end": "2027-01-12T10:00:00+01:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002338\nIntegrated course code: A002245\nIntegrated course: FUNCTIONAL ARCHITECTURE OF THE HUMAN BODY 2 (RESPIRATORY/DIGESTIVE/URINARY/REPRODUCTIVE)\nTeacher: GRASSI CLAUDIO\nSource date: 12/01/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121941912",
+      "source_date": "12/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002338",
+        "codiceCorsoIntegrato": "A002245",
+        "idLezione": 121324323,
+        "idCalendarioAula": 121941912,
+        "matchKey": [
+          "A002338",
+          "12/01/2027",
+          "08:30",
+          "10:00"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:17+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121925439@codex",
+      "summary": "ITALIAN LANGUAGE II",
+      "start": "2027-01-12T10:00:00+01:00",
+      "end": "2027-01-12T11:30:00+01:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002235\nTeacher: DADO' NICOLA FRANCESCA MARIE\nSource date: 12/01/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121925439",
+      "source_date": "12/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002235",
+        "codiceCorsoIntegrato": null,
+        "idLezione": 121838545,
+        "idCalendarioAula": 121925439,
+        "matchKey": [
+          "A002235",
+          "12/01/2027",
+          "10:00",
+          "11:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:17+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121954386@codex",
+      "summary": "ITALIAN LANGUAGE II",
+      "start": "2027-01-12T10:00:00+01:00",
+      "end": "2027-01-12T11:30:00+01:00",
+      "location": "Economia - 12",
+      "description": "Course code: A002235\nTeacher: RICCI ALFONSO\nSource date: 12/01/2027\nBuilding: Economia\nRoom: 12\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121954386",
+      "source_date": "12/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002235",
+        "codiceCorsoIntegrato": null,
+        "idLezione": 121838547,
+        "idCalendarioAula": 121954386,
+        "matchKey": [
+          "A002235",
+          "12/01/2027",
+          "10:00",
+          "11:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:17+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121954571@codex",
+      "summary": "ITALIAN LANGUAGE II",
+      "start": "2027-01-12T10:00:00+01:00",
+      "end": "2027-01-12T11:30:00+01:00",
+      "location": "Economia - 14",
+      "description": "Course code: A002235\nTeacher: KORAL MARTA AGNIESZKA\nSource date: 12/01/2027\nBuilding: Economia\nRoom: 14\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121954571",
+      "source_date": "12/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002235",
+        "codiceCorsoIntegrato": null,
+        "idLezione": 121838543,
+        "idCalendarioAula": 121954571,
+        "matchKey": [
+          "A002235",
+          "12/01/2027",
+          "10:00",
+          "11:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:17+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121842549@codex",
+      "summary": "THEOLOGY 2: INTRODUCTION TO THEOLOGICAL ANTHROPOLOGY AND ECCLESIOLOGY",
+      "start": "2027-01-12T11:45:00+01:00",
+      "end": "2027-01-12T14:45:00+01:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002563\nTeacher: MERONI FABRIZIO\nSource date: 12/01/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 03:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121842549",
+      "source_date": "12/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002563",
+        "codiceCorsoIntegrato": null,
+        "idLezione": 121812691,
+        "idCalendarioAula": 121842549,
+        "matchKey": [
+          "A002563",
+          "12/01/2027",
+          "11:45",
+          "14:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:17+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121941916@codex",
+      "summary": "URINARY SYSTEM PHYSIOLOGY (FUNCTIONAL ARCHITECTURE OF THE HUMAN BODY 2 (RESPIRATORY/DIGESTIVE/URINARY/REPRODUCTIVE))",
+      "start": "2027-01-13T09:15:00+01:00",
+      "end": "2027-01-13T10:45:00+01:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002338\nIntegrated course code: A002245\nIntegrated course: FUNCTIONAL ARCHITECTURE OF THE HUMAN BODY 2 (RESPIRATORY/DIGESTIVE/URINARY/REPRODUCTIVE)\nTeacher: GRASSI CLAUDIO\nSource date: 13/01/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121941916",
+      "source_date": "13/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002338",
+        "codiceCorsoIntegrato": "A002245",
+        "idLezione": 121324323,
+        "idCalendarioAula": 121941916,
+        "matchKey": [
+          "A002338",
+          "13/01/2027",
+          "09:15",
+          "10:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:17+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121924441@codex",
+      "summary": "MEDICAL MICROBIOLOGY (MICROBE - HOST INTERACTION)",
+      "start": "2027-01-13T10:45:00+01:00",
+      "end": "2027-01-13T12:15:00+01:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002344\nIntegrated course code: A002249\nIntegrated course: MICROBE - HOST INTERACTION\nTeacher: SANTANGELO ROSARIA\nSource date: 13/01/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121924441",
+      "source_date": "13/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002344",
+        "codiceCorsoIntegrato": "A002249",
+        "idLezione": 121323451,
+        "idCalendarioAula": 121924441,
+        "matchKey": [
+          "A002344",
+          "13/01/2027",
+          "10:45",
+          "12:15"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:17+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121942032@codex",
+      "summary": "HYSTOLOGY PRACTICALS (FUNCTIONAL ARCHITECTURE OF THE HUMAN BODY 2 (RESPIRATORY/DIGESTIVE/URINARY/REPRODUCTIVE))",
+      "start": "2027-01-13T12:30:00+01:00",
+      "end": "2027-01-13T14:00:00+01:00",
+      "location": "Istituti Biologici - Morgagni",
+      "description": "Course code: A002337\nIntegrated course code: A002245\nIntegrated course: FUNCTIONAL ARCHITECTURE OF THE HUMAN BODY 2 (RESPIRATORY/DIGESTIVE/URINARY/REPRODUCTIVE)\nTeacher: PALAZZO CLAUDIA\nSource date: 13/01/2027\nBuilding: Istituti Biologici\nRoom: Morgagni\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121942032",
+      "source_date": "13/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002337",
+        "codiceCorsoIntegrato": "A002245",
+        "idLezione": 121843546,
+        "idCalendarioAula": 121942032,
+        "matchKey": [
+          "A002337",
+          "13/01/2027",
+          "12:30",
+          "14:00"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:17+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121942044@codex",
+      "summary": "HYSTOLOGY PRACTICALS (FUNCTIONAL ARCHITECTURE OF THE HUMAN BODY 2 (RESPIRATORY/DIGESTIVE/URINARY/REPRODUCTIVE))",
+      "start": "2027-01-13T12:30:00+01:00",
+      "end": "2027-01-13T14:00:00+01:00",
+      "location": "Istituti Biologici - Spallanzani",
+      "description": "Course code: A002337\nIntegrated course code: A002245\nIntegrated course: FUNCTIONAL ARCHITECTURE OF THE HUMAN BODY 2 (RESPIRATORY/DIGESTIVE/URINARY/REPRODUCTIVE)\nTeacher: MASTRANTONIO ROBERTA\nSource date: 13/01/2027\nBuilding: Istituti Biologici\nRoom: Spallanzani\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121942044",
+      "source_date": "13/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002337",
+        "codiceCorsoIntegrato": "A002245",
+        "idLezione": 121917029,
+        "idCalendarioAula": 121942044,
+        "matchKey": [
+          "A002337",
+          "13/01/2027",
+          "12:30",
+          "14:00"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:17+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121942060@codex",
+      "summary": "HYSTOLOGY PRACTICALS (FUNCTIONAL ARCHITECTURE OF THE HUMAN BODY 2 (RESPIRATORY/DIGESTIVE/URINARY/REPRODUCTIVE))",
+      "start": "2027-01-13T12:30:00+01:00",
+      "end": "2027-01-13T14:00:00+01:00",
+      "location": "Istituti Biologici - S. Giovanni di Dio",
+      "description": "Course code: A002337\nIntegrated course code: A002245\nIntegrated course: FUNCTIONAL ARCHITECTURE OF THE HUMAN BODY 2 (RESPIRATORY/DIGESTIVE/URINARY/REPRODUCTIVE)\nTeacher: MONTASERI AZADEH\nSource date: 13/01/2027\nBuilding: Istituti Biologici\nRoom: S. Giovanni di Dio\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121942060",
+      "source_date": "13/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002337",
+        "codiceCorsoIntegrato": "A002245",
+        "idLezione": 121843544,
+        "idCalendarioAula": 121942060,
+        "matchKey": [
+          "A002337",
+          "13/01/2027",
+          "12:30",
+          "14:00"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:17+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121942068@codex",
+      "summary": "HYSTOLOGY PRACTICALS (FUNCTIONAL ARCHITECTURE OF THE HUMAN BODY 2 (RESPIRATORY/DIGESTIVE/URINARY/REPRODUCTIVE))",
+      "start": "2027-01-13T12:30:00+01:00",
+      "end": "2027-01-13T14:00:00+01:00",
+      "location": "Giovanni XXIII - Laboratorio Microscopia 1",
+      "description": "Course code: A002337\nIntegrated course code: A002245\nIntegrated course: FUNCTIONAL ARCHITECTURE OF THE HUMAN BODY 2 (RESPIRATORY/DIGESTIVE/URINARY/REPRODUCTIVE)\nTeacher: PERUZZI BARBARA\nSource date: 13/01/2027\nBuilding: Giovanni XXIII\nRoom: Laboratorio Microscopia 1\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121942068",
+      "source_date": "13/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002337",
+        "codiceCorsoIntegrato": "A002245",
+        "idLezione": 121843543,
+        "idCalendarioAula": 121942068,
+        "matchKey": [
+          "A002337",
+          "13/01/2027",
+          "12:30",
+          "14:00"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:17+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122129651@codex",
+      "summary": "ARTIFICIAL INTELLIGENCE IN MEDICAL APPLICATION",
+      "start": "2027-01-13T14:30:00+01:00",
+      "end": "2027-01-13T18:15:00+01:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: AS000008\nTeacher: MAULUCCI GIUSEPPE\nSource date: 13/01/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 03:45\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122129651",
+      "source_date": "13/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "AS000008",
+        "codiceCorsoIntegrato": null,
+        "idLezione": 122087878,
+        "idCalendarioAula": 122129651,
+        "matchKey": [
+          "AS000008",
+          "13/01/2027",
+          "14:30",
+          "18:15"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:17+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121924453@codex",
+      "summary": "MEDICAL MICROBIOLOGY (MICROBE - HOST INTERACTION)",
+      "start": "2027-01-14T10:00:00+01:00",
+      "end": "2027-01-14T12:15:00+01:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002344\nIntegrated course code: A002249\nIntegrated course: MICROBE - HOST INTERACTION\nTeacher: SANTANGELO ROSARIA\nSource date: 14/01/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121924453",
+      "source_date": "14/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002344",
+        "codiceCorsoIntegrato": "A002249",
+        "idLezione": 121323451,
+        "idCalendarioAula": 121924453,
+        "matchKey": [
+          "A002344",
+          "14/01/2027",
+          "10:00",
+          "12:15"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:17+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121942036@codex",
+      "summary": "HYSTOLOGY PRACTICALS (FUNCTIONAL ARCHITECTURE OF THE HUMAN BODY 2 (RESPIRATORY/DIGESTIVE/URINARY/REPRODUCTIVE))",
+      "start": "2027-01-14T12:30:00+01:00",
+      "end": "2027-01-14T14:00:00+01:00",
+      "location": "Istituti Biologici - Morgagni",
+      "description": "Course code: A002337\nIntegrated course code: A002245\nIntegrated course: FUNCTIONAL ARCHITECTURE OF THE HUMAN BODY 2 (RESPIRATORY/DIGESTIVE/URINARY/REPRODUCTIVE)\nTeacher: PALAZZO CLAUDIA\nSource date: 14/01/2027\nBuilding: Istituti Biologici\nRoom: Morgagni\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121942036",
+      "source_date": "14/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002337",
+        "codiceCorsoIntegrato": "A002245",
+        "idLezione": 121843546,
+        "idCalendarioAula": 121942036,
+        "matchKey": [
+          "A002337",
+          "14/01/2027",
+          "12:30",
+          "14:00"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:17+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121942048@codex",
+      "summary": "HYSTOLOGY PRACTICALS (FUNCTIONAL ARCHITECTURE OF THE HUMAN BODY 2 (RESPIRATORY/DIGESTIVE/URINARY/REPRODUCTIVE))",
+      "start": "2027-01-14T12:30:00+01:00",
+      "end": "2027-01-14T14:00:00+01:00",
+      "location": "Istituti Biologici - Spallanzani",
+      "description": "Course code: A002337\nIntegrated course code: A002245\nIntegrated course: FUNCTIONAL ARCHITECTURE OF THE HUMAN BODY 2 (RESPIRATORY/DIGESTIVE/URINARY/REPRODUCTIVE)\nTeacher: MASTRANTONIO ROBERTA\nSource date: 14/01/2027\nBuilding: Istituti Biologici\nRoom: Spallanzani\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121942048",
+      "source_date": "14/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002337",
+        "codiceCorsoIntegrato": "A002245",
+        "idLezione": 121917029,
+        "idCalendarioAula": 121942048,
+        "matchKey": [
+          "A002337",
+          "14/01/2027",
+          "12:30",
+          "14:00"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:17+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121942056@codex",
+      "summary": "HYSTOLOGY PRACTICALS (FUNCTIONAL ARCHITECTURE OF THE HUMAN BODY 2 (RESPIRATORY/DIGESTIVE/URINARY/REPRODUCTIVE))",
+      "start": "2027-01-14T12:30:00+01:00",
+      "end": "2027-01-14T14:00:00+01:00",
+      "location": "Istituti Biologici - Pasteur",
+      "description": "Course code: A002337\nIntegrated course code: A002245\nIntegrated course: FUNCTIONAL ARCHITECTURE OF THE HUMAN BODY 2 (RESPIRATORY/DIGESTIVE/URINARY/REPRODUCTIVE)\nTeacher: MONTASERI AZADEH\nSource date: 14/01/2027\nBuilding: Istituti Biologici\nRoom: Pasteur\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121942056",
+      "source_date": "14/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002337",
+        "codiceCorsoIntegrato": "A002245",
+        "idLezione": 121843544,
+        "idCalendarioAula": 121942056,
+        "matchKey": [
+          "A002337",
+          "14/01/2027",
+          "12:30",
+          "14:00"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:17+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122364541@codex",
+      "summary": "HUMAN EMBRIOLOGY AND BIOETHICS",
+      "start": "2027-01-14T14:15:00+01:00",
+      "end": "2027-01-14T16:30:00+01:00",
+      "location": "Giovanni XXIII - 5",
+      "description": "Course code: AS000004\nTeacher: TAMAGNONE LUCA\nSource date: 14/01/2027\nBuilding: Giovanni XXIII\nRoom: 5\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122364541",
+      "source_date": "14/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "AS000004",
+        "codiceCorsoIntegrato": null,
+        "idLezione": 122220814,
+        "idCalendarioAula": 122364541,
+        "matchKey": [
+          "AS000004",
+          "14/01/2027",
+          "14:15",
+          "16:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:17+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121924715@codex",
+      "summary": "INFLAMMATION AND IMMUNITY (MICROBE - HOST INTERACTION)",
+      "start": "2027-01-18T08:30:00+01:00",
+      "end": "2027-01-18T10:45:00+01:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002346\nIntegrated course code: A002249\nIntegrated course: MICROBE - HOST INTERACTION\nTeacher: RIA FRANCESCO\nSource date: 18/01/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121924715",
+      "source_date": "18/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002346",
+        "codiceCorsoIntegrato": "A002249",
+        "idLezione": 121324338,
+        "idCalendarioAula": 121924715,
+        "matchKey": [
+          "A002346",
+          "18/01/2027",
+          "08:30",
+          "10:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:17+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122313181@codex",
+      "summary": "HYSTOLOGY PRACTICALS (FUNCTIONAL ARCHITECTURE OF THE HUMAN BODY 2 (RESPIRATORY/DIGESTIVE/URINARY/REPRODUCTIVE))",
+      "start": "2027-01-18T10:45:00+01:00",
+      "end": "2027-01-18T12:15:00+01:00",
+      "location": "Giovanni XXIII - Laboratorio Microscopia 1",
+      "description": "Course code: A002337\nIntegrated course code: A002245\nIntegrated course: FUNCTIONAL ARCHITECTURE OF THE HUMAN BODY 2 (RESPIRATORY/DIGESTIVE/URINARY/REPRODUCTIVE)\nTeacher: PERUZZI BARBARA\nSource date: 18/01/2027\nBuilding: Giovanni XXIII\nRoom: Laboratorio Microscopia 1\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122313181",
+      "source_date": "18/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002337",
+        "codiceCorsoIntegrato": "A002245",
+        "idLezione": 121843543,
+        "idCalendarioAula": 122313181,
+        "matchKey": [
+          "A002337",
+          "18/01/2027",
+          "10:45",
+          "12:15"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:17+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121925393@codex",
+      "summary": "ITALIAN LANGUAGE II",
+      "start": "2027-01-18T12:30:00+01:00",
+      "end": "2027-01-18T14:00:00+01:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002235\nTeacher: DADO' NICOLA FRANCESCA MARIE\nSource date: 18/01/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121925393",
+      "source_date": "18/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002235",
+        "codiceCorsoIntegrato": null,
+        "idLezione": 121838545,
+        "idCalendarioAula": 121925393,
+        "matchKey": [
+          "A002235",
+          "18/01/2027",
+          "12:30",
+          "14:00"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:17+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121954394@codex",
+      "summary": "ITALIAN LANGUAGE II",
+      "start": "2027-01-18T12:30:00+01:00",
+      "end": "2027-01-18T14:00:00+01:00",
+      "location": "Economia - 12",
+      "description": "Course code: A002235\nTeacher: RICCI ALFONSO\nSource date: 18/01/2027\nBuilding: Economia\nRoom: 12\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121954394",
+      "source_date": "18/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002235",
+        "codiceCorsoIntegrato": null,
+        "idLezione": 121838547,
+        "idCalendarioAula": 121954394,
+        "matchKey": [
+          "A002235",
+          "18/01/2027",
+          "12:30",
+          "14:00"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:17+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121954579@codex",
+      "summary": "ITALIAN LANGUAGE II",
+      "start": "2027-01-18T12:30:00+01:00",
+      "end": "2027-01-18T14:00:00+01:00",
+      "location": "Economia - 14",
+      "description": "Course code: A002235\nTeacher: KORAL MARTA AGNIESZKA\nSource date: 18/01/2027\nBuilding: Economia\nRoom: 14\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121954579",
+      "source_date": "18/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002235",
+        "codiceCorsoIntegrato": null,
+        "idLezione": 121838543,
+        "idCalendarioAula": 121954579,
+        "matchKey": [
+          "A002235",
+          "18/01/2027",
+          "12:30",
+          "14:00"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:17+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122364542@codex",
+      "summary": "HUMAN EMBRIOLOGY AND BIOETHICS",
+      "start": "2027-01-18T15:00:00+01:00",
+      "end": "2027-01-18T17:15:00+01:00",
+      "location": "Giovanni XXIII - 2",
+      "description": "Course code: AS000004\nTeacher: SACCHINI DARIO\nSource date: 18/01/2027\nBuilding: Giovanni XXIII\nRoom: 2\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122364542",
+      "source_date": "18/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "AS000004",
+        "codiceCorsoIntegrato": null,
+        "idLezione": 121941054,
+        "idCalendarioAula": 122364542,
+        "matchKey": [
+          "AS000004",
+          "18/01/2027",
+          "15:00",
+          "17:15"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:17+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122060347@codex",
+      "summary": "MEDICAL MICROBIOLOGY (MICROBE - HOST INTERACTION)",
+      "start": "2027-01-19T08:30:00+01:00",
+      "end": "2027-01-19T10:00:00+01:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002344\nIntegrated course code: A002249\nIntegrated course: MICROBE - HOST INTERACTION\nTeacher: DE CAROLIS ELENA\nSource date: 19/01/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122060347",
+      "source_date": "19/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002344",
+        "codiceCorsoIntegrato": "A002249",
+        "idLezione": 121323656,
+        "idCalendarioAula": 122060347,
+        "matchKey": [
+          "A002344",
+          "19/01/2027",
+          "08:30",
+          "10:00"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:17+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121925443@codex",
+      "summary": "ITALIAN LANGUAGE II",
+      "start": "2027-01-19T10:00:00+01:00",
+      "end": "2027-01-19T11:30:00+01:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002235\nTeacher: DADO' NICOLA FRANCESCA MARIE\nSource date: 19/01/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121925443",
+      "source_date": "19/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002235",
+        "codiceCorsoIntegrato": null,
+        "idLezione": 121838545,
+        "idCalendarioAula": 121925443,
+        "matchKey": [
+          "A002235",
+          "19/01/2027",
+          "10:00",
+          "11:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:17+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121954402@codex",
+      "summary": "ITALIAN LANGUAGE II",
+      "start": "2027-01-19T10:00:00+01:00",
+      "end": "2027-01-19T11:30:00+01:00",
+      "location": "Economia - 12",
+      "description": "Course code: A002235\nTeacher: RICCI ALFONSO\nSource date: 19/01/2027\nBuilding: Economia\nRoom: 12\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121954402",
+      "source_date": "19/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002235",
+        "codiceCorsoIntegrato": null,
+        "idLezione": 121838547,
+        "idCalendarioAula": 121954402,
+        "matchKey": [
+          "A002235",
+          "19/01/2027",
+          "10:00",
+          "11:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:17+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121954583@codex",
+      "summary": "ITALIAN LANGUAGE II",
+      "start": "2027-01-19T10:00:00+01:00",
+      "end": "2027-01-19T11:30:00+01:00",
+      "location": "Economia - 14",
+      "description": "Course code: A002235\nTeacher: KORAL MARTA AGNIESZKA\nSource date: 19/01/2027\nBuilding: Economia\nRoom: 14\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121954583",
+      "source_date": "19/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002235",
+        "codiceCorsoIntegrato": null,
+        "idLezione": 121838543,
+        "idCalendarioAula": 121954583,
+        "matchKey": [
+          "A002235",
+          "19/01/2027",
+          "10:00",
+          "11:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:17+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121842557@codex",
+      "summary": "THEOLOGY 2: INTRODUCTION TO THEOLOGICAL ANTHROPOLOGY AND ECCLESIOLOGY",
+      "start": "2027-01-19T11:45:00+01:00",
+      "end": "2027-01-19T14:45:00+01:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002563\nTeacher: MERONI FABRIZIO\nSource date: 19/01/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 03:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121842557",
+      "source_date": "19/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002563",
+        "codiceCorsoIntegrato": null,
+        "idLezione": 121812691,
+        "idCalendarioAula": 121842557,
+        "matchKey": [
+          "A002563",
+          "19/01/2027",
+          "11:45",
+          "14:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:17+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121924465@codex",
+      "summary": "MEDICAL MICROBIOLOGY (MICROBE - HOST INTERACTION)",
+      "start": "2027-01-20T10:45:00+01:00",
+      "end": "2027-01-20T12:15:00+01:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002344\nIntegrated course code: A002249\nIntegrated course: MICROBE - HOST INTERACTION\nTeacher: SANTANGELO ROSARIA\nSource date: 20/01/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121924465",
+      "source_date": "20/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002344",
+        "codiceCorsoIntegrato": "A002249",
+        "idLezione": 121323451,
+        "idCalendarioAula": 121924465,
+        "matchKey": [
+          "A002344",
+          "20/01/2027",
+          "10:45",
+          "12:15"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:17+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121924900@codex",
+      "summary": "MICROBIOLOGY PRACTICALS (MICROBE - HOST INTERACTION)",
+      "start": "2027-01-21T10:00:00+01:00",
+      "end": "2027-01-21T12:15:00+01:00",
+      "location": "Giovanni XXIII - 1",
+      "description": "Course code: A002345\nIntegrated course code: A002249\nIntegrated course: MICROBE - HOST INTERACTION\nTeacher: SANTANGELO ROSARIA\nSource date: 21/01/2027\nBuilding: Giovanni XXIII\nRoom: 1\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121924900",
+      "source_date": "21/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002345",
+        "codiceCorsoIntegrato": "A002249",
+        "idLezione": 121323456,
+        "idCalendarioAula": 121924900,
+        "matchKey": [
+          "A002345",
+          "21/01/2027",
+          "10:00",
+          "12:15"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:17+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121924916@codex",
+      "summary": "MICROBIOLOGY PRACTICALS (MICROBE - HOST INTERACTION)",
+      "start": "2027-01-21T10:00:00+01:00",
+      "end": "2027-01-21T12:15:00+01:00",
+      "location": "Giovanni XXIII - Laboratorio informatica",
+      "description": "Course code: A002345\nIntegrated course code: A002249\nIntegrated course: MICROBE - HOST INTERACTION\nTeacher: CACACI MARGHERITA\nSource date: 21/01/2027\nBuilding: Giovanni XXIII\nRoom: Laboratorio informatica\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121924916",
+      "source_date": "21/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002345",
+        "codiceCorsoIntegrato": "A002249",
+        "idLezione": 121323457,
+        "idCalendarioAula": 121924916,
+        "matchKey": [
+          "A002345",
+          "21/01/2027",
+          "10:00",
+          "12:15"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:17+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122259963@codex",
+      "summary": "HUMAN EMBRIOLOGY AND BIOETHICS",
+      "start": "2027-01-21T14:15:00+01:00",
+      "end": "2027-01-21T16:30:00+01:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: AS000004\nTeacher: SACCHINI DARIO\nSource date: 21/01/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122259963",
+      "source_date": "21/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "AS000004",
+        "codiceCorsoIntegrato": null,
+        "idLezione": 121941054,
+        "idCalendarioAula": 122259963,
+        "matchKey": [
+          "AS000004",
+          "21/01/2027",
+          "14:15",
+          "16:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:17+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121924908@codex",
+      "summary": "MICROBIOLOGY PRACTICALS (MICROBE - HOST INTERACTION)",
+      "start": "2027-01-22T08:30:00+01:00",
+      "end": "2027-01-22T10:45:00+01:00",
+      "location": "Giovanni XXIII - Laboratorio linguistico",
+      "description": "Course code: A002345\nIntegrated course code: A002249\nIntegrated course: MICROBE - HOST INTERACTION\nTeacher: SANTANGELO ROSARIA\nSource date: 22/01/2027\nBuilding: Giovanni XXIII\nRoom: Laboratorio linguistico\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121924908",
+      "source_date": "22/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002345",
+        "codiceCorsoIntegrato": "A002249",
+        "idLezione": 121323456,
+        "idCalendarioAula": 121924908,
+        "matchKey": [
+          "A002345",
+          "22/01/2027",
+          "08:30",
+          "10:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:17+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-121924920@codex",
+      "summary": "MICROBIOLOGY PRACTICALS (MICROBE - HOST INTERACTION)",
+      "start": "2027-01-22T08:30:00+01:00",
+      "end": "2027-01-22T10:45:00+01:00",
+      "location": "Giovanni XXIII - Laboratorio informatica",
+      "description": "Course code: A002345\nIntegrated course code: A002249\nIntegrated course: MICROBE - HOST INTERACTION\nTeacher: CACACI MARGHERITA\nSource date: 22/01/2027\nBuilding: Giovanni XXIII\nRoom: Laboratorio informatica\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "121924920",
+      "source_date": "22/01/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002345",
+        "codiceCorsoIntegrato": "A002249",
+        "idLezione": 121323457,
+        "idCalendarioAula": 121924920,
+        "matchKey": [
+          "A002345",
+          "22/01/2027",
+          "08:30",
+          "10:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-16T01:49:17+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122369710@codex",
+      "summary": "HISTORY OF MEDICINE (HISTORY OF MEDICINE AND ANTROPOLOGY)",
+      "start": "2027-03-03T11:45:00+01:00",
+      "end": "2027-03-03T13:15:00+01:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002365\nIntegrated course code: A002259\nIntegrated course: HISTORY OF MEDICINE AND ANTROPOLOGY\nTeacher: REFOLO PIETRO\nSource date: 03/03/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122369710",
+      "source_date": "03/03/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002365",
+        "codiceCorsoIntegrato": "A002259",
+        "idLezione": 121323653,
+        "idCalendarioAula": 122369710,
+        "matchKey": [
+          "A002365",
+          "03/03/2027",
+          "11:45",
+          "13:15"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-17T14:10:25+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122369714@codex",
+      "summary": "HISTORY OF MEDICINE (HISTORY OF MEDICINE AND ANTROPOLOGY)",
+      "start": "2027-03-10T11:45:00+01:00",
+      "end": "2027-03-10T13:15:00+01:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002365\nIntegrated course code: A002259\nIntegrated course: HISTORY OF MEDICINE AND ANTROPOLOGY\nTeacher: REFOLO PIETRO\nSource date: 10/03/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122369714",
+      "source_date": "10/03/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002365",
+        "codiceCorsoIntegrato": "A002259",
+        "idLezione": 121323653,
+        "idCalendarioAula": 122369714,
+        "matchKey": [
+          "A002365",
+          "10/03/2027",
+          "11:45",
+          "13:15"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-17T14:10:25+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122369718@codex",
+      "summary": "HISTORY OF MEDICINE (HISTORY OF MEDICINE AND ANTROPOLOGY)",
+      "start": "2027-03-17T11:45:00+01:00",
+      "end": "2027-03-17T13:15:00+01:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002365\nIntegrated course code: A002259\nIntegrated course: HISTORY OF MEDICINE AND ANTROPOLOGY\nTeacher: REFOLO PIETRO\nSource date: 17/03/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122369718",
+      "source_date": "17/03/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002365",
+        "codiceCorsoIntegrato": "A002259",
+        "idLezione": 121323653,
+        "idCalendarioAula": 122369718,
+        "matchKey": [
+          "A002365",
+          "17/03/2027",
+          "11:45",
+          "13:15"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-17T14:10:25+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122369722@codex",
+      "summary": "HISTORY OF MEDICINE (HISTORY OF MEDICINE AND ANTROPOLOGY)",
+      "start": "2027-04-14T11:45:00+02:00",
+      "end": "2027-04-14T13:15:00+02:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002365\nIntegrated course code: A002259\nIntegrated course: HISTORY OF MEDICINE AND ANTROPOLOGY\nTeacher: REFOLO PIETRO\nSource date: 14/04/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122369722",
+      "source_date": "14/04/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002365",
+        "codiceCorsoIntegrato": "A002259",
+        "idLezione": 121323653,
+        "idCalendarioAula": 122369722,
+        "matchKey": [
+          "A002365",
+          "14/04/2027",
+          "11:45",
+          "13:15"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-17T14:10:25+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122369726@codex",
+      "summary": "HISTORY OF MEDICINE (HISTORY OF MEDICINE AND ANTROPOLOGY)",
+      "start": "2027-04-21T11:45:00+02:00",
+      "end": "2027-04-21T13:15:00+02:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002365\nIntegrated course code: A002259\nIntegrated course: HISTORY OF MEDICINE AND ANTROPOLOGY\nTeacher: REFOLO PIETRO\nSource date: 21/04/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122369726",
+      "source_date": "21/04/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002365",
+        "codiceCorsoIntegrato": "A002259",
+        "idLezione": 121323653,
+        "idCalendarioAula": 122369726,
+        "matchKey": [
+          "A002365",
+          "21/04/2027",
+          "11:45",
+          "13:15"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-17T14:10:25+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122369730@codex",
+      "summary": "HISTORY OF MEDICINE (HISTORY OF MEDICINE AND ANTROPOLOGY)",
+      "start": "2027-04-28T11:45:00+02:00",
+      "end": "2027-04-28T13:15:00+02:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002365\nIntegrated course code: A002259\nIntegrated course: HISTORY OF MEDICINE AND ANTROPOLOGY\nTeacher: REFOLO PIETRO\nSource date: 28/04/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122369730",
+      "source_date": "28/04/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002365",
+        "codiceCorsoIntegrato": "A002259",
+        "idLezione": 121323653,
+        "idCalendarioAula": 122369730,
+        "matchKey": [
+          "A002365",
+          "28/04/2027",
+          "11:45",
+          "13:15"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-17T14:10:25+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122369738@codex",
+      "summary": "MEDICAL ANTHROPOLOGY (HISTORY OF MEDICINE AND ANTROPOLOGY)",
+      "start": "2027-05-05T11:45:00+02:00",
+      "end": "2027-05-05T13:15:00+02:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002366\nIntegrated course code: A002259\nIntegrated course: HISTORY OF MEDICINE AND ANTROPOLOGY\nTeacher: RAIMONDI COSTANZA\nSource date: 05/05/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122369738",
+      "source_date": "05/05/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002366",
+        "codiceCorsoIntegrato": "A002259",
+        "idLezione": 121323654,
+        "idCalendarioAula": 122369738,
+        "matchKey": [
+          "A002366",
+          "05/05/2027",
+          "11:45",
+          "13:15"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-17T14:10:25+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122369742@codex",
+      "summary": "MEDICAL ANTHROPOLOGY (HISTORY OF MEDICINE AND ANTROPOLOGY)",
+      "start": "2027-05-05T15:00:00+02:00",
+      "end": "2027-05-05T16:30:00+02:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002366\nIntegrated course code: A002259\nIntegrated course: HISTORY OF MEDICINE AND ANTROPOLOGY\nTeacher: RAIMONDI COSTANZA\nSource date: 05/05/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122369742",
+      "source_date": "05/05/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002366",
+        "codiceCorsoIntegrato": "A002259",
+        "idLezione": 121323654,
+        "idCalendarioAula": 122369742,
+        "matchKey": [
+          "A002366",
+          "05/05/2027",
+          "15:00",
+          "16:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-17T14:10:25+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122369734@codex",
+      "summary": "HISTORY OF MEDICINE (HISTORY OF MEDICINE AND ANTROPOLOGY)",
+      "start": "2027-05-05T16:30:00+02:00",
+      "end": "2027-05-05T17:15:00+02:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002365\nIntegrated course code: A002259\nIntegrated course: HISTORY OF MEDICINE AND ANTROPOLOGY\nTeacher: REFOLO PIETRO\nSource date: 05/05/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 00:45\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122369734",
+      "source_date": "05/05/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002365",
+        "codiceCorsoIntegrato": "A002259",
+        "idLezione": 121323653,
+        "idCalendarioAula": 122369734,
+        "matchKey": [
+          "A002365",
+          "05/05/2027",
+          "16:30",
+          "17:15"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-17T14:10:25+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122369746@codex",
+      "summary": "MEDICAL ANTHROPOLOGY (HISTORY OF MEDICINE AND ANTROPOLOGY)",
+      "start": "2027-05-12T11:45:00+02:00",
+      "end": "2027-05-12T13:15:00+02:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002366\nIntegrated course code: A002259\nIntegrated course: HISTORY OF MEDICINE AND ANTROPOLOGY\nTeacher: RAIMONDI COSTANZA\nSource date: 12/05/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122369746",
+      "source_date": "12/05/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002366",
+        "codiceCorsoIntegrato": "A002259",
+        "idLezione": 121323654,
+        "idCalendarioAula": 122369746,
+        "matchKey": [
+          "A002366",
+          "12/05/2027",
+          "11:45",
+          "13:15"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-17T14:10:25+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122369750@codex",
+      "summary": "MEDICAL ANTHROPOLOGY (HISTORY OF MEDICINE AND ANTROPOLOGY)",
+      "start": "2027-05-12T15:00:00+02:00",
+      "end": "2027-05-12T16:30:00+02:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002366\nIntegrated course code: A002259\nIntegrated course: HISTORY OF MEDICINE AND ANTROPOLOGY\nTeacher: RAIMONDI COSTANZA\nSource date: 12/05/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122369750",
+      "source_date": "12/05/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002366",
+        "codiceCorsoIntegrato": "A002259",
+        "idLezione": 121323654,
+        "idCalendarioAula": 122369750,
+        "matchKey": [
+          "A002366",
+          "12/05/2027",
+          "15:00",
+          "16:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-17T14:10:25+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122369754@codex",
+      "summary": "MEDICAL ANTHROPOLOGY (HISTORY OF MEDICINE AND ANTROPOLOGY)",
+      "start": "2027-06-09T11:45:00+02:00",
+      "end": "2027-06-09T13:15:00+02:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002366\nIntegrated course code: A002259\nIntegrated course: HISTORY OF MEDICINE AND ANTROPOLOGY\nTeacher: RAIMONDI COSTANZA\nSource date: 09/06/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122369754",
+      "source_date": "09/06/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002366",
+        "codiceCorsoIntegrato": "A002259",
+        "idLezione": 121323654,
+        "idCalendarioAula": 122369754,
+        "matchKey": [
+          "A002366",
+          "09/06/2027",
+          "11:45",
+          "13:15"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-17T14:10:25+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122369758@codex",
+      "summary": "MEDICAL ANTHROPOLOGY (HISTORY OF MEDICINE AND ANTROPOLOGY)",
+      "start": "2027-06-09T15:00:00+02:00",
+      "end": "2027-06-09T17:15:00+02:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002366\nIntegrated course code: A002259\nIntegrated course: HISTORY OF MEDICINE AND ANTROPOLOGY\nTeacher: RAIMONDI COSTANZA\nSource date: 09/06/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122369758",
+      "source_date": "09/06/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002366",
+        "codiceCorsoIntegrato": "A002259",
+        "idLezione": 121323654,
+        "idCalendarioAula": 122369758,
+        "matchKey": [
+          "A002366",
+          "09/06/2027",
+          "15:00",
+          "17:15"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-17T14:10:25+00:00"
     }
   ]
 }

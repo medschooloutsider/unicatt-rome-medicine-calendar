@@ -157,11 +157,31 @@ FEED_SPECS: dict[str, FeedSpec] = {
     ),
 }
 
-for _year, _academic, _kind in ((1, "2024", "lessons"), (3, "2026", "lessons"), (3, "2026", "exams")):
+CURRENT_ROME_LESSON_SOURCE = {
+    # 0H0D is the current Rome LM-41 route for the active first- and
+    # second-year timetable.  0H0E is a separate Bolzano teaching location
+    # returned by the same API and must not be mixed into the Rome station.
+    1: "0H0D",
+    2: "0H0D",
+    3: "0H0B",
+    4: "0H0B",
+    5: "0H0B",
+    6: "0H0B",
+}
+
+for _year in range(1, 7):
+    _id = f"year{_year}-lessons"
+    _course_code = CURRENT_ROME_LESSON_SOURCE[_year]
+    FEED_SPECS[_id] = FeedSpec(_id, "lessons", f"UCSC Rome Medicine Year {_year} Lessons",
+        {"codiceSede": "RM", "annoAccademico": "2026", "codiceFacolta": "75012", "codiceCorsoDiLaurea": _course_code, "annoDiCorso": str(_year)},
+        f"Current Rome LM-41 timetable for academic year 2026-27; source course route {_course_code}. Empty means no dates currently published, not no teaching.",
+        f"/unicatt/rome/medicine/{_id}.ics")
+
+for _year, _academic, _kind in ((3, "2026", "exams"),):
     _id = f"year{_year}-{_kind}"
     FEED_SPECS[_id] = FeedSpec(_id, _kind, f"UCSC Rome Medicine Year {_year} {_kind.title()}",
         {"codiceSede": "RM", "annoAccademico": _academic, "codiceFacolta": "75012", "codiceCorsoDiLaurea": "0H0B", "annoDiCorso": str(_year)},
-        f"2024-2030 cohort; academic year {_academic}-{int(_academic)+1}. " + ("Historical reconstruction; incomplete coverage must not be interpreted as no lessons." if _year == 1 else "Official published timetable; empty means no dates currently published, not no teaching or exams."),
+        f"2024-2030 cohort; academic year {_academic}-{int(_academic)+1}. Official published timetable; empty means no dates currently published, not no lessons or exams.",
         f"/unicatt/rome/medicine/{_id}.ics")
 
 FEED_SPECS["italy-holidays"] = FeedSpec("italy-holidays", "holidays", "Italy Holidays", {},
@@ -1264,7 +1284,7 @@ def status_payload(artifact: FeedArtifact) -> dict[str, Any]:
     payload["seed_fallback"] = artifact.cache_mode == "seed-fallback"
     payload["healthy"] = age_seconds <= HEALTHY_MAX_AGE_SECONDS
     payload["retention_policy"] = RETENTION_POLICY
-    payload["coverage_complete"] = False if artifact.feed_id in {"year1-lessons", "year2-lessons", "tartu-y1-lessons"} else None
+    payload["coverage_complete"] = False if artifact.feed_id == "tartu-y1-lessons" else None
     return payload
 
 

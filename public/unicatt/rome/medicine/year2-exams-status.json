@@ -1,13 +1,13 @@
 {
   "feed_id": "year2-exams",
   "calendar_name": "UCSC Rome Medicine Year 2 Exams",
-  "generated_at_utc": "2026-12-19T12:01:01+00:00",
-  "last_successful_fetch_at_utc": "2026-12-19T12:01:01+00:00",
-  "last_publication_at_utc": "2026-12-19T12:01:01+00:00",
+  "generated_at_utc": "2026-12-19T12:23:45+00:00",
+  "last_successful_fetch_at_utc": "2026-12-19T12:23:45+00:00",
+  "last_publication_at_utc": "2026-12-19T12:23:45+00:00",
   "freshness_lease": {
     "max_age_seconds": 2700,
-    "issued_at_utc": "2026-12-19T12:01:01+00:00",
-    "expires_at_utc": "2026-12-19T12:46:01+00:00"
+    "issued_at_utc": "2026-12-19T12:23:45+00:00",
+    "expires_at_utc": "2026-12-19T13:08:45+00:00"
   },
   "generated_age_seconds": 0,
   "event_count": 100,
@@ -28,7 +28,7 @@
   ],
   "source_snapshot_hash": "6ce888cb8cd79d8416c6bf990f0c71a97d6d1adcaab62b5f0494f99c3ec579bb",
   "last_published_source_snapshot_hash": "6ce888cb8cd79d8416c6bf990f0c71a97d6d1adcaab62b5f0494f99c3ec579bb",
-  "content_hash": "83f384cb903ca677e79b2d193126ad34a77c4cf63db515c41954c4a6c626992b",
+  "content_hash": "6942107190b390fa335c43e74ec74660ead901df6fddf86284e007f599495979",
   "publication_mode": "github-pages-static",
   "dynamic_refresh": "GitHub Actions poller; no Vercel Blob dependency",
   "health": "healthy",
@@ -1876,8 +1876,8 @@
         "idEsame": 120454733,
         "examType": null
       },
-      "sequence": 12,
-      "last_modified_utc": "2026-12-16T10:30:57+00:00"
+      "sequence": 14,
+      "last_modified_utc": "2026-12-16T10:31:55+00:00"
     },
     {
       "uid": "unicatt-exam-occurrence-4dd2e7585c79c62f81fd006c129bae3d662787bc@codex",
@@ -1916,8 +1916,8 @@
         "idEsame": 120454754,
         "examType": null
       },
-      "sequence": 13,
-      "last_modified_utc": "2026-12-17T10:44:41+00:00"
+      "sequence": 15,
+      "last_modified_utc": "2026-12-17T10:40:26+00:00"
     },
     {
       "uid": "unicatt-exam-occurrence-4303ba07d76c23d85620c1ebd180a09dd6a54eda@codex",
@@ -1996,8 +1996,8 @@
         "idEsame": 120454736,
         "examType": "APPELLO D'ESAME"
       },
-      "sequence": 7,
-      "last_modified_utc": "2026-11-12T14:31:18+00:00"
+      "sequence": 9,
+      "last_modified_utc": "2026-12-16T02:36:45+00:00"
     },
     {
       "uid": "unicatt-exam-occurrence-65904f3ac59d9e02fa193f0e17f316dd38a823ce@codex",

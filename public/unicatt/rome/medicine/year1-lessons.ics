@@ -4,12 +4,12 @@ PRODID:-//Codex Automation//UCSC Unicatt Calendar Broadcast//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:UCSC Rome Medicine Year 1 Lessons
-X-WR-CALDESC:2024-2030 cohort\; academic year 2024-2025. Historical recon
- struction\; incomplete coverage must not be interpreted as no lessons. E
- ntries are NOT erased as days pass. Past entries remain in place indefin
- itely for future audit. Corrections and cancellations retain event ident
- ity\; no rolling date cutoff is permitted for this or any future station
- .
+X-WR-CALDESC:Current Rome LM-41 timetable for academic year 2026-27\; sou
+ rce course route 0H0D. Empty means no dates currently published\, not no
+  teaching. Entries are NOT erased as days pass. Past entries remain in p
+ lace indefinitely for future audit. Corrections and cancellations retain
+  event identity\; no rolling date cutoff is permitted for this or any fu
+ ture station.
 X-WR-TIMEZONE:Europe/Rome
 BEGIN:VTIMEZONE
 TZID:Europe/Rome
@@ -29,4 +29,1039 @@ DTSTART:19701025T030000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121955085@codex
+DTSTAMP:20261219T122347Z
+LAST-MODIFIED:20261216T014921Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270107T100000
+DTEND;TZID=Europe/Rome:20270107T121500
+SUMMARY:CHEMISTRY/BIOCHEMISTRY INTRO (BASIC SCIENCES)
+LOCATION:Giovanni XXIII - 5
+DESCRIPTION:Course code: A002273\nIntegrated course code: A001980\nIntegr
+ ated course: BASIC SCIENCES\nTeacher: PANATTA EMANUELE\nSource date: 07/
+ 01/2027\nBuilding: Giovanni XXIII\nRoom: 5\nDuration: 02:15\nSource: htt
+ ps://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nR
+ oom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEntries
+  are NOT erased as days pass. Past entries remain in place indefinitely 
+ for future audit. Corrections and cancellations retain event identity\; 
+ no rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122257954@codex
+DTSTAMP:20261219T122347Z
+LAST-MODIFIED:20261216T014921Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270107T123000
+DTEND;TZID=Europe/Rome:20270107T140000
+SUMMARY:GENERAL MICROBIOLOGY PRACTICALS (LIFE OF CELLS\, TISSUES AND MICR
+ OBES)
+LOCATION:Istituti Biologici - Pasteur
+DESCRIPTION:Course code: A002301\nIntegrated course code: A002193\nIntegr
+ ated course: LIFE OF CELLS\, TISSUES AND MICROBES\nTeacher: PALUCCI IVAN
+ A\nSource date: 07/01/2027\nBuilding: Istituti Biologici\nRoom: Pasteur\
+ nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lez
+ ioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended
+ : no\nExercise: no\n\nEntries are NOT erased as days pass. Past entries 
+ remain in place indefinitely for future audit. Corrections and cancellat
+ ions retain event identity\; no rolling date cutoff is permitted for thi
+ s or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122258015@codex
+DTSTAMP:20261219T122347Z
+LAST-MODIFIED:20261216T014921Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270107T123000
+DTEND;TZID=Europe/Rome:20270107T140000
+SUMMARY:GENERAL MICROBIOLOGY PRACTICALS (LIFE OF CELLS\, TISSUES AND MICR
+ OBES)
+LOCATION:Istituti Biologici - S. Giovanni di Dio
+DESCRIPTION:Course code: A002301\nIntegrated course code: A002193\nIntegr
+ ated course: LIFE OF CELLS\, TISSUES AND MICROBES\nTeacher: DE MAIO FLAV
+ IO\nSource date: 07/01/2027\nBuilding: Istituti Biologici\nRoom: S. Giov
+ anni di Dio\nDuration: 01:30\nSource: https://secure.unicatt.it/didattic
+ aweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: n
+ o\nSuspended: no\nExercise: no\n\nEntries are NOT erased as days pass. P
+ ast entries remain in place indefinitely for future audit. Corrections a
+ nd cancellations retain event identity\; no rolling date cutoff is permi
+ tted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122259949@codex
+DTSTAMP:20261219T122347Z
+LAST-MODIFIED:20261216T014921Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270107T163000
+DTEND;TZID=Europe/Rome:20270107T180000
+SUMMARY:HUMAN EMBRIOLOGY AND BIOETHICS
+LOCATION:Giovanni XXIII - 6
+DESCRIPTION:Course code: AS000003\nTeacher: SACCHINI DARIO\nSource date: 
+ 07/01/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 01:30\nSource: 
+ https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson
+ \nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEntr
+ ies are NOT erased as days pass. Past entries remain in place indefinite
+ ly for future audit. Corrections and cancellations retain event identity
+ \; no rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121955089@codex
+DTSTAMP:20261219T122347Z
+LAST-MODIFIED:20261216T014921Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270108T083000
+DTEND;TZID=Europe/Rome:20270108T100000
+SUMMARY:CHEMISTRY/BIOCHEMISTRY INTRO (BASIC SCIENCES)
+LOCATION:Giovanni XXIII - 5
+DESCRIPTION:Course code: A002273\nIntegrated course code: A001980\nIntegr
+ ated course: BASIC SCIENCES\nTeacher: PANATTA EMANUELE\nSource date: 08/
+ 01/2027\nBuilding: Giovanni XXIII\nRoom: 5\nDuration: 01:30\nSource: htt
+ ps://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nR
+ oom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEntries
+  are NOT erased as days pass. Past entries remain in place indefinitely 
+ for future audit. Corrections and cancellations retain event identity\; 
+ no rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121840812@codex
+DTSTAMP:20261219T122347Z
+LAST-MODIFIED:20261216T014921Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270108T114500
+DTEND;TZID=Europe/Rome:20270108T140000
+SUMMARY:THEOLOGY 1: INTRODUCTION TO CHRISTOLOGY AND SCRIPTURES
+LOCATION:Giovanni XXIII - 5
+DESCRIPTION:Course code: A002562\nTeacher: IODICE FABIO\nSource date: 08/
+ 01/2027\nBuilding: Giovanni XXIII\nRoom: 5\nDuration: 02:15\nSource: htt
+ ps://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nR
+ oom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEntries
+  are NOT erased as days pass. Past entries remain in place indefinitely 
+ for future audit. Corrections and cancellations retain event identity\; 
+ no rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121954749@codex
+DTSTAMP:20261219T122347Z
+LAST-MODIFIED:20261216T014921Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270111T083000
+DTEND;TZID=Europe/Rome:20270111T100000
+SUMMARY:CHEMISTRY/BIOCHEMISTRY (BASIC SCIENCES)
+LOCATION:Giovanni XXIII - 5
+DESCRIPTION:Course code: A002275\nIntegrated course code: A001980\nIntegr
+ ated course: BASIC SCIENCES\nTeacher: IAVARONE FEDERICA\nSource date: 11
+ /01/2027\nBuilding: Giovanni XXIII\nRoom: 5\nDuration: 01:30\nSource: ht
+ tps://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\n
+ Room change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEntrie
+ s are NOT erased as days pass. Past entries remain in place indefinitely
+  for future audit. Corrections and cancellations retain event identity\;
+  no rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121855151@codex
+DTSTAMP:20261219T122347Z
+LAST-MODIFIED:20261216T014921Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270111T100000
+DTEND;TZID=Europe/Rome:20270111T123000
+SUMMARY:ITALIAN LANGUAGE I
+LOCATION:Giovanni XXIII - 5
+DESCRIPTION:Course code: A002221\nTeacher: LEWIS SIMON GRAHAM\nSource dat
+ e: 11/01/2027\nBuilding: Giovanni XXIII\nRoom: 5\nDuration: 02:30\nSourc
+ e: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: les
+ son\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nE
+ ntries are NOT erased as days pass. Past entries remain in place indefin
+ itely for future audit. Corrections and cancellations retain event ident
+ ity\; no rolling date cutoff is permitted for this or any future station
+ .
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121855516@codex
+DTSTAMP:20261219T122347Z
+LAST-MODIFIED:20261216T014921Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270111T100000
+DTEND;TZID=Europe/Rome:20270111T123000
+SUMMARY:ITALIAN LANGUAGE I
+LOCATION:Economia - 12
+DESCRIPTION:Course code: A002221\nTeacher: DADO' NICOLA FRANCESCA MARIE\n
+ Source date: 11/01/2027\nBuilding: Economia\nRoom: 12\nDuration: 02:30\n
+ Source: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind
+ : lesson\nRoom change: yes\nExtra lesson: no\nSuspended: no\nExercise: n
+ o\n\nEntries are NOT erased as days pass. Past entries remain in place i
+ ndefinitely for future audit. Corrections and cancellations retain event
+  identity\; no rolling date cutoff is permitted for this or any future s
+ tation.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121855635@codex
+DTSTAMP:20261219T122347Z
+LAST-MODIFIED:20261216T014921Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270111T100000
+DTEND;TZID=Europe/Rome:20270111T123000
+SUMMARY:ITALIAN LANGUAGE I
+LOCATION:Economia - 106
+DESCRIPTION:Course code: A002221\nTeacher: KORAL MARTA AGNIESZKA\nSource 
+ date: 11/01/2027\nBuilding: Economia\nRoom: 106\nDuration: 02:30\nSource
+ : https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: less
+ on\nRoom change: yes\nExtra lesson: no\nSuspended: no\nExercise: no\n\nE
+ ntries are NOT erased as days pass. Past entries remain in place indefin
+ itely for future audit. Corrections and cancellations retain event ident
+ ity\; no rolling date cutoff is permitted for this or any future station
+ .
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121941684@codex
+DTSTAMP:20261219T122347Z
+LAST-MODIFIED:20261216T014921Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270111T123000
+DTEND;TZID=Europe/Rome:20270111T140000
+SUMMARY:PHYSIOLOGY EXCITABLE CELLS (LIFE OF CELLS\, TISSUES AND MICROBES)
+LOCATION:Giovanni XXIII - 5
+DESCRIPTION:Course code: A002304\nIntegrated course code: A002193\nIntegr
+ ated course: LIFE OF CELLS\, TISSUES AND MICROBES\nTeacher: D'ASCENZO MA
+ RCELLO\nSource date: 11/01/2027\nBuilding: Giovanni XXIII\nRoom: 5\nDura
+ tion: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/
+ \nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\
+ nExercise: no\n\nEntries are NOT erased as days pass. Past entries remai
+ n in place indefinitely for future audit. Corrections and cancellations 
+ retain event identity\; no rolling date cutoff is permitted for this or 
+ any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121954753@codex
+DTSTAMP:20261219T122347Z
+LAST-MODIFIED:20261216T014921Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270112T083000
+DTEND;TZID=Europe/Rome:20270112T100000
+SUMMARY:CHEMISTRY/BIOCHEMISTRY (BASIC SCIENCES)
+LOCATION:Giovanni XXIII - 5
+DESCRIPTION:Course code: A002275\nIntegrated course code: A001980\nIntegr
+ ated course: BASIC SCIENCES\nTeacher: IAVARONE FEDERICA\nSource date: 12
+ /01/2027\nBuilding: Giovanni XXIII\nRoom: 5\nDuration: 01:30\nSource: ht
+ tps://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\n
+ Room change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEntrie
+ s are NOT erased as days pass. Past entries remain in place indefinitely
+  for future audit. Corrections and cancellations retain event identity\;
+  no rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121941632@codex
+DTSTAMP:20261219T122347Z
+LAST-MODIFIED:20261216T014921Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270112T100000
+DTEND;TZID=Europe/Rome:20270112T121500
+SUMMARY:GENERAL MICROBIOLOGY (LIFE OF CELLS\, TISSUES AND MICROBES)
+LOCATION:Giovanni XXIII - 5
+DESCRIPTION:Course code: A002300\nIntegrated course code: A002193\nIntegr
+ ated course: LIFE OF CELLS\, TISSUES AND MICROBES\nTeacher: SANGUINETTI 
+ MAURIZIO\nSource date: 12/01/2027\nBuilding: Giovanni XXIII\nRoom: 5\nDu
+ ration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezion
+ i/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: n
+ o\nExercise: no\n\nEntries are NOT erased as days pass. Past entries rem
+ ain in place indefinitely for future audit. Corrections and cancellation
+ s retain event identity\; no rolling date cutoff is permitted for this o
+ r any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121954757@codex
+DTSTAMP:20261219T122347Z
+LAST-MODIFIED:20261216T014921Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270112T123000
+DTEND;TZID=Europe/Rome:20270112T140000
+SUMMARY:CHEMISTRY/BIOCHEMISTRY (BASIC SCIENCES)
+LOCATION:Giovanni XXIII - Lazzati
+DESCRIPTION:Course code: A002275\nIntegrated course code: A001980\nIntegr
+ ated course: BASIC SCIENCES\nTeacher: IAVARONE FEDERICA\nSource date: 12
+ /01/2027\nBuilding: Giovanni XXIII\nRoom: Lazzati\nDuration: 01:30\nSour
+ ce: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: le
+ sson\nRoom change: yes\nExtra lesson: no\nSuspended: no\nExercise: no\n\
+ nEntries are NOT erased as days pass. Past entries remain in place indef
+ initely for future audit. Corrections and cancellations retain event ide
+ ntity\; no rolling date cutoff is permitted for this or any future stati
+ on.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121941588@codex
+DTSTAMP:20261219T122347Z
+LAST-MODIFIED:20261216T014921Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270113T083000
+DTEND;TZID=Europe/Rome:20270113T100000
+SUMMARY:CELLULAR BIOLOGY 1 (LIFE OF CELLS\, TISSUES AND MICROBES)
+LOCATION:Giovanni XXIII - 1
+DESCRIPTION:Course code: A002298\nIntegrated course code: A002193\nIntegr
+ ated course: LIFE OF CELLS\, TISSUES AND MICROBES\nTeacher: DI PIETRO LO
+ RENA\nSource date: 13/01/2027\nBuilding: Giovanni XXIII\nRoom: 1\nDurati
+ on: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\n
+ Source kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nE
+ xercise: no\n\nEntries are NOT erased as days pass. Past entries remain 
+ in place indefinitely for future audit. Corrections and cancellations re
+ tain event identity\; no rolling date cutoff is permitted for this or an
+ y future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121854890@codex
+DTSTAMP:20261219T122347Z
+LAST-MODIFIED:20261216T014921Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270113T100000
+DTEND;TZID=Europe/Rome:20270113T113000
+SUMMARY:SCIENTIFIC ENGLISH
+LOCATION:Giovanni XXIII - 5
+DESCRIPTION:Course code: A002225\nTeacher: LEWIS SIMON GRAHAM\nSource dat
+ e: 13/01/2027\nBuilding: Giovanni XXIII\nRoom: 5\nDuration: 01:30\nSourc
+ e: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: les
+ son\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nE
+ ntries are NOT erased as days pass. Past entries remain in place indefin
+ itely for future audit. Corrections and cancellations retain event ident
+ ity\; no rolling date cutoff is permitted for this or any future station
+ .
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121855026@codex
+DTSTAMP:20261219T122347Z
+LAST-MODIFIED:20261216T014921Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270113T100000
+DTEND;TZID=Europe/Rome:20270113T113000
+SUMMARY:SCIENTIFIC ENGLISH
+LOCATION:Economia - 105
+DESCRIPTION:Course code: A002225\nTeacher: TAYLOR ANITA\nSource date: 13/
+ 01/2027\nBuilding: Economia\nRoom: 105\nDuration: 01:30\nSource: https:/
+ /secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom 
+ change: yes\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEntries ar
+ e NOT erased as days pass. Past entries remain in place indefinitely for
+  future audit. Corrections and cancellations retain event identity\; no 
+ rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121953407@codex
+DTSTAMP:20261219T122347Z
+LAST-MODIFIED:20261216T014921Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270113T100000
+DTEND;TZID=Europe/Rome:20270113T113000
+SUMMARY:SCIENTIFIC ENGLISH
+LOCATION:Economia - 12
+DESCRIPTION:Course code: A002225\nTeacher: DI GABRIELE GRAZIELLA\nSource 
+ date: 13/01/2027\nBuilding: Economia\nRoom: 12\nDuration: 01:30\nSource:
+  https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesso
+ n\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEnt
+ ries are NOT erased as days pass. Past entries remain in place indefinit
+ ely for future audit. Corrections and cancellations retain event identit
+ y\; no rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121954762@codex
+DTSTAMP:20261219T122347Z
+LAST-MODIFIED:20261216T014921Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270113T114500
+DTEND;TZID=Europe/Rome:20270113T140000
+SUMMARY:CHEMISTRY/BIOCHEMISTRY (BASIC SCIENCES)
+LOCATION:Giovanni XXIII - 5
+DESCRIPTION:Course code: A002275\nIntegrated course code: A001980\nIntegr
+ ated course: BASIC SCIENCES\nTeacher: IAVARONE FEDERICA\nSource date: 13
+ /01/2027\nBuilding: Giovanni XXIII\nRoom: 5\nDuration: 02:15\nSource: ht
+ tps://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\n
+ Room change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEntrie
+ s are NOT erased as days pass. Past entries remain in place indefinitely
+  for future audit. Corrections and cancellations retain event identity\;
+  no rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122369659@codex
+DTSTAMP:20261219T122347Z
+LAST-MODIFIED:20261217T141028Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270113T150000
+DTEND;TZID=Europe/Rome:20270113T163000
+SUMMARY:CHEMISTRY/BIOCHEMISTRY INTRO (BASIC SCIENCES)
+LOCATION:Giovanni XXIII - 5
+DESCRIPTION:Course code: A002273\nIntegrated course code: A001980\nIntegr
+ ated course: BASIC SCIENCES\nTeacher: PANATTA EMANUELE\nSource date: 13/
+ 01/2027\nBuilding: Giovanni XXIII\nRoom: 5\nDuration: 01:30\nSource: htt
+ ps://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nR
+ oom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEntries
+  are NOT erased as days pass. Past entries remain in place indefinitely 
+ for future audit. Corrections and cancellations retain event identity\; 
+ no rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121962007@codex
+DTSTAMP:20261219T122347Z
+LAST-MODIFIED:20261216T014921Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270114T083000
+DTEND;TZID=Europe/Rome:20270114T100000
+SUMMARY:PHYSIOLOGY EXCITABLE CELLS (LIFE OF CELLS\, TISSUES AND MICROBES)
+LOCATION:Giovanni XXIII - 5
+DESCRIPTION:Course code: A002304\nIntegrated course code: A002193\nIntegr
+ ated course: LIFE OF CELLS\, TISSUES AND MICROBES\nTeacher: D'ASCENZO MA
+ RCELLO\nSource date: 14/01/2027\nBuilding: Giovanni XXIII\nRoom: 5\nDura
+ tion: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/
+ \nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\
+ nExercise: no\n\nEntries are NOT erased as days pass. Past entries remai
+ n in place indefinitely for future audit. Corrections and cancellations 
+ retain event identity\; no rolling date cutoff is permitted for this or 
+ any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121954766@codex
+DTSTAMP:20261219T122347Z
+LAST-MODIFIED:20261216T014921Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270114T100000
+DTEND;TZID=Europe/Rome:20270114T121500
+SUMMARY:CHEMISTRY/BIOCHEMISTRY (BASIC SCIENCES)
+LOCATION:Giovanni XXIII - 5
+DESCRIPTION:Course code: A002275\nIntegrated course code: A001980\nIntegr
+ ated course: BASIC SCIENCES\nTeacher: IAVARONE FEDERICA\nSource date: 14
+ /01/2027\nBuilding: Giovanni XXIII\nRoom: 5\nDuration: 02:15\nSource: ht
+ tps://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\n
+ Room change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEntrie
+ s are NOT erased as days pass. Past entries remain in place indefinitely
+  for future audit. Corrections and cancellations retain event identity\;
+  no rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121941620@codex
+DTSTAMP:20261219T122347Z
+LAST-MODIFIED:20261216T014921Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270114T123000
+DTEND;TZID=Europe/Rome:20270114T140000
+SUMMARY:GENERAL MICROBIOLOGY (LIFE OF CELLS\, TISSUES AND MICROBES)
+LOCATION:Giovanni XXIII - 5
+DESCRIPTION:Course code: A002300\nIntegrated course code: A002193\nIntegr
+ ated course: LIFE OF CELLS\, TISSUES AND MICROBES\nTeacher: PALUCCI IVAN
+ A\nSource date: 14/01/2027\nBuilding: Giovanni XXIII\nRoom: 5\nDuration:
+  01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSou
+ rce kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExer
+ cise: no\n\nEntries are NOT erased as days pass. Past entries remain in 
+ place indefinitely for future audit. Corrections and cancellations retai
+ n event identity\; no rolling date cutoff is permitted for this or any f
+ uture station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122364541@codex
+DTSTAMP:20261219T122347Z
+LAST-MODIFIED:20261216T014921Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270114T141500
+DTEND;TZID=Europe/Rome:20270114T163000
+SUMMARY:HUMAN EMBRIOLOGY AND BIOETHICS
+LOCATION:Giovanni XXIII - 5
+DESCRIPTION:Course code: AS000003\nTeacher: TAMAGNONE LUCA\nSource date: 
+ 14/01/2027\nBuilding: Giovanni XXIII\nRoom: 5\nDuration: 02:15\nSource: 
+ https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson
+ \nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEntr
+ ies are NOT erased as days pass. Past entries remain in place indefinite
+ ly for future audit. Corrections and cancellations retain event identity
+ \; no rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121955093@codex
+DTSTAMP:20261219T122347Z
+LAST-MODIFIED:20261216T014921Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270115T083000
+DTEND;TZID=Europe/Rome:20270115T100000
+SUMMARY:CHEMISTRY/BIOCHEMISTRY INTRO (BASIC SCIENCES)
+LOCATION:Giovanni XXIII - 5
+DESCRIPTION:Course code: A002273\nIntegrated course code: A001980\nIntegr
+ ated course: BASIC SCIENCES\nTeacher: PANATTA EMANUELE\nSource date: 15/
+ 01/2027\nBuilding: Giovanni XXIII\nRoom: 5\nDuration: 01:30\nSource: htt
+ ps://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nR
+ oom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEntries
+  are NOT erased as days pass. Past entries remain in place indefinitely 
+ for future audit. Corrections and cancellations retain event identity\; 
+ no rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121941688@codex
+DTSTAMP:20261219T122347Z
+LAST-MODIFIED:20261216T014921Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270115T100000
+DTEND;TZID=Europe/Rome:20270115T130000
+SUMMARY:PHYSIOLOGY EXCITABLE CELLS (LIFE OF CELLS\, TISSUES AND MICROBES)
+LOCATION:Giovanni XXIII - 5
+DESCRIPTION:Course code: A002304\nIntegrated course code: A002193\nIntegr
+ ated course: LIFE OF CELLS\, TISSUES AND MICROBES\nTeacher: D'ASCENZO MA
+ RCELLO\nSource date: 15/01/2027\nBuilding: Giovanni XXIII\nRoom: 5\nDura
+ tion: 03:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/
+ \nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\
+ nExercise: no\n\nEntries are NOT erased as days pass. Past entries remai
+ n in place indefinitely for future audit. Corrections and cancellations 
+ retain event identity\; no rolling date cutoff is permitted for this or 
+ any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122047344@codex
+DTSTAMP:20261219T122347Z
+LAST-MODIFIED:20261216T014921Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270115T131500
+DTEND;TZID=Europe/Rome:20270115T140000
+SUMMARY:GENERAL MICROBIOLOGY (LIFE OF CELLS\, TISSUES AND MICROBES)
+LOCATION:Giovanni XXIII - 5
+DESCRIPTION:Course code: A002300\nIntegrated course code: A002193\nIntegr
+ ated course: LIFE OF CELLS\, TISSUES AND MICROBES\nTeacher: PALUCCI IVAN
+ A\nSource date: 15/01/2027\nBuilding: Giovanni XXIII\nRoom: 5\nDuration:
+  00:45\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSou
+ rce kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExer
+ cise: no\n\nEntries are NOT erased as days pass. Past entries remain in 
+ place indefinitely for future audit. Corrections and cancellations retai
+ n event identity\; no rolling date cutoff is permitted for this or any f
+ uture station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121954773@codex
+DTSTAMP:20261219T122347Z
+LAST-MODIFIED:20261216T014921Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270118T083000
+DTEND;TZID=Europe/Rome:20270118T100000
+SUMMARY:CHEMISTRY/BIOCHEMISTRY (BASIC SCIENCES)
+LOCATION:Giovanni XXIII - 5
+DESCRIPTION:Course code: A002275\nIntegrated course code: A001980\nIntegr
+ ated course: BASIC SCIENCES\nTeacher: IAVARONE FEDERICA\nSource date: 18
+ /01/2027\nBuilding: Giovanni XXIII\nRoom: 5\nDuration: 01:30\nSource: ht
+ tps://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\n
+ Room change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEntrie
+ s are NOT erased as days pass. Past entries remain in place indefinitely
+  for future audit. Corrections and cancellations retain event identity\;
+  no rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121855155@codex
+DTSTAMP:20261219T122347Z
+LAST-MODIFIED:20261216T014921Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270118T100000
+DTEND;TZID=Europe/Rome:20270118T123000
+SUMMARY:ITALIAN LANGUAGE I
+LOCATION:Giovanni XXIII - 5
+DESCRIPTION:Course code: A002221\nTeacher: LEWIS SIMON GRAHAM\nSource dat
+ e: 18/01/2027\nBuilding: Giovanni XXIII\nRoom: 5\nDuration: 02:30\nSourc
+ e: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: les
+ son\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nE
+ ntries are NOT erased as days pass. Past entries remain in place indefin
+ itely for future audit. Corrections and cancellations retain event ident
+ ity\; no rolling date cutoff is permitted for this or any future station
+ .
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121855520@codex
+DTSTAMP:20261219T122347Z
+LAST-MODIFIED:20261216T014921Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270118T100000
+DTEND;TZID=Europe/Rome:20270118T123000
+SUMMARY:ITALIAN LANGUAGE I
+LOCATION:Giovanni XXIII - 5
+DESCRIPTION:Course code: A002221\nTeacher: DADO' NICOLA FRANCESCA MARIE\n
+ Source date: 18/01/2027\nBuilding: Giovanni XXIII\nRoom: 5\nDuration: 02
+ :30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource
+  kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercis
+ e: no\n\nEntries are NOT erased as days pass. Past entries remain in pla
+ ce indefinitely for future audit. Corrections and cancellations retain e
+ vent identity\; no rolling date cutoff is permitted for this or any futu
+ re station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121855639@codex
+DTSTAMP:20261219T122347Z
+LAST-MODIFIED:20261216T014921Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270118T100000
+DTEND;TZID=Europe/Rome:20270118T123000
+SUMMARY:ITALIAN LANGUAGE I
+LOCATION:Giovanni XXIII - 5
+DESCRIPTION:Course code: A002221\nTeacher: KORAL MARTA AGNIESZKA\nSource 
+ date: 18/01/2027\nBuilding: Giovanni XXIII\nRoom: 5\nDuration: 02:30\nSo
+ urce: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: 
+ lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n
+ \nEntries are NOT erased as days pass. Past entries remain in place inde
+ finitely for future audit. Corrections and cancellations retain event id
+ entity\; no rolling date cutoff is permitted for this or any future stat
+ ion.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121941584@codex
+DTSTAMP:20261219T122347Z
+LAST-MODIFIED:20261216T014921Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270118T123000
+DTEND;TZID=Europe/Rome:20270118T140000
+SUMMARY:CELLULAR BIOLOGY 1 (LIFE OF CELLS\, TISSUES AND MICROBES)
+LOCATION:Giovanni XXIII - Laboratorio informatica
+DESCRIPTION:Course code: A002298\nIntegrated course code: A002193\nIntegr
+ ated course: LIFE OF CELLS\, TISSUES AND MICROBES\nTeacher: DI PIETRO LO
+ RENA\nSource date: 18/01/2027\nBuilding: Giovanni XXIII\nRoom: Laborator
+ io informatica\nDuration: 01:30\nSource: https://secure.unicatt.it/didat
+ ticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson
+ : no\nSuspended: no\nExercise: no\n\nEntries are NOT erased as days pass
+ . Past entries remain in place indefinitely for future audit. Correction
+ s and cancellations retain event identity\; no rolling date cutoff is pe
+ rmitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122364542@codex
+DTSTAMP:20261219T122347Z
+LAST-MODIFIED:20261216T014921Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270118T150000
+DTEND;TZID=Europe/Rome:20270118T171500
+SUMMARY:HUMAN EMBRIOLOGY AND BIOETHICS
+LOCATION:Giovanni XXIII - 2
+DESCRIPTION:Course code: AS000003\nTeacher: SACCHINI DARIO\nSource date: 
+ 18/01/2027\nBuilding: Giovanni XXIII\nRoom: 2\nDuration: 02:15\nSource: 
+ https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson
+ \nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEntr
+ ies are NOT erased as days pass. Past entries remain in place indefinite
+ ly for future audit. Corrections and cancellations retain event identity
+ \; no rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121954777@codex
+DTSTAMP:20261219T122347Z
+LAST-MODIFIED:20261216T014921Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270119T083000
+DTEND;TZID=Europe/Rome:20270119T100000
+SUMMARY:CHEMISTRY/BIOCHEMISTRY (BASIC SCIENCES)
+LOCATION:Giovanni XXIII - 5
+DESCRIPTION:Course code: A002275\nIntegrated course code: A001980\nIntegr
+ ated course: BASIC SCIENCES\nTeacher: IAVARONE FEDERICA\nSource date: 19
+ /01/2027\nBuilding: Giovanni XXIII\nRoom: 5\nDuration: 01:30\nSource: ht
+ tps://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\n
+ Room change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEntrie
+ s are NOT erased as days pass. Past entries remain in place indefinitely
+  for future audit. Corrections and cancellations retain event identity\;
+  no rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121941692@codex
+DTSTAMP:20261219T122347Z
+LAST-MODIFIED:20261216T014921Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270119T100000
+DTEND;TZID=Europe/Rome:20270119T121500
+SUMMARY:PHYSIOLOGY EXCITABLE CELLS (LIFE OF CELLS\, TISSUES AND MICROBES)
+LOCATION:Giovanni XXIII - 5
+DESCRIPTION:Course code: A002304\nIntegrated course code: A002193\nIntegr
+ ated course: LIFE OF CELLS\, TISSUES AND MICROBES\nTeacher: D'ASCENZO MA
+ RCELLO\nSource date: 19/01/2027\nBuilding: Giovanni XXIII\nRoom: 5\nDura
+ tion: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/
+ \nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\
+ nExercise: no\n\nEntries are NOT erased as days pass. Past entries remai
+ n in place indefinitely for future audit. Corrections and cancellations 
+ retain event identity\; no rolling date cutoff is permitted for this or 
+ any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121955097@codex
+DTSTAMP:20261219T122347Z
+LAST-MODIFIED:20261216T014921Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270119T123000
+DTEND;TZID=Europe/Rome:20270119T140000
+SUMMARY:CHEMISTRY/BIOCHEMISTRY INTRO (BASIC SCIENCES)
+LOCATION:Giovanni XXIII - 5
+DESCRIPTION:Course code: A002273\nIntegrated course code: A001980\nIntegr
+ ated course: BASIC SCIENCES\nTeacher: PANATTA EMANUELE\nSource date: 19/
+ 01/2027\nBuilding: Giovanni XXIII\nRoom: 5\nDuration: 01:30\nSource: htt
+ ps://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nR
+ oom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEntries
+  are NOT erased as days pass. Past entries remain in place indefinitely 
+ for future audit. Corrections and cancellations retain event identity\; 
+ no rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121941696@codex
+DTSTAMP:20261219T122347Z
+LAST-MODIFIED:20261216T014921Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270120T083000
+DTEND;TZID=Europe/Rome:20270120T100000
+SUMMARY:PHYSIOLOGY EXCITABLE CELLS (LIFE OF CELLS\, TISSUES AND MICROBES)
+LOCATION:Giovanni XXIII - 5
+DESCRIPTION:Course code: A002304\nIntegrated course code: A002193\nIntegr
+ ated course: LIFE OF CELLS\, TISSUES AND MICROBES\nTeacher: D'ASCENZO MA
+ RCELLO\nSource date: 20/01/2027\nBuilding: Giovanni XXIII\nRoom: 5\nDura
+ tion: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/
+ \nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\
+ nExercise: no\n\nEntries are NOT erased as days pass. Past entries remai
+ n in place indefinitely for future audit. Corrections and cancellations 
+ retain event identity\; no rolling date cutoff is permitted for this or 
+ any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121854894@codex
+DTSTAMP:20261219T122347Z
+LAST-MODIFIED:20261216T014921Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270120T100000
+DTEND;TZID=Europe/Rome:20270120T113000
+SUMMARY:SCIENTIFIC ENGLISH
+LOCATION:Giovanni XXIII - 5
+DESCRIPTION:Course code: A002225\nTeacher: LEWIS SIMON GRAHAM\nSource dat
+ e: 20/01/2027\nBuilding: Giovanni XXIII\nRoom: 5\nDuration: 01:30\nSourc
+ e: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: les
+ son\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nE
+ ntries are NOT erased as days pass. Past entries remain in place indefin
+ itely for future audit. Corrections and cancellations retain event ident
+ ity\; no rolling date cutoff is permitted for this or any future station
+ .
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121855038@codex
+DTSTAMP:20261219T122347Z
+LAST-MODIFIED:20261216T014921Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270120T100000
+DTEND;TZID=Europe/Rome:20270120T113000
+SUMMARY:SCIENTIFIC ENGLISH
+LOCATION:Giovanni XXIII - 5
+DESCRIPTION:Course code: A002225\nTeacher: TAYLOR ANITA\nSource date: 20/
+ 01/2027\nBuilding: Giovanni XXIII\nRoom: 5\nDuration: 01:30\nSource: htt
+ ps://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nR
+ oom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEntries
+  are NOT erased as days pass. Past entries remain in place indefinitely 
+ for future audit. Corrections and cancellations retain event identity\; 
+ no rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121953411@codex
+DTSTAMP:20261219T122347Z
+LAST-MODIFIED:20261216T014921Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270120T100000
+DTEND;TZID=Europe/Rome:20270120T113000
+SUMMARY:SCIENTIFIC ENGLISH
+LOCATION:Economia - 12
+DESCRIPTION:Course code: A002225\nTeacher: DI GABRIELE GRAZIELLA\nSource 
+ date: 20/01/2027\nBuilding: Economia\nRoom: 12\nDuration: 01:30\nSource:
+  https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesso
+ n\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEnt
+ ries are NOT erased as days pass. Past entries remain in place indefinit
+ ely for future audit. Corrections and cancellations retain event identit
+ y\; no rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121954795@codex
+DTSTAMP:20261219T122347Z
+LAST-MODIFIED:20261216T014921Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270120T114500
+DTEND;TZID=Europe/Rome:20270120T140000
+SUMMARY:CHEMISTRY/BIOCHEMISTRY (BASIC SCIENCES)
+LOCATION:Giovanni XXIII - 5
+DESCRIPTION:Course code: A002275\nIntegrated course code: A001980\nIntegr
+ ated course: BASIC SCIENCES\nTeacher: IAVARONE FEDERICA\nSource date: 20
+ /01/2027\nBuilding: Giovanni XXIII\nRoom: 5\nDuration: 02:15\nSource: ht
+ tps://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\n
+ Room change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEntrie
+ s are NOT erased as days pass. Past entries remain in place indefinitely
+  for future audit. Corrections and cancellations retain event identity\;
+  no rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121964302@codex
+DTSTAMP:20261219T122347Z
+LAST-MODIFIED:20261216T014921Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270120T150000
+DTEND;TZID=Europe/Rome:20270120T171500
+SUMMARY:CELLULAR BIOLOGY PRACTICALS (LIFE OF CELLS\, TISSUES AND MICROBES
+ )
+LOCATION:Istituti Biologici - Laboratorio didattico L3
+DESCRIPTION:Course code: A002299\nIntegrated course code: A002193\nIntegr
+ ated course: LIFE OF CELLS\, TISSUES AND MICROBES\nTeacher: TIBERIO FEDE
+ RICA\nSource date: 20/01/2027\nBuilding: Istituti Biologici\nRoom: Labor
+ atorio didattico L3\nDuration: 02:15\nSource: https://secure.unicatt.it/
+ didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra l
+ esson: no\nSuspended: no\nExercise: no\n\nEntries are NOT erased as days
+  pass. Past entries remain in place indefinitely for future audit. Corre
+ ctions and cancellations retain event identity\; no rolling date cutoff 
+ is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121964306@codex
+DTSTAMP:20261219T122347Z
+LAST-MODIFIED:20261216T014921Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270120T150000
+DTEND;TZID=Europe/Rome:20270120T171500
+SUMMARY:CELLULAR BIOLOGY PRACTICALS (LIFE OF CELLS\, TISSUES AND MICROBES
+ )
+LOCATION:Istituti Biologici - Laboratorio didattico L2
+DESCRIPTION:Course code: A002299\nIntegrated course code: A002193\nIntegr
+ ated course: LIFE OF CELLS\, TISSUES AND MICROBES\nTeacher: DI PIETRO LO
+ RENA\nSource date: 20/01/2027\nBuilding: Istituti Biologici\nRoom: Labor
+ atorio didattico L2\nDuration: 02:15\nSource: https://secure.unicatt.it/
+ didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra l
+ esson: no\nSuspended: no\nExercise: no\n\nEntries are NOT erased as days
+  pass. Past entries remain in place indefinitely for future audit. Corre
+ ctions and cancellations retain event identity\; no rolling date cutoff 
+ is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121954790@codex
+DTSTAMP:20261219T122347Z
+LAST-MODIFIED:20261216T014921Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270121T100000
+DTEND;TZID=Europe/Rome:20270121T121500
+SUMMARY:CHEMISTRY/BIOCHEMISTRY (BASIC SCIENCES)
+LOCATION:Giovanni XXIII - 5
+DESCRIPTION:Course code: A002275\nIntegrated course code: A001980\nIntegr
+ ated course: BASIC SCIENCES\nTeacher: IAVARONE FEDERICA\nSource date: 21
+ /01/2027\nBuilding: Giovanni XXIII\nRoom: 5\nDuration: 02:15\nSource: ht
+ tps://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\n
+ Room change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEntrie
+ s are NOT erased as days pass. Past entries remain in place indefinitely
+  for future audit. Corrections and cancellations retain event identity\;
+  no rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121941804@codex
+DTSTAMP:20261219T122347Z
+LAST-MODIFIED:20261216T014921Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270121T123000
+DTEND;TZID=Europe/Rome:20270121T140000
+SUMMARY:GENERAL MICROBIOLOGY PRACTICALS (LIFE OF CELLS\, TISSUES AND MICR
+ OBES)
+LOCATION:Istituti Biologici - Pasteur
+DESCRIPTION:Course code: A002301\nIntegrated course code: A002193\nIntegr
+ ated course: LIFE OF CELLS\, TISSUES AND MICROBES\nTeacher: PALUCCI IVAN
+ A\nSource date: 21/01/2027\nBuilding: Istituti Biologici\nRoom: Pasteur\
+ nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lez
+ ioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended
+ : no\nExercise: no\n\nEntries are NOT erased as days pass. Past entries 
+ remain in place indefinitely for future audit. Corrections and cancellat
+ ions retain event identity\; no rolling date cutoff is permitted for thi
+ s or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121941816@codex
+DTSTAMP:20261219T122347Z
+LAST-MODIFIED:20261216T014921Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270121T123000
+DTEND;TZID=Europe/Rome:20270121T140000
+SUMMARY:GENERAL MICROBIOLOGY PRACTICALS (LIFE OF CELLS\, TISSUES AND MICR
+ OBES)
+LOCATION:Istituti Biologici - S. Giovanni di Dio
+DESCRIPTION:Course code: A002301\nIntegrated course code: A002193\nIntegr
+ ated course: LIFE OF CELLS\, TISSUES AND MICROBES\nTeacher: DE MAIO FLAV
+ IO\nSource date: 21/01/2027\nBuilding: Istituti Biologici\nRoom: S. Giov
+ anni di Dio\nDuration: 01:30\nSource: https://secure.unicatt.it/didattic
+ aweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: n
+ o\nSuspended: no\nExercise: no\n\nEntries are NOT erased as days pass. P
+ ast entries remain in place indefinitely for future audit. Corrections a
+ nd cancellations retain event identity\; no rolling date cutoff is permi
+ tted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122259963@codex
+DTSTAMP:20261219T122347Z
+LAST-MODIFIED:20261216T014921Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270121T141500
+DTEND;TZID=Europe/Rome:20270121T163000
+SUMMARY:HUMAN EMBRIOLOGY AND BIOETHICS
+LOCATION:Giovanni XXIII - 6
+DESCRIPTION:Course code: AS000003\nTeacher: SACCHINI DARIO\nSource date: 
+ 21/01/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 02:15\nSource: 
+ https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson
+ \nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEntr
+ ies are NOT erased as days pass. Past entries remain in place indefinite
+ ly for future audit. Corrections and cancellations retain event identity
+ \; no rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122364551@codex
+DTSTAMP:20261219T122347Z
+LAST-MODIFIED:20261216T014921Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270121T141500
+DTEND;TZID=Europe/Rome:20270121T163000
+SUMMARY:HUMAN EMBRIOLOGY AND BIOETHICS
+LOCATION:Giovanni XXIII - 2
+DESCRIPTION:Course code: AS000003\nTeacher: ZOLLINO MARCELLA\nSource date
+ : 21/01/2027\nBuilding: Giovanni XXIII\nRoom: 2\nDuration: 02:15\nSource
+ : https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: less
+ on\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEn
+ tries are NOT erased as days pass. Past entries remain in place indefini
+ tely for future audit. Corrections and cancellations retain event identi
+ ty\; no rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121954781@codex
+DTSTAMP:20261219T122347Z
+LAST-MODIFIED:20261216T014921Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270122T083000
+DTEND;TZID=Europe/Rome:20270122T100000
+SUMMARY:CHEMISTRY/BIOCHEMISTRY (BASIC SCIENCES)
+LOCATION:Giovanni XXIII - 5
+DESCRIPTION:Course code: A002275\nIntegrated course code: A001980\nIntegr
+ ated course: BASIC SCIENCES\nTeacher: IAVARONE FEDERICA\nSource date: 22
+ /01/2027\nBuilding: Giovanni XXIII\nRoom: 5\nDuration: 01:30\nSource: ht
+ tps://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\n
+ Room change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEntrie
+ s are NOT erased as days pass. Past entries remain in place indefinitely
+  for future audit. Corrections and cancellations retain event identity\;
+  no rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-121941580@codex
+DTSTAMP:20261219T122347Z
+LAST-MODIFIED:20261216T014921Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270122T100000
+DTEND;TZID=Europe/Rome:20270122T113000
+SUMMARY:CELLULAR BIOLOGY 1 (LIFE OF CELLS\, TISSUES AND MICROBES)
+LOCATION:Giovanni XXIII - 2
+DESCRIPTION:Course code: A002298\nIntegrated course code: A002193\nIntegr
+ ated course: LIFE OF CELLS\, TISSUES AND MICROBES\nTeacher: DI PIETRO LO
+ RENA\nSource date: 22/01/2027\nBuilding: Giovanni XXIII\nRoom: 2\nDurati
+ on: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\n
+ Source kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nE
+ xercise: no\n\nEntries are NOT erased as days pass. Past entries remain 
+ in place indefinitely for future audit. Corrections and cancellations re
+ tain event identity\; no rolling date cutoff is permitted for this or an
+ y future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122218881@codex
+DTSTAMP:20261219T122347Z
+LAST-MODIFIED:20261216T014921Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270122T113000
+DTEND;TZID=Europe/Rome:20270122T130000
+SUMMARY:GENERAL MICROBIOLOGY (LIFE OF CELLS\, TISSUES AND MICROBES)
+LOCATION:Giovanni XXIII - 5
+DESCRIPTION:Course code: A002300\nIntegrated course code: A002193\nIntegr
+ ated course: LIFE OF CELLS\, TISSUES AND MICROBES\nTeacher: SANGUINETTI 
+ MAURIZIO\nSource date: 22/01/2027\nBuilding: Giovanni XXIII\nRoom: 5\nDu
+ ration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezion
+ i/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: n
+ o\nExercise: no\n\nEntries are NOT erased as days pass. Past entries rem
+ ain in place indefinitely for future audit. Corrections and cancellation
+ s retain event identity\; no rolling date cutoff is permitted for this o
+ r any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
 END:VCALENDAR

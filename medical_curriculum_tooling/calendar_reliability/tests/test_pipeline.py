@@ -347,6 +347,52 @@ class CalendarPipelineTests(unittest.TestCase):
         self.assertNotEqual(status["events"][0]["metadata"]["replaced_source_uid"], status["events"][0]["uid"])
         self.assertEqual(status["events"][0]["status"], None)
 
+    def test_source_uid_replacement_converges_without_repeat_alerts(self):
+      with tempfile.TemporaryDirectory() as directory:
+        root = Path(directory)
+        original = lesson("old", "03/11/2026")
+        replacement = copy.deepcopy(original)
+        replacement["idCalendarioAula"] = "new"
+        replacement["idLezione"] = "lesson-new"
+        paths, first = run(root, [original])
+        self.assertTrue(first["ok"])
+        results = []
+        for step in (15, 30, 45):
+          results.append(pipeline.run_feed(
+              "year3-lessons", paths, now=NOW + timedelta(minutes=step),
+              fetcher=fetcher_for([replacement]), enable_alerts=False,
+          ))
+        self.assertEqual({item["type"] for item in results[0]["alerts"]}, {"event_updated"})
+        self.assertEqual(results[1]["alerts"], [])
+        self.assertEqual(results[2]["alerts"], [])
+
+    def test_room_change_under_churned_uid_is_update_not_cancellation(self):
+      with tempfile.TemporaryDirectory() as directory:
+        root = Path(directory)
+        original = lesson("old", "03/11/2026")
+        replacement = copy.deepcopy(original)
+        replacement["idCalendarioAula"] = "new"
+        replacement["idLezione"] = "lesson-new"
+        replacement["descrizioneAula"] = "Lazzati B"
+        paths, first = run(root, [original])
+        self.assertTrue(first["ok"])
+        second = pipeline.run_feed(
+            "year3-lessons", paths, now=NOW + timedelta(minutes=15),
+            fetcher=fetcher_for([replacement]), enable_alerts=False,
+        )
+        self.assertTrue(second["ok"])
+        self.assertEqual({item["type"] for item in second["alerts"]}, {"event_updated"})
+        status_path = pipeline.feed_public_paths(paths, "year3-lessons")[1]
+        status = json.loads(status_path.read_text(encoding="utf-8"))
+        self.assertEqual(len(status["events"]), 1)
+        self.assertEqual(status["events"][0]["location"], "Giovanni XXIII - Lazzati B")
+        self.assertEqual(status["events"][0]["status"], None)
+        third = pipeline.run_feed(
+            "year3-lessons", paths, now=NOW + timedelta(minutes=30),
+            fetcher=fetcher_for([replacement]), enable_alerts=False,
+        )
+        self.assertEqual(third["alerts"], [])
+
     def test_explicit_suspension_cancels_immediately(self):
       with tempfile.TemporaryDirectory() as directory:
         paths, result = run(Path(directory), [lesson("cancel", "01/11/2026", suspended=True), lesson("keep", "02/11/2026")])

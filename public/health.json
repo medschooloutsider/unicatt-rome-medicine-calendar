@@ -1,17 +1,17 @@
 {
   "ok": true,
-  "observed_at_utc": "2026-12-19T12:01:14+00:00",
+  "observed_at_utc": "2026-12-19T12:23:56+00:00",
   "freshness_lease": {
     "max_age_seconds": 2700,
-    "expires_at_utc": "2026-12-19T12:45:49+00:00",
-    "feed_count": 8
+    "expires_at_utc": "2026-12-19T13:08:43+00:00",
+    "feed_count": 11
   },
   "results": [
     {
       "feed_id": "year2-lessons",
       "ok": true,
       "health": "healthy",
-      "event_count": 264,
+      "event_count": 322,
       "alerts": []
     },
     {
@@ -32,7 +32,7 @@
       "feed_id": "year1-lessons",
       "ok": true,
       "health": "healthy",
-      "event_count": 0,
+      "event_count": 51,
       "alerts": []
     },
     {
@@ -40,132 +40,35 @@
       "ok": true,
       "health": "healthy",
       "event_count": 144,
-      "alerts": [
-        {
-          "type": "event_updated",
-          "uid": "unicatt-lesson-occurrence-122360143@codex",
-          "summary": "HUMAN EMBRIOLOGY AND BIOETHICS",
-          "event": {
-            "uid": "unicatt-lesson-occurrence-122360143@codex",
-            "summary": "HUMAN EMBRIOLOGY AND BIOETHICS",
-            "start": "2027-01-18T15:00:00+01:00",
-            "end": "2027-01-18T17:15:00+01:00",
-            "location": "Giovanni XXIII - 2",
-            "description": "Course code: AS000005\nTeacher: SACCHINI DARIO\nSource date: 18/01/2027\nBuilding: Giovanni XXIII\nRoom: 2\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
-            "status": null,
-            "source_kind": "lesson",
-            "source_record_id": "122364542",
-            "source_date": "18/01/2027",
-            "metadata": {
-              "codiceInsegnamento": "AS000005",
-              "codiceCorsoIntegrato": null,
-              "idLezione": 121941055,
-              "idCalendarioAula": 122364542,
-              "matchKey": [
-                "AS000005",
-                "18/01/2027",
-                "15:00",
-                "17:15"
-              ],
-              "flags": {
-                "room_change": false,
-                "extra_lesson": false,
-                "suspension": false
-              },
-              "replaced_source_uid": "unicatt-lesson-occurrence-122364542@codex"
-            },
-            "sequence": 1,
-            "last_modified_utc": "2026-12-15T17:41:21+00:00"
-          },
-          "previous_event": {
-            "uid": "unicatt-lesson-occurrence-122360143@codex",
-            "summary": "HUMAN EMBRIOLOGY AND BIOETHICS",
-            "start": "2027-01-18T15:00:00+01:00",
-            "end": "2027-01-18T17:15:00+01:00",
-            "location": "Giovanni XXIII - 2",
-            "description": "Course code: AS000005\nTeacher: SACCHINI DARIO\nSource date: 18/01/2027\nBuilding: Giovanni XXIII\nRoom: 2\nDuration: 02:15\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
-            "status": null,
-            "source_kind": "lesson",
-            "source_record_id": "122364542",
-            "source_date": "18/01/2027",
-            "metadata": {
-              "codiceInsegnamento": "AS000005",
-              "codiceCorsoIntegrato": null,
-              "idLezione": 121941055,
-              "idCalendarioAula": 122364542,
-              "matchKey": [
-                "AS000005",
-                "18/01/2027",
-                "15:00",
-                "17:15"
-              ],
-              "flags": {
-                "room_change": false,
-                "extra_lesson": false,
-                "suspension": false
-              },
-              "replaced_source_uid": "unicatt-lesson-occurrence-122364542@codex"
-            },
-            "sequence": 1,
-            "last_modified_utc": "2026-12-15T17:41:21+00:00"
-          }
-        }
-      ]
+      "alerts": []
+    },
+    {
+      "feed_id": "year4-lessons",
+      "ok": true,
+      "health": "healthy",
+      "event_count": 8,
+      "alerts": []
+    },
+    {
+      "feed_id": "year5-lessons",
+      "ok": true,
+      "health": "healthy",
+      "event_count": 63,
+      "alerts": []
+    },
+    {
+      "feed_id": "year6-lessons",
+      "ok": true,
+      "health": "healthy",
+      "event_count": 44,
+      "alerts": []
     },
     {
       "feed_id": "year3-exams",
       "ok": true,
       "health": "healthy",
       "event_count": 8,
-      "alerts": [
-        {
-          "type": "event_updated",
-          "uid": "unicatt-exam-occurrence-cf4c044801ac6b80a8425c5c0adc4ca98a2e23c7@codex",
-          "summary": "THEOLOGY 3: INTRODUCTION TO ETHICS AND CHRISTIAN ETHICS - APPELLO D'ESAME",
-          "event": {
-            "uid": "unicatt-exam-occurrence-cf4c044801ac6b80a8425c5c0adc4ca98a2e23c7@codex",
-            "summary": "THEOLOGY 3: INTRODUCTION TO ETHICS AND CHRISTIAN ETHICS - APPELLO D'ESAME",
-            "start": "2027-02-05T09:00:00+01:00",
-            "end": "2027-02-05T12:00:00+01:00",
-            "location": "Giovanni XXIII - 5",
-            "description": "Course code: MR000044\nTeacher: CHOI HA NA\nExam type: APPELLO D'ESAME\nSource date: 05/02/2027\nBuilding: Giovanni XXIII\nRoom: 5\nDuration: 03:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
-            "status": null,
-            "source_kind": "exam",
-            "source_record_id": "122321945",
-            "source_date": "05/02/2027",
-            "metadata": {
-              "codiceInsegnamento": "MR000044",
-              "codiceCorsoIntegrato": null,
-              "idEsame": 121812663,
-              "examType": "APPELLO D'ESAME",
-              "replaced_source_uid": "unicatt-exam-occurrence-9bf97334a9f865395aed3ecc1e79ee133ad4301c@codex"
-            },
-            "sequence": 3,
-            "last_modified_utc": "2026-12-09T16:39:17+00:00"
-          },
-          "previous_event": {
-            "uid": "unicatt-exam-occurrence-cf4c044801ac6b80a8425c5c0adc4ca98a2e23c7@codex",
-            "summary": "THEOLOGY 3: INTRODUCTION TO ETHICS AND CHRISTIAN ETHICS - APPELLO D'ESAME",
-            "start": "2027-02-05T09:00:00+01:00",
-            "end": "2027-02-05T12:00:00+01:00",
-            "location": "Giovanni XXIII - 5",
-            "description": "Course code: MR000044\nTeacher: CHOI HA NA\nExam type: APPELLO D'ESAME\nSource date: 05/02/2027\nBuilding: Giovanni XXIII\nRoom: 5\nDuration: 03:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
-            "status": null,
-            "source_kind": "exam",
-            "source_record_id": "122321945",
-            "source_date": "05/02/2027",
-            "metadata": {
-              "codiceInsegnamento": "MR000044",
-              "codiceCorsoIntegrato": null,
-              "idEsame": 121812663,
-              "examType": "APPELLO D'ESAME",
-              "replaced_source_uid": "unicatt-exam-occurrence-9bf97334a9f865395aed3ecc1e79ee133ad4301c@codex"
-            },
-            "sequence": 3,
-            "last_modified_utc": "2026-12-09T16:39:17+00:00"
-          }
-        }
-      ]
+      "alerts": []
     },
     {
       "feed_id": "italy-holidays",
