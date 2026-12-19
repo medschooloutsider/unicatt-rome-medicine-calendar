@@ -21,7 +21,6 @@ import hashlib
 import json
 import os
 import platform
-import shutil
 import subprocess
 import sys
 import tempfile
@@ -1070,23 +1069,15 @@ def clear_incident_alerts(paths: PipelinePaths) -> list[str]:
 
 
 def _retire_alert_receipt(path: Path) -> None:
-    """Move an expired receipt to Trash on macOS; unlink elsewhere (CI).
+    """Unlink an expired receipt; never accumulate in Trash.
 
-    On GitHub runners the deletion is committed, so history remains the
-    recovery path. On the Mac backstop the file lands in Trash, never a
-    hard delete on first pass.
+    User policy for this pipeline: the alerts directory stays clean by
+    construction (hard cap in prune_alert_receipts) with no periodic
+    Trash folders. These are regenerable per-cycle receipt logs, not
+    retained evidence; on GitHub the committed deletion also keeps git
+    history as the recovery path.
     """
-    if platform.system() == "Darwin":
-        trash_dir = Path.home() / ".Trash" / f"ucsc-calendar-alerts-prune-{utc_now().strftime('%Y%m%dT%H%M%S')}"
-        trash_dir.mkdir(parents=True, exist_ok=True)
-        destination = trash_dir / path.name
-        suffix = 1
-        while destination.exists():
-            suffix += 1
-            destination = trash_dir / f"{path.stem}-{suffix}{path.suffix}"
-        shutil.move(str(path), str(destination))  # hub may be cross-device from Trash
-    else:
-        path.unlink()
+    path.unlink()
 
 
 def prune_alert_receipts(alerts_dir: Path, *, max_files: int = ALERT_RECEIPT_MAX_FILES) -> list[Path]:
