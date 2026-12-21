@@ -31,7 +31,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:unicatt-lesson-occurrence-122259949@codex
-DTSTAMP:20261221T134346Z
+DTSTAMP:20261221T143249Z
 LAST-MODIFIED:20261216T014925Z
 SEQUENCE:0
 DTSTART;TZID=Europe/Rome:20270107T163000
@@ -50,7 +50,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:unicatt-lesson-occurrence-122364541@codex
-DTSTAMP:20261221T134346Z
+DTSTAMP:20261221T143249Z
 LAST-MODIFIED:20261216T014925Z
 SEQUENCE:0
 DTSTART;TZID=Europe/Rome:20270114T141500
@@ -69,7 +69,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:unicatt-lesson-occurrence-122364542@codex
-DTSTAMP:20261221T134346Z
+DTSTAMP:20261221T143249Z
 LAST-MODIFIED:20261216T014925Z
 SEQUENCE:0
 DTSTART;TZID=Europe/Rome:20270118T150000
@@ -88,7 +88,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:unicatt-lesson-occurrence-122259963@codex
-DTSTAMP:20261221T134346Z
+DTSTAMP:20261221T143249Z
 LAST-MODIFIED:20261216T014925Z
 SEQUENCE:0
 DTSTART;TZID=Europe/Rome:20270121T141500
@@ -106,8 +106,132 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122373227@codex
+DTSTAMP:20261221T143249Z
+LAST-MODIFIED:20261221T143246Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270301T163000
+DTEND;TZID=Europe/Rome:20270301T184500
+SUMMARY:NEUROLOGY (CLINICAL NEUROSCIENCES)
+LOCATION:Policlinico - 615
+DESCRIPTION:Course code: ML0169\nIntegrated course code: ML0162\nIntegrat
+ ed course: CLINICAL NEUROSCIENCES\nTeacher: MIRABELLA MASSIMILIANO\nSour
+ ce date: 01/03/2027\nBuilding: Policlinico\nRoom: 615\nDuration: 02:15\n
+ Source: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind
+ : lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no
+ \n\nEntries are NOT erased as days pass. Past entries remain in place in
+ definitely for future audit. Corrections and cancellations retain event 
+ identity\; no rolling date cutoff is permitted for this or any future st
+ ation.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122373209@codex
+DTSTAMP:20261221T143249Z
+LAST-MODIFIED:20261221T143246Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270310T110000
+DTEND;TZID=Europe/Rome:20270310T131500
+SUMMARY:NEUROLOGY (CLINICAL NEUROSCIENCES)
+LOCATION:Policlinico - 615
+DESCRIPTION:Course code: ML0169\nIntegrated course code: ML0162\nIntegrat
+ ed course: CLINICAL NEUROSCIENCES\nTeacher: SERVIDEI SERENELLA\nSource d
+ ate: 10/03/2027\nBuilding: Policlinico\nRoom: 615\nDuration: 02:15\nSour
+ ce: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: le
+ sson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\n
+ Entries are NOT erased as days pass. Past entries remain in place indefi
+ nitely for future audit. Corrections and cancellations retain event iden
+ tity\; no rolling date cutoff is permitted for this or any future statio
+ n.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122373250@codex
+DTSTAMP:20261221T143249Z
+LAST-MODIFIED:20261221T143246Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270315T163000
+DTEND;TZID=Europe/Rome:20270315T180000
+SUMMARY:PSYCHIATRY (CLINICAL NEUROSCIENCES)
+LOCATION:Policlinico - 615
+DESCRIPTION:Course code: ML0168\nIntegrated course code: ML0162\nIntegrat
+ ed course: CLINICAL NEUROSCIENCES\nTeacher: SANI GABRIELE\nSource date: 
+ 15/03/2027\nBuilding: Policlinico\nRoom: 615\nDuration: 01:30\nSource: h
+ ttps://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\
+ nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEntri
+ es are NOT erased as days pass. Past entries remain in place indefinitel
+ y for future audit. Corrections and cancellations retain event identity\
+ ; no rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122373254@codex
+DTSTAMP:20261221T143249Z
+LAST-MODIFIED:20261221T143246Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270420T141500
+DTEND;TZID=Europe/Rome:20270420T163000
+SUMMARY:PSYCHIATRY (CLINICAL NEUROSCIENCES)
+LOCATION:Policlinico - 994
+DESCRIPTION:Course code: ML0168\nIntegrated course code: ML0162\nIntegrat
+ ed course: CLINICAL NEUROSCIENCES\nTeacher: SANI GABRIELE\nSource date: 
+ 20/04/2027\nBuilding: Policlinico\nRoom: 994\nDuration: 02:15\nSource: h
+ ttps://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\
+ nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEntri
+ es are NOT erased as days pass. Past entries remain in place indefinitel
+ y for future audit. Corrections and cancellations retain event identity\
+ ; no rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122373214@codex
+DTSTAMP:20261221T143249Z
+LAST-MODIFIED:20261221T143246Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270421T110000
+DTEND;TZID=Europe/Rome:20270421T131500
+SUMMARY:NEUROLOGY (CLINICAL NEUROSCIENCES)
+LOCATION:Policlinico - 615
+DESCRIPTION:Course code: ML0169\nIntegrated course code: ML0162\nIntegrat
+ ed course: CLINICAL NEUROSCIENCES\nTeacher: SERVIDEI SERENELLA\nSource d
+ ate: 21/04/2027\nBuilding: Policlinico\nRoom: 615\nDuration: 02:15\nSour
+ ce: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: le
+ sson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\n
+ Entries are NOT erased as days pass. Past entries remain in place indefi
+ nitely for future audit. Corrections and cancellations retain event iden
+ tity\; no rolling date cutoff is permitted for this or any future statio
+ n.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122373231@codex
+DTSTAMP:20261221T143249Z
+LAST-MODIFIED:20261221T143246Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270426T163000
+DTEND;TZID=Europe/Rome:20270426T184500
+SUMMARY:NEUROLOGY (CLINICAL NEUROSCIENCES)
+LOCATION:Policlinico - 615
+DESCRIPTION:Course code: ML0169\nIntegrated course code: ML0162\nIntegrat
+ ed course: CLINICAL NEUROSCIENCES\nTeacher: MIRABELLA MASSIMILIANO\nSour
+ ce date: 26/04/2027\nBuilding: Policlinico\nRoom: 615\nDuration: 02:15\n
+ Source: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind
+ : lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no
+ \n\nEntries are NOT erased as days pass. Past entries remain in place in
+ definitely for future audit. Corrections and cancellations retain event 
+ identity\; no rolling date cutoff is permitted for this or any future st
+ ation.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:unicatt-lesson-occurrence-122314039@codex
-DTSTAMP:20261221T134346Z
+DTSTAMP:20261221T143249Z
 LAST-MODIFIED:20261216T014925Z
 SEQUENCE:0
 DTSTART;TZID=Europe/Rome:20270430T141500
@@ -128,7 +252,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:unicatt-lesson-occurrence-122314043@codex
-DTSTAMP:20261221T134346Z
+DTSTAMP:20261221T143249Z
 LAST-MODIFIED:20261216T014925Z
 SEQUENCE:0
 DTSTART;TZID=Europe/Rome:20270503T141500
@@ -148,8 +272,29 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122373218@codex
+DTSTAMP:20261221T143249Z
+LAST-MODIFIED:20261221T143246Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270505T110000
+DTEND;TZID=Europe/Rome:20270505T131500
+SUMMARY:NEUROLOGY (CLINICAL NEUROSCIENCES)
+LOCATION:Policlinico - 615
+DESCRIPTION:Course code: ML0169\nIntegrated course code: ML0162\nIntegrat
+ ed course: CLINICAL NEUROSCIENCES\nTeacher: SERVIDEI SERENELLA\nSource d
+ ate: 05/05/2027\nBuilding: Policlinico\nRoom: 615\nDuration: 02:15\nSour
+ ce: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: le
+ sson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\n
+ Entries are NOT erased as days pass. Past entries remain in place indefi
+ nitely for future audit. Corrections and cancellations retain event iden
+ tity\; no rolling date cutoff is permitted for this or any future statio
+ n.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:unicatt-lesson-occurrence-122314048@codex
-DTSTAMP:20261221T134346Z
+DTSTAMP:20261221T143249Z
 LAST-MODIFIED:20261216T014925Z
 SEQUENCE:0
 DTSTART;TZID=Europe/Rome:20270507T141500
@@ -170,7 +315,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:unicatt-lesson-occurrence-122314052@codex
-DTSTAMP:20261221T134346Z
+DTSTAMP:20261221T143249Z
 LAST-MODIFIED:20261216T014925Z
 SEQUENCE:0
 DTSTART;TZID=Europe/Rome:20270514T141500
@@ -186,6 +331,88 @@ DESCRIPTION:Course code: ML0159\nIntegrated course code: ML0153\nIntegrat
  place indefinitely for future audit. Corrections and cancellations retai
  n event identity\; no rolling date cutoff is permitted for this or any f
  uture station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122373235@codex
+DTSTAMP:20261221T143249Z
+LAST-MODIFIED:20261221T143246Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270518T141500
+DTEND;TZID=Europe/Rome:20270518T163000
+SUMMARY:NEUROLOGY (CLINICAL NEUROSCIENCES)
+LOCATION:Policlinico - 615
+DESCRIPTION:Course code: ML0169\nIntegrated course code: ML0162\nIntegrat
+ ed course: CLINICAL NEUROSCIENCES\nTeacher: MIRABELLA MASSIMILIANO\nSour
+ ce date: 18/05/2027\nBuilding: Policlinico\nRoom: 615\nDuration: 02:15\n
+ Source: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind
+ : lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no
+ \n\nEntries are NOT erased as days pass. Past entries remain in place in
+ definitely for future audit. Corrections and cancellations retain event 
+ identity\; no rolling date cutoff is permitted for this or any future st
+ ation.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122373223@codex
+DTSTAMP:20261221T143249Z
+LAST-MODIFIED:20261221T143246Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270519T110000
+DTEND;TZID=Europe/Rome:20270519T114500
+SUMMARY:NEUROLOGY (CLINICAL NEUROSCIENCES)
+LOCATION:Policlinico - 615
+DESCRIPTION:Course code: ML0169\nIntegrated course code: ML0162\nIntegrat
+ ed course: CLINICAL NEUROSCIENCES\nTeacher: SERVIDEI SERENELLA\nSource d
+ ate: 19/05/2027\nBuilding: Policlinico\nRoom: 615\nDuration: 00:45\nSour
+ ce: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: le
+ sson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\n
+ Entries are NOT erased as days pass. Past entries remain in place indefi
+ nitely for future audit. Corrections and cancellations retain event iden
+ tity\; no rolling date cutoff is permitted for this or any future statio
+ n.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122373241@codex
+DTSTAMP:20261221T143249Z
+LAST-MODIFIED:20261221T143246Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270531T171500
+DTEND;TZID=Europe/Rome:20270531T184500
+SUMMARY:PSYCHIATRY (CLINICAL NEUROSCIENCES)
+LOCATION:Policlinico - 615
+DESCRIPTION:Course code: ML0168\nIntegrated course code: ML0162\nIntegrat
+ ed course: CLINICAL NEUROSCIENCES\nTeacher: SANI GABRIELE\nSource date: 
+ 31/05/2027\nBuilding: Policlinico\nRoom: 615\nDuration: 01:30\nSource: h
+ ttps://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\
+ nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEntri
+ es are NOT erased as days pass. Past entries remain in place indefinitel
+ y for future audit. Corrections and cancellations retain event identity\
+ ; no rolling date cutoff is permitted for this or any future station.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unicatt-lesson-occurrence-122373246@codex
+DTSTAMP:20261221T143249Z
+LAST-MODIFIED:20261221T143246Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Rome:20270608T154500
+DTEND;TZID=Europe/Rome:20270608T163000
+SUMMARY:PSYCHIATRY (CLINICAL NEUROSCIENCES)
+LOCATION:Policlinico - 615
+DESCRIPTION:Course code: ML0168\nIntegrated course code: ML0162\nIntegrat
+ ed course: CLINICAL NEUROSCIENCES\nTeacher: SANI GABRIELE\nSource date: 
+ 08/06/2027\nBuilding: Policlinico\nRoom: 615\nDuration: 00:45\nSource: h
+ ttps://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\
+ nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no\n\nEntri
+ es are NOT erased as days pass. Past entries remain in place indefinitel
+ y for future audit. Corrections and cancellations retain event identity\
+ ; no rolling date cutoff is permitted for this or any future station.
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
