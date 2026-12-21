@@ -1,0 +1,29 @@
+{
+  "feed_id": "year4-exams",
+  "timezone_id": "Europe/Rome",
+  "observed_at_utc": "2026-12-21T10:40:50+00:00",
+  "type": "possible_cancellation",
+  "uid": "unicatt-exam-occurrence-98ddf6f1d26c123bf1a22d4db2f7994cbe9ed9b8@codex",
+  "summary": "CLINICAL CENTER RESIDENCY I - APPELLO D'ESAME",
+  "event": {
+    "uid": "unicatt-exam-occurrence-98ddf6f1d26c123bf1a22d4db2f7994cbe9ed9b8@codex",
+    "summary": "CLINICAL CENTER RESIDENCY I - APPELLO D'ESAME",
+    "start": "2027-02-02T09:00:00+01:00",
+    "end": "2027-02-02T12:00:00+01:00",
+    "location": "Policlinico - 615",
+    "description": "Course code: ML0135\nTeacher: RAFFAELLI MARCO\nExam type: APPELLO D'ESAME\nSource date: 02/02/2027\nBuilding: Policlinico\nRoom: 615\nDuration: 03:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/\n\nCalendar reliability note: tentative because one valid upstream snapshot omitted this future event; awaiting confirmation.",
+    "status": "TENTATIVE",
+    "source_kind": "exam",
+    "source_record_id": "122315920",
+    "source_date": "02/02/2027",
+    "metadata": {
+      "codiceInsegnamento": "ML0135",
+      "codiceCorsoIntegrato": null,
+      "idEsame": 121102864,
+      "examType": "APPELLO D'ESAME"
+    },
+    "sequence": 0,
+    "last_modified_utc": "2026-12-19T13:00:38+00:00"
+  },
+  "reason": "one valid upstream snapshot omitted this future event; awaiting confirmation"
+}

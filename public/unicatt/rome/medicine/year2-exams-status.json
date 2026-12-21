@@ -1,13 +1,13 @@
 {
   "feed_id": "year2-exams",
   "calendar_name": "UCSC Rome Medicine Year 2 Exams",
-  "generated_at_utc": "2026-12-21T09:48:06+00:00",
-  "last_successful_fetch_at_utc": "2026-12-21T09:48:06+00:00",
-  "last_publication_at_utc": "2026-12-21T09:48:06+00:00",
+  "generated_at_utc": "2026-12-21T10:40:26+00:00",
+  "last_successful_fetch_at_utc": "2026-12-21T10:40:26+00:00",
+  "last_publication_at_utc": "2026-12-21T10:40:26+00:00",
   "freshness_lease": {
     "max_age_seconds": 2700,
-    "issued_at_utc": "2026-12-21T09:48:06+00:00",
-    "expires_at_utc": "2026-12-21T10:33:06+00:00"
+    "issued_at_utc": "2026-12-21T10:40:26+00:00",
+    "expires_at_utc": "2026-12-21T11:25:26+00:00"
   },
   "generated_age_seconds": 0,
   "event_count": 100,
@@ -28,7 +28,7 @@
   ],
   "source_snapshot_hash": "6ce888cb8cd79d8416c6bf990f0c71a97d6d1adcaab62b5f0494f99c3ec579bb",
   "last_published_source_snapshot_hash": "6ce888cb8cd79d8416c6bf990f0c71a97d6d1adcaab62b5f0494f99c3ec579bb",
-  "content_hash": "c7a594aa60eb20bc77bb7e483f196c6e0a9d4504fa78e5988ef9ba853da9d31f",
+  "content_hash": "0abc45e3c3039e6bb4ac891ad96a7acaa2015f8e908f3cc1b6d55d3bf06a2bfd",
   "publication_mode": "github-pages-static",
   "dynamic_refresh": "GitHub Actions poller; no Vercel Blob dependency",
   "health": "healthy",
@@ -1985,7 +1985,7 @@
       "start": "2026-12-21T09:00:00+01:00",
       "end": "2026-12-21T11:00:00+01:00",
       "location": "Giovanni XXIII - 2",
-      "description": "Course code: MR000008\nTeacher: SCICCHITANO BIANCA MARIA\nExam type: APPELLO D'ESAME\nSource date: 21/12/2026\nBuilding: Giovanni XXIII\nRoom: 2\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/\n\nCalendar reliability note: cancelled after two consecutive valid upstream snapshots omitted this future event.",
+      "description": "Course code: MR000008\nTeacher: SCICCHITANO BIANCA MARIA\nExam type: APPELLO D'ESAME\nSource date: 21/12/2026\nBuilding: Giovanni XXIII\nRoom: 2\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/\n\nCalendar reliability note: cancelled after two consecutive valid upstream snapshots omitted this future event.\n\nCalendar reliability note: retained because the event is past and absent from the upstream snapshot.",
       "status": "CANCELLED",
       "source_kind": "exam",
       "source_record_id": "122200286",
@@ -1996,8 +1996,8 @@
         "idEsame": 120454736,
         "examType": "APPELLO D'ESAME"
       },
-      "sequence": 9,
-      "last_modified_utc": "2026-12-16T02:36:45+00:00"
+      "sequence": 10,
+      "last_modified_utc": "2026-12-21T10:40:26+00:00"
     },
     {
       "uid": "unicatt-exam-occurrence-65904f3ac59d9e02fa193f0e17f316dd38a823ce@codex",
