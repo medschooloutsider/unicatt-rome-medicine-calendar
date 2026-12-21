@@ -1,20 +1,20 @@
 {
   "feed_id": "year2-lessons",
   "calendar_name": "UCSC Rome Medicine Year 2 Lessons",
-  "generated_at_utc": "2026-12-21T11:29:36+00:00",
-  "last_successful_fetch_at_utc": "2026-12-21T11:29:36+00:00",
-  "last_publication_at_utc": "2026-12-21T11:29:36+00:00",
+  "generated_at_utc": "2026-12-21T12:18:58+00:00",
+  "last_successful_fetch_at_utc": "2026-12-21T12:18:58+00:00",
+  "last_publication_at_utc": "2026-12-21T12:18:58+00:00",
   "freshness_lease": {
     "max_age_seconds": 2700,
-    "issued_at_utc": "2026-12-21T11:29:36+00:00",
-    "expires_at_utc": "2026-12-21T12:14:36+00:00"
+    "issued_at_utc": "2026-12-21T12:18:58+00:00",
+    "expires_at_utc": "2026-12-21T13:03:58+00:00"
   },
   "generated_age_seconds": 0,
-  "event_count": 322,
+  "event_count": 364,
   "cancelled_count": 6,
   "tentative_count": 0,
   "source_counts": {
-    "base_lessons": 58,
+    "base_lessons": 100,
     "room_changes": 4,
     "extra_lessons": 0,
     "suspensions": 0,
@@ -33,9 +33,9 @@
     "https://secure.unicatt.it/didatticaweb2/lezionistraordinarie/",
     "https://secure.unicatt.it/didatticaweb2/sospensioni/"
   ],
-  "source_snapshot_hash": "8b7a0edb258056d141774aec2166347fa63583633077d71ba3274de163375fed",
-  "last_published_source_snapshot_hash": "8b7a0edb258056d141774aec2166347fa63583633077d71ba3274de163375fed",
-  "content_hash": "92e34341f18c7e6411e62305afff00fb9f2d1bc08e3ed6a7d07b7d0905b0a88b",
+  "source_snapshot_hash": "050bda5264cc6e74ad809fb8f95ca65029ef82b64e7fecf68e307d3d33fdfa32",
+  "last_published_source_snapshot_hash": "050bda5264cc6e74ad809fb8f95ca65029ef82b64e7fecf68e307d3d33fdfa32",
+  "content_hash": "0246b0dd94b39300be4d2b40328a8cd391584f81e1b560ea2be7d9f845d52341",
   "publication_mode": "github-pages-static",
   "dynamic_refresh": "GitHub Actions poller; no Vercel Blob dependency",
   "health": "healthy",
@@ -8573,6 +8573,37 @@
       "last_modified_utc": "2026-12-16T01:49:17+00:00"
     },
     {
+      "uid": "unicatt-lesson-occurrence-122373132@codex",
+      "summary": "EPIDEMIOLOGY (EPIDEMIOLOGY AND BIOSTATISTICS)",
+      "start": "2027-03-02T11:45:00+01:00",
+      "end": "2027-03-02T13:15:00+01:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002359\nIntegrated course code: A002258\nIntegrated course: EPIDEMIOLOGY AND BIOSTATISTICS\nTeacher: BOCCIA STEFANIA\nSource date: 02/03/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122373132",
+      "source_date": "02/03/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002359",
+        "codiceCorsoIntegrato": "A002258",
+        "idLezione": 122030405,
+        "idCalendarioAula": 122373132,
+        "matchKey": [
+          "A002359",
+          "02/03/2027",
+          "11:45",
+          "13:15"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-21T12:18:58+00:00"
+    },
+    {
       "uid": "unicatt-lesson-occurrence-122369710@codex",
       "summary": "HISTORY OF MEDICINE (HISTORY OF MEDICINE AND ANTROPOLOGY)",
       "start": "2027-03-03T11:45:00+01:00",
@@ -8602,6 +8633,99 @@
       },
       "sequence": 0,
       "last_modified_utc": "2026-12-17T14:10:25+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122373136@codex",
+      "summary": "EPIDEMIOLOGY (EPIDEMIOLOGY AND BIOSTATISTICS)",
+      "start": "2027-03-04T10:00:00+01:00",
+      "end": "2027-03-04T11:30:00+01:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002359\nIntegrated course code: A002258\nIntegrated course: EPIDEMIOLOGY AND BIOSTATISTICS\nTeacher: BOCCIA STEFANIA\nSource date: 04/03/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122373136",
+      "source_date": "04/03/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002359",
+        "codiceCorsoIntegrato": "A002258",
+        "idLezione": 122030405,
+        "idCalendarioAula": 122373136,
+        "matchKey": [
+          "A002359",
+          "04/03/2027",
+          "10:00",
+          "11:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-21T12:18:58+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122372978@codex",
+      "summary": "BIOSTATISTICS (EPIDEMIOLOGY AND BIOSTATISTICS)",
+      "start": "2027-03-05T10:00:00+01:00",
+      "end": "2027-03-05T11:30:00+01:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002363\nIntegrated course code: A002258\nIntegrated course: EPIDEMIOLOGY AND BIOSTATISTICS\nTeacher: PASTORINO ROBERTA\nSource date: 05/03/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122372978",
+      "source_date": "05/03/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002363",
+        "codiceCorsoIntegrato": "A002258",
+        "idLezione": 121222927,
+        "idCalendarioAula": 122372978,
+        "matchKey": [
+          "A002363",
+          "05/03/2027",
+          "10:00",
+          "11:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-21T12:18:58+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122373062@codex",
+      "summary": "INFORMATICS 1 (EPIDEMIOLOGY AND BIOSTATISTICS)",
+      "start": "2027-03-09T11:45:00+01:00",
+      "end": "2027-03-09T13:15:00+01:00",
+      "location": "Giovanni XXIII - 2",
+      "description": "Course code: A002361\nIntegrated course code: A002258\nIntegrated course: EPIDEMIOLOGY AND BIOSTATISTICS\nTeacher: ZORMPAS PETRIDIS KONSTANTINOS\nSource date: 09/03/2027\nBuilding: Giovanni XXIII\nRoom: 2\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122373062",
+      "source_date": "09/03/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002361",
+        "codiceCorsoIntegrato": "A002258",
+        "idLezione": 121323649,
+        "idCalendarioAula": 122373062,
+        "matchKey": [
+          "A002361",
+          "09/03/2027",
+          "11:45",
+          "13:15"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-21T12:18:58+00:00"
     },
     {
       "uid": "unicatt-lesson-occurrence-122369714@codex",
@@ -8635,6 +8759,99 @@
       "last_modified_utc": "2026-12-17T14:10:25+00:00"
     },
     {
+      "uid": "unicatt-lesson-occurrence-122372982@codex",
+      "summary": "BIOSTATISTICS (EPIDEMIOLOGY AND BIOSTATISTICS)",
+      "start": "2027-03-11T10:00:00+01:00",
+      "end": "2027-03-11T11:30:00+01:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002363\nIntegrated course code: A002258\nIntegrated course: EPIDEMIOLOGY AND BIOSTATISTICS\nTeacher: PASTORINO ROBERTA\nSource date: 11/03/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122372982",
+      "source_date": "11/03/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002363",
+        "codiceCorsoIntegrato": "A002258",
+        "idLezione": 121222927,
+        "idCalendarioAula": 122372982,
+        "matchKey": [
+          "A002363",
+          "11/03/2027",
+          "10:00",
+          "11:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-21T12:18:58+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122372986@codex",
+      "summary": "BIOSTATISTICS (EPIDEMIOLOGY AND BIOSTATISTICS)",
+      "start": "2027-03-12T10:00:00+01:00",
+      "end": "2027-03-12T11:30:00+01:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002363\nIntegrated course code: A002258\nIntegrated course: EPIDEMIOLOGY AND BIOSTATISTICS\nTeacher: PASTORINO ROBERTA\nSource date: 12/03/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122372986",
+      "source_date": "12/03/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002363",
+        "codiceCorsoIntegrato": "A002258",
+        "idLezione": 121222927,
+        "idCalendarioAula": 122372986,
+        "matchKey": [
+          "A002363",
+          "12/03/2027",
+          "10:00",
+          "11:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-21T12:18:58+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122373140@codex",
+      "summary": "EPIDEMIOLOGY (EPIDEMIOLOGY AND BIOSTATISTICS)",
+      "start": "2027-03-16T11:45:00+01:00",
+      "end": "2027-03-16T13:15:00+01:00",
+      "location": "Giovanni XXIII - Lazzati",
+      "description": "Course code: A002359\nIntegrated course code: A002258\nIntegrated course: EPIDEMIOLOGY AND BIOSTATISTICS\nTeacher: BOCCIA STEFANIA\nSource date: 16/03/2027\nBuilding: Giovanni XXIII\nRoom: Lazzati\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122373140",
+      "source_date": "16/03/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002359",
+        "codiceCorsoIntegrato": "A002258",
+        "idLezione": 122030405,
+        "idCalendarioAula": 122373140,
+        "matchKey": [
+          "A002359",
+          "16/03/2027",
+          "11:45",
+          "13:15"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-21T12:18:58+00:00"
+    },
+    {
       "uid": "unicatt-lesson-occurrence-122369718@codex",
       "summary": "HISTORY OF MEDICINE (HISTORY OF MEDICINE AND ANTROPOLOGY)",
       "start": "2027-03-17T11:45:00+01:00",
@@ -8664,6 +8881,192 @@
       },
       "sequence": 0,
       "last_modified_utc": "2026-12-17T14:10:25+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122373144@codex",
+      "summary": "EPIDEMIOLOGY (EPIDEMIOLOGY AND BIOSTATISTICS)",
+      "start": "2027-03-18T10:00:00+01:00",
+      "end": "2027-03-18T11:30:00+01:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002359\nIntegrated course code: A002258\nIntegrated course: EPIDEMIOLOGY AND BIOSTATISTICS\nTeacher: BOCCIA STEFANIA\nSource date: 18/03/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122373144",
+      "source_date": "18/03/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002359",
+        "codiceCorsoIntegrato": "A002258",
+        "idLezione": 122030405,
+        "idCalendarioAula": 122373144,
+        "matchKey": [
+          "A002359",
+          "18/03/2027",
+          "10:00",
+          "11:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-21T12:18:58+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122373066@codex",
+      "summary": "INFORMATICS 1 (EPIDEMIOLOGY AND BIOSTATISTICS)",
+      "start": "2027-03-19T10:00:00+01:00",
+      "end": "2027-03-19T11:30:00+01:00",
+      "location": "Giovanni XXIII - 2",
+      "description": "Course code: A002361\nIntegrated course code: A002258\nIntegrated course: EPIDEMIOLOGY AND BIOSTATISTICS\nTeacher: ZORMPAS PETRIDIS KONSTANTINOS\nSource date: 19/03/2027\nBuilding: Giovanni XXIII\nRoom: 2\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122373066",
+      "source_date": "19/03/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002361",
+        "codiceCorsoIntegrato": "A002258",
+        "idLezione": 121323649,
+        "idCalendarioAula": 122373066,
+        "matchKey": [
+          "A002361",
+          "19/03/2027",
+          "10:00",
+          "11:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-21T12:18:58+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122372994@codex",
+      "summary": "BIOSTATISTICS (EPIDEMIOLOGY AND BIOSTATISTICS)",
+      "start": "2027-04-05T11:45:00+02:00",
+      "end": "2027-04-05T13:15:00+02:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002363\nIntegrated course code: A002258\nIntegrated course: EPIDEMIOLOGY AND BIOSTATISTICS\nTeacher: PASTORINO ROBERTA\nSource date: 05/04/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122372994",
+      "source_date": "05/04/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002363",
+        "codiceCorsoIntegrato": "A002258",
+        "idLezione": 121222927,
+        "idCalendarioAula": 122372994,
+        "matchKey": [
+          "A002363",
+          "05/04/2027",
+          "11:45",
+          "13:15"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-21T12:18:58+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122373148@codex",
+      "summary": "EPIDEMIOLOGY (EPIDEMIOLOGY AND BIOSTATISTICS)",
+      "start": "2027-04-08T10:00:00+02:00",
+      "end": "2027-04-08T11:30:00+02:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002359\nIntegrated course code: A002258\nIntegrated course: EPIDEMIOLOGY AND BIOSTATISTICS\nTeacher: BOCCIA STEFANIA\nSource date: 08/04/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122373148",
+      "source_date": "08/04/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002359",
+        "codiceCorsoIntegrato": "A002258",
+        "idLezione": 122030405,
+        "idCalendarioAula": 122373148,
+        "matchKey": [
+          "A002359",
+          "08/04/2027",
+          "10:00",
+          "11:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-21T12:18:58+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122373071@codex",
+      "summary": "INFORMATICS 1 (EPIDEMIOLOGY AND BIOSTATISTICS)",
+      "start": "2027-04-09T10:00:00+02:00",
+      "end": "2027-04-09T11:30:00+02:00",
+      "location": "Giovanni XXIII - 2",
+      "description": "Course code: A002361\nIntegrated course code: A002258\nIntegrated course: EPIDEMIOLOGY AND BIOSTATISTICS\nTeacher: ZORMPAS PETRIDIS KONSTANTINOS\nSource date: 09/04/2027\nBuilding: Giovanni XXIII\nRoom: 2\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122373071",
+      "source_date": "09/04/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002361",
+        "codiceCorsoIntegrato": "A002258",
+        "idLezione": 121323649,
+        "idCalendarioAula": 122373071,
+        "matchKey": [
+          "A002361",
+          "09/04/2027",
+          "10:00",
+          "11:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-21T12:18:58+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122373076@codex",
+      "summary": "INFORMATICS 1 (EPIDEMIOLOGY AND BIOSTATISTICS)",
+      "start": "2027-04-13T11:45:00+02:00",
+      "end": "2027-04-13T13:15:00+02:00",
+      "location": "Giovanni XXIII - 2",
+      "description": "Course code: A002361\nIntegrated course code: A002258\nIntegrated course: EPIDEMIOLOGY AND BIOSTATISTICS\nTeacher: ZORMPAS PETRIDIS KONSTANTINOS\nSource date: 13/04/2027\nBuilding: Giovanni XXIII\nRoom: 2\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122373076",
+      "source_date": "13/04/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002361",
+        "codiceCorsoIntegrato": "A002258",
+        "idLezione": 121323649,
+        "idCalendarioAula": 122373076,
+        "matchKey": [
+          "A002361",
+          "13/04/2027",
+          "11:45",
+          "13:15"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-21T12:18:58+00:00"
     },
     {
       "uid": "unicatt-lesson-occurrence-122369722@codex",
@@ -8697,6 +9100,99 @@
       "last_modified_utc": "2026-12-17T14:10:25+00:00"
     },
     {
+      "uid": "unicatt-lesson-occurrence-122372998@codex",
+      "summary": "BIOSTATISTICS (EPIDEMIOLOGY AND BIOSTATISTICS)",
+      "start": "2027-04-15T10:00:00+02:00",
+      "end": "2027-04-15T11:30:00+02:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002363\nIntegrated course code: A002258\nIntegrated course: EPIDEMIOLOGY AND BIOSTATISTICS\nTeacher: PASTORINO ROBERTA\nSource date: 15/04/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122372998",
+      "source_date": "15/04/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002363",
+        "codiceCorsoIntegrato": "A002258",
+        "idLezione": 121222927,
+        "idCalendarioAula": 122372998,
+        "matchKey": [
+          "A002363",
+          "15/04/2027",
+          "10:00",
+          "11:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-21T12:18:58+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122373002@codex",
+      "summary": "BIOSTATISTICS (EPIDEMIOLOGY AND BIOSTATISTICS)",
+      "start": "2027-04-16T10:00:00+02:00",
+      "end": "2027-04-16T11:30:00+02:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002363\nIntegrated course code: A002258\nIntegrated course: EPIDEMIOLOGY AND BIOSTATISTICS\nTeacher: PASTORINO ROBERTA\nSource date: 16/04/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122373002",
+      "source_date": "16/04/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002363",
+        "codiceCorsoIntegrato": "A002258",
+        "idLezione": 121222927,
+        "idCalendarioAula": 122373002,
+        "matchKey": [
+          "A002363",
+          "16/04/2027",
+          "10:00",
+          "11:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-21T12:18:58+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122373080@codex",
+      "summary": "INFORMATICS 1 (EPIDEMIOLOGY AND BIOSTATISTICS)",
+      "start": "2027-04-20T11:45:00+02:00",
+      "end": "2027-04-20T13:15:00+02:00",
+      "location": "Giovanni XXIII - 2",
+      "description": "Course code: A002361\nIntegrated course code: A002258\nIntegrated course: EPIDEMIOLOGY AND BIOSTATISTICS\nTeacher: ZORMPAS PETRIDIS KONSTANTINOS\nSource date: 20/04/2027\nBuilding: Giovanni XXIII\nRoom: 2\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122373080",
+      "source_date": "20/04/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002361",
+        "codiceCorsoIntegrato": "A002258",
+        "idLezione": 121323649,
+        "idCalendarioAula": 122373080,
+        "matchKey": [
+          "A002361",
+          "20/04/2027",
+          "11:45",
+          "13:15"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-21T12:18:58+00:00"
+    },
+    {
       "uid": "unicatt-lesson-occurrence-122369726@codex",
       "summary": "HISTORY OF MEDICINE (HISTORY OF MEDICINE AND ANTROPOLOGY)",
       "start": "2027-04-21T11:45:00+02:00",
@@ -8728,6 +9224,99 @@
       "last_modified_utc": "2026-12-17T14:10:25+00:00"
     },
     {
+      "uid": "unicatt-lesson-occurrence-122373006@codex",
+      "summary": "BIOSTATISTICS (EPIDEMIOLOGY AND BIOSTATISTICS)",
+      "start": "2027-04-22T10:00:00+02:00",
+      "end": "2027-04-22T11:30:00+02:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002363\nIntegrated course code: A002258\nIntegrated course: EPIDEMIOLOGY AND BIOSTATISTICS\nTeacher: PASTORINO ROBERTA\nSource date: 22/04/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122373006",
+      "source_date": "22/04/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002363",
+        "codiceCorsoIntegrato": "A002258",
+        "idLezione": 121222927,
+        "idCalendarioAula": 122373006,
+        "matchKey": [
+          "A002363",
+          "22/04/2027",
+          "10:00",
+          "11:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-21T12:18:58+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122373084@codex",
+      "summary": "INFORMATICS 1 (EPIDEMIOLOGY AND BIOSTATISTICS)",
+      "start": "2027-04-23T10:00:00+02:00",
+      "end": "2027-04-23T11:30:00+02:00",
+      "location": "Giovanni XXIII - 2",
+      "description": "Course code: A002361\nIntegrated course code: A002258\nIntegrated course: EPIDEMIOLOGY AND BIOSTATISTICS\nTeacher: ZORMPAS PETRIDIS KONSTANTINOS\nSource date: 23/04/2027\nBuilding: Giovanni XXIII\nRoom: 2\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122373084",
+      "source_date": "23/04/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002361",
+        "codiceCorsoIntegrato": "A002258",
+        "idLezione": 121323649,
+        "idCalendarioAula": 122373084,
+        "matchKey": [
+          "A002361",
+          "23/04/2027",
+          "10:00",
+          "11:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-21T12:18:58+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122373152@codex",
+      "summary": "EPIDEMIOLOGY (EPIDEMIOLOGY AND BIOSTATISTICS)",
+      "start": "2027-04-27T11:45:00+02:00",
+      "end": "2027-04-27T13:15:00+02:00",
+      "location": "Giovanni XXIII - Lazzati",
+      "description": "Course code: A002359\nIntegrated course code: A002258\nIntegrated course: EPIDEMIOLOGY AND BIOSTATISTICS\nTeacher: BOCCIA STEFANIA\nSource date: 27/04/2027\nBuilding: Giovanni XXIII\nRoom: Lazzati\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122373152",
+      "source_date": "27/04/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002359",
+        "codiceCorsoIntegrato": "A002258",
+        "idLezione": 122030405,
+        "idCalendarioAula": 122373152,
+        "matchKey": [
+          "A002359",
+          "27/04/2027",
+          "11:45",
+          "13:15"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-21T12:18:58+00:00"
+    },
+    {
       "uid": "unicatt-lesson-occurrence-122369730@codex",
       "summary": "HISTORY OF MEDICINE (HISTORY OF MEDICINE AND ANTROPOLOGY)",
       "start": "2027-04-28T11:45:00+02:00",
@@ -8757,6 +9346,130 @@
       },
       "sequence": 0,
       "last_modified_utc": "2026-12-17T14:10:25+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122373088@codex",
+      "summary": "INFORMATICS 1 (EPIDEMIOLOGY AND BIOSTATISTICS)",
+      "start": "2027-04-29T10:00:00+02:00",
+      "end": "2027-04-29T10:45:00+02:00",
+      "location": "Giovanni XXIII - 2",
+      "description": "Course code: A002361\nIntegrated course code: A002258\nIntegrated course: EPIDEMIOLOGY AND BIOSTATISTICS\nTeacher: ZORMPAS PETRIDIS KONSTANTINOS\nSource date: 29/04/2027\nBuilding: Giovanni XXIII\nRoom: 2\nDuration: 00:45\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122373088",
+      "source_date": "29/04/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002361",
+        "codiceCorsoIntegrato": "A002258",
+        "idLezione": 121323649,
+        "idCalendarioAula": 122373088,
+        "matchKey": [
+          "A002361",
+          "29/04/2027",
+          "10:00",
+          "10:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-21T12:18:58+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122373101@codex",
+      "summary": "INFORMATICS 2 (EPIDEMIOLOGY AND BIOSTATISTICS)",
+      "start": "2027-04-29T10:45:00+02:00",
+      "end": "2027-04-29T11:30:00+02:00",
+      "location": "Giovanni XXIII - 2",
+      "description": "Course code: A002362\nIntegrated course code: A002258\nIntegrated course: EPIDEMIOLOGY AND BIOSTATISTICS\nTeacher: ZORMPAS PETRIDIS KONSTANTINOS\nSource date: 29/04/2027\nBuilding: Giovanni XXIII\nRoom: 2\nDuration: 00:45\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122373101",
+      "source_date": "29/04/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002362",
+        "codiceCorsoIntegrato": "A002258",
+        "idLezione": 121323650,
+        "idCalendarioAula": 122373101,
+        "matchKey": [
+          "A002362",
+          "29/04/2027",
+          "10:45",
+          "11:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-21T12:18:58+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122373156@codex",
+      "summary": "EPIDEMIOLOGY (EPIDEMIOLOGY AND BIOSTATISTICS)",
+      "start": "2027-04-30T10:00:00+02:00",
+      "end": "2027-04-30T11:30:00+02:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002359\nIntegrated course code: A002258\nIntegrated course: EPIDEMIOLOGY AND BIOSTATISTICS\nTeacher: BOCCIA STEFANIA\nSource date: 30/04/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122373156",
+      "source_date": "30/04/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002359",
+        "codiceCorsoIntegrato": "A002258",
+        "idLezione": 122030405,
+        "idCalendarioAula": 122373156,
+        "matchKey": [
+          "A002359",
+          "30/04/2027",
+          "10:00",
+          "11:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-21T12:18:58+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122373108@codex",
+      "summary": "INFORMATICS 2 (EPIDEMIOLOGY AND BIOSTATISTICS)",
+      "start": "2027-05-04T11:45:00+02:00",
+      "end": "2027-05-04T13:15:00+02:00",
+      "location": "Giovanni XXIII - 2",
+      "description": "Course code: A002362\nIntegrated course code: A002258\nIntegrated course: EPIDEMIOLOGY AND BIOSTATISTICS\nTeacher: ZORMPAS PETRIDIS KONSTANTINOS\nSource date: 04/05/2027\nBuilding: Giovanni XXIII\nRoom: 2\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122373108",
+      "source_date": "04/05/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002362",
+        "codiceCorsoIntegrato": "A002258",
+        "idLezione": 121323650,
+        "idCalendarioAula": 122373108,
+        "matchKey": [
+          "A002362",
+          "04/05/2027",
+          "11:45",
+          "13:15"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-21T12:18:58+00:00"
     },
     {
       "uid": "unicatt-lesson-occurrence-122369738@codex",
@@ -8852,6 +9565,99 @@
       "last_modified_utc": "2026-12-17T14:10:25+00:00"
     },
     {
+      "uid": "unicatt-lesson-occurrence-122373010@codex",
+      "summary": "BIOSTATISTICS (EPIDEMIOLOGY AND BIOSTATISTICS)",
+      "start": "2027-05-06T10:00:00+02:00",
+      "end": "2027-05-06T11:30:00+02:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002363\nIntegrated course code: A002258\nIntegrated course: EPIDEMIOLOGY AND BIOSTATISTICS\nTeacher: PASTORINO ROBERTA\nSource date: 06/05/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122373010",
+      "source_date": "06/05/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002363",
+        "codiceCorsoIntegrato": "A002258",
+        "idLezione": 121222927,
+        "idCalendarioAula": 122373010,
+        "matchKey": [
+          "A002363",
+          "06/05/2027",
+          "10:00",
+          "11:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-21T12:18:58+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122373160@codex",
+      "summary": "EPIDEMIOLOGY (EPIDEMIOLOGY AND BIOSTATISTICS)",
+      "start": "2027-05-07T10:00:00+02:00",
+      "end": "2027-05-07T11:30:00+02:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002359\nIntegrated course code: A002258\nIntegrated course: EPIDEMIOLOGY AND BIOSTATISTICS\nTeacher: BOCCIA STEFANIA\nSource date: 07/05/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122373160",
+      "source_date": "07/05/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002359",
+        "codiceCorsoIntegrato": "A002258",
+        "idLezione": 122030405,
+        "idCalendarioAula": 122373160,
+        "matchKey": [
+          "A002359",
+          "07/05/2027",
+          "10:00",
+          "11:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-21T12:18:58+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122373014@codex",
+      "summary": "BIOSTATISTICS (EPIDEMIOLOGY AND BIOSTATISTICS)",
+      "start": "2027-05-11T11:45:00+02:00",
+      "end": "2027-05-11T13:15:00+02:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002363\nIntegrated course code: A002258\nIntegrated course: EPIDEMIOLOGY AND BIOSTATISTICS\nTeacher: PASTORINO ROBERTA\nSource date: 11/05/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122373014",
+      "source_date": "11/05/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002363",
+        "codiceCorsoIntegrato": "A002258",
+        "idLezione": 121222927,
+        "idCalendarioAula": 122373014,
+        "matchKey": [
+          "A002363",
+          "11/05/2027",
+          "11:45",
+          "13:15"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-21T12:18:58+00:00"
+    },
+    {
       "uid": "unicatt-lesson-occurrence-122369746@codex",
       "summary": "MEDICAL ANTHROPOLOGY (HISTORY OF MEDICINE AND ANTROPOLOGY)",
       "start": "2027-05-12T11:45:00+02:00",
@@ -8914,6 +9720,440 @@
       "last_modified_utc": "2026-12-17T14:10:25+00:00"
     },
     {
+      "uid": "unicatt-lesson-occurrence-122373112@codex",
+      "summary": "INFORMATICS 2 (EPIDEMIOLOGY AND BIOSTATISTICS)",
+      "start": "2027-05-13T10:00:00+02:00",
+      "end": "2027-05-13T11:30:00+02:00",
+      "location": "Giovanni XXIII - 2",
+      "description": "Course code: A002362\nIntegrated course code: A002258\nIntegrated course: EPIDEMIOLOGY AND BIOSTATISTICS\nTeacher: ZORMPAS PETRIDIS KONSTANTINOS\nSource date: 13/05/2027\nBuilding: Giovanni XXIII\nRoom: 2\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122373112",
+      "source_date": "13/05/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002362",
+        "codiceCorsoIntegrato": "A002258",
+        "idLezione": 121323650,
+        "idCalendarioAula": 122373112,
+        "matchKey": [
+          "A002362",
+          "13/05/2027",
+          "10:00",
+          "11:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-21T12:18:58+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122373164@codex",
+      "summary": "EPIDEMIOLOGY (EPIDEMIOLOGY AND BIOSTATISTICS)",
+      "start": "2027-05-14T10:00:00+02:00",
+      "end": "2027-05-14T11:30:00+02:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002359\nIntegrated course code: A002258\nIntegrated course: EPIDEMIOLOGY AND BIOSTATISTICS\nTeacher: BOCCIA STEFANIA\nSource date: 14/05/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122373164",
+      "source_date": "14/05/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002359",
+        "codiceCorsoIntegrato": "A002258",
+        "idLezione": 122030405,
+        "idCalendarioAula": 122373164,
+        "matchKey": [
+          "A002359",
+          "14/05/2027",
+          "10:00",
+          "11:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-21T12:18:58+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122373168@codex",
+      "summary": "EPIDEMIOLOGY (EPIDEMIOLOGY AND BIOSTATISTICS)",
+      "start": "2027-05-18T10:45:00+02:00",
+      "end": "2027-05-18T11:30:00+02:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002359\nIntegrated course code: A002258\nIntegrated course: EPIDEMIOLOGY AND BIOSTATISTICS\nTeacher: BOCCIA STEFANIA\nSource date: 18/05/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 00:45\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122373168",
+      "source_date": "18/05/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002359",
+        "codiceCorsoIntegrato": "A002258",
+        "idLezione": 122030405,
+        "idCalendarioAula": 122373168,
+        "matchKey": [
+          "A002359",
+          "18/05/2027",
+          "10:45",
+          "11:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-21T12:18:58+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122373175@codex",
+      "summary": "EPIDEMIOLOGY PRACTICALS (EPIDEMIOLOGY AND BIOSTATISTICS)",
+      "start": "2027-05-18T11:45:00+02:00",
+      "end": "2027-05-18T12:30:00+02:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002360\nIntegrated course code: A002258\nIntegrated course: EPIDEMIOLOGY AND BIOSTATISTICS\nTeacher: BOCCIA STEFANIA\nSource date: 18/05/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 00:45\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122373175",
+      "source_date": "18/05/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002360",
+        "codiceCorsoIntegrato": "A002258",
+        "idLezione": 122030401,
+        "idCalendarioAula": 122373175,
+        "matchKey": [
+          "A002360",
+          "18/05/2027",
+          "11:45",
+          "12:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-21T12:18:58+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122373018@codex",
+      "summary": "BIOSTATISTICS (EPIDEMIOLOGY AND BIOSTATISTICS)",
+      "start": "2027-05-20T10:00:00+02:00",
+      "end": "2027-05-20T10:45:00+02:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002363\nIntegrated course code: A002258\nIntegrated course: EPIDEMIOLOGY AND BIOSTATISTICS\nTeacher: PASTORINO ROBERTA\nSource date: 20/05/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 00:45\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122373018",
+      "source_date": "20/05/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002363",
+        "codiceCorsoIntegrato": "A002258",
+        "idLezione": 121222927,
+        "idCalendarioAula": 122373018,
+        "matchKey": [
+          "A002363",
+          "20/05/2027",
+          "10:00",
+          "10:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-21T12:18:58+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122373057@codex",
+      "summary": "BIOSTATISTICS PRACTICALS (EPIDEMIOLOGY AND BIOSTATISTICS)",
+      "start": "2027-05-20T10:45:00+02:00",
+      "end": "2027-05-20T11:30:00+02:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002364\nIntegrated course code: A002258\nIntegrated course: EPIDEMIOLOGY AND BIOSTATISTICS\nTeacher: PASTORINO ROBERTA\nSource date: 20/05/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 00:45\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122373057",
+      "source_date": "20/05/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002364",
+        "codiceCorsoIntegrato": "A002258",
+        "idLezione": 121323651,
+        "idCalendarioAula": 122373057,
+        "matchKey": [
+          "A002364",
+          "20/05/2027",
+          "10:45",
+          "11:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-21T12:18:58+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122373179@codex",
+      "summary": "EPIDEMIOLOGY PRACTICALS (EPIDEMIOLOGY AND BIOSTATISTICS)",
+      "start": "2027-05-21T10:00:00+02:00",
+      "end": "2027-05-21T11:30:00+02:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002360\nIntegrated course code: A002258\nIntegrated course: EPIDEMIOLOGY AND BIOSTATISTICS\nTeacher: BOCCIA STEFANIA\nSource date: 21/05/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122373179",
+      "source_date": "21/05/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002360",
+        "codiceCorsoIntegrato": "A002258",
+        "idLezione": 122030401,
+        "idCalendarioAula": 122373179,
+        "matchKey": [
+          "A002360",
+          "21/05/2027",
+          "10:00",
+          "11:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-21T12:18:58+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122373116@codex",
+      "summary": "INFORMATICS 2 (EPIDEMIOLOGY AND BIOSTATISTICS)",
+      "start": "2027-05-25T10:45:00+02:00",
+      "end": "2027-05-25T12:15:00+02:00",
+      "location": "Giovanni XXIII - 2",
+      "description": "Course code: A002362\nIntegrated course code: A002258\nIntegrated course: EPIDEMIOLOGY AND BIOSTATISTICS\nTeacher: ZORMPAS PETRIDIS KONSTANTINOS\nSource date: 25/05/2027\nBuilding: Giovanni XXIII\nRoom: 2\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122373116",
+      "source_date": "25/05/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002362",
+        "codiceCorsoIntegrato": "A002258",
+        "idLezione": 121323650,
+        "idCalendarioAula": 122373116,
+        "matchKey": [
+          "A002362",
+          "25/05/2027",
+          "10:45",
+          "12:15"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-21T12:18:58+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122373120@codex",
+      "summary": "INFORMATICS 2 (EPIDEMIOLOGY AND BIOSTATISTICS)",
+      "start": "2027-05-27T10:00:00+02:00",
+      "end": "2027-05-27T11:30:00+02:00",
+      "location": "Giovanni XXIII - 2",
+      "description": "Course code: A002362\nIntegrated course code: A002258\nIntegrated course: EPIDEMIOLOGY AND BIOSTATISTICS\nTeacher: ZORMPAS PETRIDIS KONSTANTINOS\nSource date: 27/05/2027\nBuilding: Giovanni XXIII\nRoom: 2\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122373120",
+      "source_date": "27/05/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002362",
+        "codiceCorsoIntegrato": "A002258",
+        "idLezione": 121323650,
+        "idCalendarioAula": 122373120,
+        "matchKey": [
+          "A002362",
+          "27/05/2027",
+          "10:00",
+          "11:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-21T12:18:58+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122373045@codex",
+      "summary": "BIOSTATISTICS PRACTICALS (EPIDEMIOLOGY AND BIOSTATISTICS)",
+      "start": "2027-05-28T10:00:00+02:00",
+      "end": "2027-05-28T11:30:00+02:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002364\nIntegrated course code: A002258\nIntegrated course: EPIDEMIOLOGY AND BIOSTATISTICS\nTeacher: PASTORINO ROBERTA\nSource date: 28/05/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122373045",
+      "source_date": "28/05/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002364",
+        "codiceCorsoIntegrato": "A002258",
+        "idLezione": 121323651,
+        "idCalendarioAula": 122373045,
+        "matchKey": [
+          "A002364",
+          "28/05/2027",
+          "10:00",
+          "11:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-21T12:18:58+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122373049@codex",
+      "summary": "BIOSTATISTICS PRACTICALS (EPIDEMIOLOGY AND BIOSTATISTICS)",
+      "start": "2027-06-01T11:45:00+02:00",
+      "end": "2027-06-01T12:30:00+02:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002364\nIntegrated course code: A002258\nIntegrated course: EPIDEMIOLOGY AND BIOSTATISTICS\nTeacher: PASTORINO ROBERTA\nSource date: 01/06/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 00:45\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122373049",
+      "source_date": "01/06/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002364",
+        "codiceCorsoIntegrato": "A002258",
+        "idLezione": 121323651,
+        "idCalendarioAula": 122373049,
+        "matchKey": [
+          "A002364",
+          "01/06/2027",
+          "11:45",
+          "12:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-21T12:18:58+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122373183@codex",
+      "summary": "EPIDEMIOLOGY PRACTICALS (EPIDEMIOLOGY AND BIOSTATISTICS)",
+      "start": "2027-06-03T10:00:00+02:00",
+      "end": "2027-06-03T11:30:00+02:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002360\nIntegrated course code: A002258\nIntegrated course: EPIDEMIOLOGY AND BIOSTATISTICS\nTeacher: BOCCIA STEFANIA\nSource date: 03/06/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122373183",
+      "source_date": "03/06/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002360",
+        "codiceCorsoIntegrato": "A002258",
+        "idLezione": 122030401,
+        "idCalendarioAula": 122373183,
+        "matchKey": [
+          "A002360",
+          "03/06/2027",
+          "10:00",
+          "11:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-21T12:18:58+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122373124@codex",
+      "summary": "INFORMATICS 2 (EPIDEMIOLOGY AND BIOSTATISTICS)",
+      "start": "2027-06-04T10:00:00+02:00",
+      "end": "2027-06-04T11:30:00+02:00",
+      "location": "Giovanni XXIII - 2",
+      "description": "Course code: A002362\nIntegrated course code: A002258\nIntegrated course: EPIDEMIOLOGY AND BIOSTATISTICS\nTeacher: ZORMPAS PETRIDIS KONSTANTINOS\nSource date: 04/06/2027\nBuilding: Giovanni XXIII\nRoom: 2\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122373124",
+      "source_date": "04/06/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002362",
+        "codiceCorsoIntegrato": "A002258",
+        "idLezione": 121323650,
+        "idCalendarioAula": 122373124,
+        "matchKey": [
+          "A002362",
+          "04/06/2027",
+          "10:00",
+          "11:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-21T12:18:58+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122373053@codex",
+      "summary": "BIOSTATISTICS PRACTICALS (EPIDEMIOLOGY AND BIOSTATISTICS)",
+      "start": "2027-06-08T11:45:00+02:00",
+      "end": "2027-06-08T13:15:00+02:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002364\nIntegrated course code: A002258\nIntegrated course: EPIDEMIOLOGY AND BIOSTATISTICS\nTeacher: PASTORINO ROBERTA\nSource date: 08/06/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122373053",
+      "source_date": "08/06/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002364",
+        "codiceCorsoIntegrato": "A002258",
+        "idLezione": 121323651,
+        "idCalendarioAula": 122373053,
+        "matchKey": [
+          "A002364",
+          "08/06/2027",
+          "11:45",
+          "13:15"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-21T12:18:58+00:00"
+    },
+    {
       "uid": "unicatt-lesson-occurrence-122369754@codex",
       "summary": "MEDICAL ANTHROPOLOGY (HISTORY OF MEDICINE AND ANTROPOLOGY)",
       "start": "2027-06-09T11:45:00+02:00",
@@ -8974,6 +10214,68 @@
       },
       "sequence": 0,
       "last_modified_utc": "2026-12-17T14:10:25+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122373187@codex",
+      "summary": "EPIDEMIOLOGY PRACTICALS (EPIDEMIOLOGY AND BIOSTATISTICS)",
+      "start": "2027-06-10T10:00:00+02:00",
+      "end": "2027-06-10T10:45:00+02:00",
+      "location": "Giovanni XXIII - 6",
+      "description": "Course code: A002360\nIntegrated course code: A002258\nIntegrated course: EPIDEMIOLOGY AND BIOSTATISTICS\nTeacher: BOCCIA STEFANIA\nSource date: 10/06/2027\nBuilding: Giovanni XXIII\nRoom: 6\nDuration: 00:45\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122373187",
+      "source_date": "10/06/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002360",
+        "codiceCorsoIntegrato": "A002258",
+        "idLezione": 122030401,
+        "idCalendarioAula": 122373187,
+        "matchKey": [
+          "A002360",
+          "10/06/2027",
+          "10:00",
+          "10:45"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-21T12:18:58+00:00"
+    },
+    {
+      "uid": "unicatt-lesson-occurrence-122373128@codex",
+      "summary": "INFORMATICS 2 (EPIDEMIOLOGY AND BIOSTATISTICS)",
+      "start": "2027-06-11T10:00:00+02:00",
+      "end": "2027-06-11T11:30:00+02:00",
+      "location": "Giovanni XXIII - 2",
+      "description": "Course code: A002362\nIntegrated course code: A002258\nIntegrated course: EPIDEMIOLOGY AND BIOSTATISTICS\nTeacher: ZORMPAS PETRIDIS KONSTANTINOS\nSource date: 11/06/2027\nBuilding: Giovanni XXIII\nRoom: 2\nDuration: 01:30\nSource: https://secure.unicatt.it/didatticaweb2/ps/lezioni/\nSource kind: lesson\nRoom change: no\nExtra lesson: no\nSuspended: no\nExercise: no",
+      "status": null,
+      "source_kind": "lesson",
+      "source_record_id": "122373128",
+      "source_date": "11/06/2027",
+      "metadata": {
+        "codiceInsegnamento": "A002362",
+        "codiceCorsoIntegrato": "A002258",
+        "idLezione": 121323650,
+        "idCalendarioAula": 122373128,
+        "matchKey": [
+          "A002362",
+          "11/06/2027",
+          "10:00",
+          "11:30"
+        ],
+        "flags": {
+          "room_change": false,
+          "extra_lesson": false,
+          "suspension": false
+        }
+      },
+      "sequence": 0,
+      "last_modified_utc": "2026-12-21T12:18:58+00:00"
     }
   ]
 }
