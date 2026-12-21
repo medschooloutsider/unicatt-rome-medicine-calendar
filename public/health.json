@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "observed_at_utc": "2026-12-21T12:19:35+00:00",
+  "observed_at_utc": "2026-12-21T13:43:55+00:00",
   "freshness_lease": {
     "max_age_seconds": 2700,
-    "expires_at_utc": "2026-12-21T13:03:58+00:00",
+    "expires_at_utc": "2026-12-21T14:28:20+00:00",
     "feed_count": 14
   },
   "results": [
@@ -84,7 +84,7 @@
       "event_count": 13,
       "alerts": [
         {
-          "type": "possible_cancellation",
+          "type": "confirmed_cancellation",
           "uid": "unicatt-exam-occurrence-0ab4c063cfecffb736c65f80e1789ece1bf36a67@codex",
           "summary": "PUBLIC HEALTH RESIDENCY - APPELLO D'ESAME",
           "event": {
@@ -93,8 +93,8 @@
             "start": "2027-02-02T09:00:00+01:00",
             "end": "2027-02-02T11:00:00+01:00",
             "location": "Policlinico - 616",
-            "description": "Course code: ML0186\nTeacher: OLIVA ANTONIO\nExam type: APPELLO D'ESAME\nSource date: 02/02/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/\n\nCalendar reliability note: tentative because one valid upstream snapshot omitted this future event; awaiting confirmation.",
-            "status": "TENTATIVE",
+            "description": "Course code: ML0186\nTeacher: OLIVA ANTONIO\nExam type: APPELLO D'ESAME\nSource date: 02/02/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/\n\nCalendar reliability note: cancelled after two consecutive valid upstream snapshots omitted this future event.",
+            "status": "CANCELLED",
             "source_kind": "exam",
             "source_record_id": "122314876",
             "source_date": "02/02/2027",
@@ -104,10 +104,10 @@
               "idEsame": 121103452,
               "examType": "APPELLO D'ESAME"
             },
-            "sequence": 0,
-            "last_modified_utc": "2026-12-19T13:00:39+00:00"
+            "sequence": 1,
+            "last_modified_utc": "2026-12-21T12:19:33+00:00"
           },
-          "reason": "one valid upstream snapshot omitted this future event; awaiting confirmation"
+          "reason": "two consecutive valid upstream snapshots omitted this future event"
         }
       ]
     },

@@ -89,6 +89,13 @@
       "sent_at_utc": "2026-11-06T15:32:37+00:00",
       "type": "confirmed_cancellation"
     },
+    "calendar-45fab46a223d6fcae8acec5d": {
+      "feed_id": "year5-exams",
+      "incident_key": null,
+      "message_id": 83,
+      "sent_at_utc": "2026-12-21T13:43:56+00:00",
+      "type": "confirmed_cancellation"
+    },
     "calendar-531b7778cb59aec1fffdac88": {
       "feed_id": "year2-exams",
       "incident_key": null,
@@ -504,6 +511,6 @@
       "type": "publication_recovered"
     }
   },
-  "updated_at_utc": "2026-12-21T11:30:02+00:00",
+  "updated_at_utc": "2026-12-21T13:43:56+00:00",
   "version": 1
 }

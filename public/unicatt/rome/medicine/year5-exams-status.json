@@ -1,18 +1,18 @@
 {
   "feed_id": "year5-exams",
   "calendar_name": "UCSC Rome Medicine Year 5 Exams",
-  "generated_at_utc": "2026-12-21T12:19:33+00:00",
-  "last_successful_fetch_at_utc": "2026-12-21T12:19:33+00:00",
-  "last_publication_at_utc": "2026-12-21T12:19:33+00:00",
+  "generated_at_utc": "2026-12-21T13:43:54+00:00",
+  "last_successful_fetch_at_utc": "2026-12-21T13:43:54+00:00",
+  "last_publication_at_utc": "2026-12-21T13:43:54+00:00",
   "freshness_lease": {
     "max_age_seconds": 2700,
-    "issued_at_utc": "2026-12-21T12:19:33+00:00",
-    "expires_at_utc": "2026-12-21T13:04:33+00:00"
+    "issued_at_utc": "2026-12-21T13:43:54+00:00",
+    "expires_at_utc": "2026-12-21T14:28:54+00:00"
   },
   "generated_age_seconds": 0,
   "event_count": 13,
-  "cancelled_count": 0,
-  "tentative_count": 1,
+  "cancelled_count": 1,
+  "tentative_count": 0,
   "source_counts": {
     "base_exams": 12
   },
@@ -28,7 +28,7 @@
   ],
   "source_snapshot_hash": "6ef5e90d274c380e01bb4647dc135310b72c4526bf87339d4c4ee706b78ba3b0",
   "last_published_source_snapshot_hash": "6ef5e90d274c380e01bb4647dc135310b72c4526bf87339d4c4ee706b78ba3b0",
-  "content_hash": "6446cdfee42d8b7399e89a648d5bddc9f2bc0f0708f3e7cdfa21a5db156a7319",
+  "content_hash": "b79d80a16bf24d81506ae9adf84ef82e41dd3a25479a131391c528fc4d6fcd3d",
   "publication_mode": "github-pages-static",
   "dynamic_refresh": "GitHub Actions poller; no Vercel Blob dependency",
   "health": "healthy",
@@ -38,7 +38,7 @@
   "last_error": null,
   "alerts": [
     {
-      "type": "possible_cancellation",
+      "type": "confirmed_cancellation",
       "uid": "unicatt-exam-occurrence-0ab4c063cfecffb736c65f80e1789ece1bf36a67@codex",
       "summary": "PUBLIC HEALTH RESIDENCY - APPELLO D'ESAME",
       "event": {
@@ -47,8 +47,8 @@
         "start": "2027-02-02T09:00:00+01:00",
         "end": "2027-02-02T11:00:00+01:00",
         "location": "Policlinico - 616",
-        "description": "Course code: ML0186\nTeacher: OLIVA ANTONIO\nExam type: APPELLO D'ESAME\nSource date: 02/02/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/\n\nCalendar reliability note: tentative because one valid upstream snapshot omitted this future event; awaiting confirmation.",
-        "status": "TENTATIVE",
+        "description": "Course code: ML0186\nTeacher: OLIVA ANTONIO\nExam type: APPELLO D'ESAME\nSource date: 02/02/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/\n\nCalendar reliability note: cancelled after two consecutive valid upstream snapshots omitted this future event.",
+        "status": "CANCELLED",
         "source_kind": "exam",
         "source_record_id": "122314876",
         "source_date": "02/02/2027",
@@ -58,10 +58,10 @@
           "idEsame": 121103452,
           "examType": "APPELLO D'ESAME"
         },
-        "sequence": 0,
-        "last_modified_utc": "2026-12-19T13:00:39+00:00"
+        "sequence": 1,
+        "last_modified_utc": "2026-12-21T12:19:33+00:00"
       },
-      "reason": "one valid upstream snapshot omitted this future event; awaiting confirmation"
+      "reason": "two consecutive valid upstream snapshots omitted this future event"
     }
   ],
   "retention_policy": "Entries are NOT erased as days pass. Past entries remain in place indefinitely for future audit. Corrections and cancellations retain event identity; no rolling date cutoff is permitted for this or any future station.",
@@ -112,8 +112,8 @@
       "start": "2027-02-02T09:00:00+01:00",
       "end": "2027-02-02T11:00:00+01:00",
       "location": "Policlinico - 616",
-      "description": "Course code: ML0186\nTeacher: OLIVA ANTONIO\nExam type: APPELLO D'ESAME\nSource date: 02/02/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/\n\nCalendar reliability note: tentative because one valid upstream snapshot omitted this future event; awaiting confirmation.",
-      "status": "TENTATIVE",
+      "description": "Course code: ML0186\nTeacher: OLIVA ANTONIO\nExam type: APPELLO D'ESAME\nSource date: 02/02/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/\n\nCalendar reliability note: cancelled after two consecutive valid upstream snapshots omitted this future event.",
+      "status": "CANCELLED",
       "source_kind": "exam",
       "source_record_id": "122314876",
       "source_date": "02/02/2027",
@@ -123,8 +123,8 @@
         "idEsame": 121103452,
         "examType": "APPELLO D'ESAME"
       },
-      "sequence": 1,
-      "last_modified_utc": "2026-12-21T12:19:33+00:00"
+      "sequence": 2,
+      "last_modified_utc": "2026-12-21T13:43:54+00:00"
     },
     {
       "uid": "unicatt-exam-occurrence-19059b7fe297f475a9458246809bc80cf34f6c80@codex",

@@ -1,0 +1,29 @@
+{
+  "feed_id": "year5-exams",
+  "timezone_id": "Europe/Rome",
+  "observed_at_utc": "2026-12-21T13:43:55+00:00",
+  "type": "confirmed_cancellation",
+  "uid": "unicatt-exam-occurrence-0ab4c063cfecffb736c65f80e1789ece1bf36a67@codex",
+  "summary": "PUBLIC HEALTH RESIDENCY - APPELLO D'ESAME",
+  "event": {
+    "uid": "unicatt-exam-occurrence-0ab4c063cfecffb736c65f80e1789ece1bf36a67@codex",
+    "summary": "PUBLIC HEALTH RESIDENCY - APPELLO D'ESAME",
+    "start": "2027-02-02T09:00:00+01:00",
+    "end": "2027-02-02T11:00:00+01:00",
+    "location": "Policlinico - 616",
+    "description": "Course code: ML0186\nTeacher: OLIVA ANTONIO\nExam type: APPELLO D'ESAME\nSource date: 02/02/2027\nBuilding: Policlinico\nRoom: 616\nDuration: 02:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/\n\nCalendar reliability note: cancelled after two consecutive valid upstream snapshots omitted this future event.",
+    "status": "CANCELLED",
+    "source_kind": "exam",
+    "source_record_id": "122314876",
+    "source_date": "02/02/2027",
+    "metadata": {
+      "codiceInsegnamento": "ML0186",
+      "codiceCorsoIntegrato": null,
+      "idEsame": 121103452,
+      "examType": "APPELLO D'ESAME"
+    },
+    "sequence": 1,
+    "last_modified_utc": "2026-12-21T12:19:33+00:00"
+  },
+  "reason": "two consecutive valid upstream snapshots omitted this future event"
+}
