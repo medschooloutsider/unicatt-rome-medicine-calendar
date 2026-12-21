@@ -1,18 +1,18 @@
 {
   "feed_id": "year4-exams",
   "calendar_name": "UCSC Rome Medicine Year 4 Exams",
-  "generated_at_utc": "2026-12-21T10:40:48+00:00",
-  "last_successful_fetch_at_utc": "2026-12-21T10:40:48+00:00",
-  "last_publication_at_utc": "2026-12-21T10:40:48+00:00",
+  "generated_at_utc": "2026-12-21T11:30:00+00:00",
+  "last_successful_fetch_at_utc": "2026-12-21T11:30:00+00:00",
+  "last_publication_at_utc": "2026-12-21T11:30:00+00:00",
   "freshness_lease": {
     "max_age_seconds": 2700,
-    "issued_at_utc": "2026-12-21T10:40:48+00:00",
-    "expires_at_utc": "2026-12-21T11:25:48+00:00"
+    "issued_at_utc": "2026-12-21T11:30:00+00:00",
+    "expires_at_utc": "2026-12-21T12:15:00+00:00"
   },
   "generated_age_seconds": 0,
   "event_count": 13,
-  "cancelled_count": 0,
-  "tentative_count": 1,
+  "cancelled_count": 1,
+  "tentative_count": 0,
   "source_counts": {
     "base_exams": 12
   },
@@ -28,7 +28,7 @@
   ],
   "source_snapshot_hash": "00c1ddd36e8ce1d33c10c72feb1415adb87d879764392ae9af01ccbdbbdb863a",
   "last_published_source_snapshot_hash": "00c1ddd36e8ce1d33c10c72feb1415adb87d879764392ae9af01ccbdbbdb863a",
-  "content_hash": "e3f27eda0004d66dc9eb1f26d5e221d100e7d3bc5e064c01572e78cc8fea195b",
+  "content_hash": "2c59c19a745182f50798f4946fe1ca40c11d51ec0a4b47376b5292f86157bf6d",
   "publication_mode": "github-pages-static",
   "dynamic_refresh": "GitHub Actions poller; no Vercel Blob dependency",
   "health": "healthy",
@@ -38,7 +38,7 @@
   "last_error": null,
   "alerts": [
     {
-      "type": "possible_cancellation",
+      "type": "confirmed_cancellation",
       "uid": "unicatt-exam-occurrence-98ddf6f1d26c123bf1a22d4db2f7994cbe9ed9b8@codex",
       "summary": "CLINICAL CENTER RESIDENCY I - APPELLO D'ESAME",
       "event": {
@@ -47,8 +47,8 @@
         "start": "2027-02-02T09:00:00+01:00",
         "end": "2027-02-02T12:00:00+01:00",
         "location": "Policlinico - 615",
-        "description": "Course code: ML0135\nTeacher: RAFFAELLI MARCO\nExam type: APPELLO D'ESAME\nSource date: 02/02/2027\nBuilding: Policlinico\nRoom: 615\nDuration: 03:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/\n\nCalendar reliability note: tentative because one valid upstream snapshot omitted this future event; awaiting confirmation.",
-        "status": "TENTATIVE",
+        "description": "Course code: ML0135\nTeacher: RAFFAELLI MARCO\nExam type: APPELLO D'ESAME\nSource date: 02/02/2027\nBuilding: Policlinico\nRoom: 615\nDuration: 03:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/\n\nCalendar reliability note: cancelled after two consecutive valid upstream snapshots omitted this future event.",
+        "status": "CANCELLED",
         "source_kind": "exam",
         "source_record_id": "122315920",
         "source_date": "02/02/2027",
@@ -58,10 +58,10 @@
           "idEsame": 121102864,
           "examType": "APPELLO D'ESAME"
         },
-        "sequence": 0,
-        "last_modified_utc": "2026-12-19T13:00:38+00:00"
+        "sequence": 1,
+        "last_modified_utc": "2026-12-21T10:40:48+00:00"
       },
-      "reason": "one valid upstream snapshot omitted this future event; awaiting confirmation"
+      "reason": "two consecutive valid upstream snapshots omitted this future event"
     }
   ],
   "retention_policy": "Entries are NOT erased as days pass. Past entries remain in place indefinitely for future audit. Corrections and cancellations retain event identity; no rolling date cutoff is permitted for this or any future station.",
@@ -152,8 +152,8 @@
       "start": "2027-02-02T09:00:00+01:00",
       "end": "2027-02-02T12:00:00+01:00",
       "location": "Policlinico - 615",
-      "description": "Course code: ML0135\nTeacher: RAFFAELLI MARCO\nExam type: APPELLO D'ESAME\nSource date: 02/02/2027\nBuilding: Policlinico\nRoom: 615\nDuration: 03:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/\n\nCalendar reliability note: tentative because one valid upstream snapshot omitted this future event; awaiting confirmation.",
-      "status": "TENTATIVE",
+      "description": "Course code: ML0135\nTeacher: RAFFAELLI MARCO\nExam type: APPELLO D'ESAME\nSource date: 02/02/2027\nBuilding: Policlinico\nRoom: 615\nDuration: 03:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/\n\nCalendar reliability note: cancelled after two consecutive valid upstream snapshots omitted this future event.",
+      "status": "CANCELLED",
       "source_kind": "exam",
       "source_record_id": "122315920",
       "source_date": "02/02/2027",
@@ -163,8 +163,8 @@
         "idEsame": 121102864,
         "examType": "APPELLO D'ESAME"
       },
-      "sequence": 1,
-      "last_modified_utc": "2026-12-21T10:40:48+00:00"
+      "sequence": 2,
+      "last_modified_utc": "2026-12-21T11:30:00+00:00"
     },
     {
       "uid": "unicatt-exam-occurrence-f3aa976bb2d793347fa7b1fe925d2c6311f95132@codex",
