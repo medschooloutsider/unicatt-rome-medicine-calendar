@@ -212,6 +212,13 @@
       "sent_at_utc": "2026-12-15T02:10:26+00:00",
       "type": "heartbeat"
     },
+    "heartbeat-2026-W52": {
+      "feed_id": "all",
+      "incident_key": null,
+      "message_id": 84,
+      "sent_at_utc": "2026-12-21T15:46:18+00:00",
+      "type": "heartbeat"
+    },
     "sentinel-issue-": {
       "feed_id": "all",
       "message_id": 9,
@@ -511,6 +518,6 @@
       "type": "publication_recovered"
     }
   },
-  "updated_at_utc": "2026-12-21T13:43:56+00:00",
+  "updated_at_utc": "2026-12-21T15:46:18+00:00",
   "version": 1
 }
