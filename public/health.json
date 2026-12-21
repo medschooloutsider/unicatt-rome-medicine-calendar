@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "observed_at_utc": "2026-12-21T07:41:17+00:00",
+  "observed_at_utc": "2026-12-21T08:30:01+00:00",
   "freshness_lease": {
     "max_age_seconds": 2700,
-    "expires_at_utc": "2026-12-21T08:25:44+00:00",
+    "expires_at_utc": "2026-12-21T09:14:31+00:00",
     "feed_count": 14
   },
   "results": [
@@ -53,7 +53,7 @@
       "feed_id": "year5-lessons",
       "ok": true,
       "health": "healthy",
-      "event_count": 63,
+      "event_count": 64,
       "alerts": []
     },
     {
