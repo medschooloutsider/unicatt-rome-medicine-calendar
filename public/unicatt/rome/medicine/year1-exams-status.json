@@ -1,20 +1,20 @@
 {
   "feed_id": "year1-exams",
   "calendar_name": "UCSC Rome Medicine Year 1 Exams",
-  "generated_at_utc": "2026-12-22T16:55:10+00:00",
-  "last_successful_fetch_at_utc": "2026-12-22T16:55:10+00:00",
-  "last_publication_at_utc": "2026-12-22T16:55:10+00:00",
+  "generated_at_utc": "2026-12-22T17:48:30+00:00",
+  "last_successful_fetch_at_utc": "2026-12-22T17:48:30+00:00",
+  "last_publication_at_utc": "2026-12-22T17:48:30+00:00",
   "freshness_lease": {
     "max_age_seconds": 2700,
-    "issued_at_utc": "2026-12-22T16:55:10+00:00",
-    "expires_at_utc": "2026-12-22T17:40:10+00:00"
+    "issued_at_utc": "2026-12-22T17:48:30+00:00",
+    "expires_at_utc": "2026-12-22T18:33:30+00:00"
   },
   "generated_age_seconds": 0,
   "event_count": 105,
   "cancelled_count": 6,
   "tentative_count": 0,
   "source_counts": {
-    "base_exams": 90
+    "base_exams": 89
   },
   "source_payload": {
     "codiceSede": "RM",
@@ -26,9 +26,9 @@
   "source_urls": [
     "https://secure.unicatt.it/didatticaweb2/ps/esami/"
   ],
-  "source_snapshot_hash": "11cbd9089602b6a4053d87885383c36be04c81c8da78527e79758f3122cd4002",
-  "last_published_source_snapshot_hash": "11cbd9089602b6a4053d87885383c36be04c81c8da78527e79758f3122cd4002",
-  "content_hash": "131c41749e1ffcb9a628c2ec355e43bb3ace03e8fa05204948a224e5e97d101f",
+  "source_snapshot_hash": "2a94164e53aada60670581e3326a5d4b95dce6deee2321b68136b52f18a686e8",
+  "last_published_source_snapshot_hash": "2a94164e53aada60670581e3326a5d4b95dce6deee2321b68136b52f18a686e8",
+  "content_hash": "fc1deb9b25ad3639802d0a9e654af7736f0d405834a3a3b9a26446b94b4cdfbc",
   "publication_mode": "github-pages-static",
   "dynamic_refresh": "GitHub Actions poller; no Vercel Blob dependency",
   "health": "healthy",
@@ -2105,7 +2105,7 @@
       "start": "2026-12-21T08:30:00+01:00",
       "end": "2026-12-21T12:30:00+01:00",
       "location": "",
-      "description": "Course code: ML000212\nTeacher: PAGLIARINI VITTORIA\nSource date: 21/12/2026\nDuration: 04:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/",
+      "description": "Course code: ML000212\nTeacher: PAGLIARINI VITTORIA\nSource date: 21/12/2026\nDuration: 04:00\nSource: https://secure.unicatt.it/didatticaweb2/ps/esami/\n\nCalendar reliability note: retained because the event is past and absent from the upstream snapshot.",
       "status": null,
       "source_kind": "exam",
       "source_record_id": "120043430",
@@ -2116,8 +2116,8 @@
         "idEsame": 120043430,
         "examType": null
       },
-      "sequence": 0,
-      "last_modified_utc": "2026-12-22T15:58:26+00:00"
+      "sequence": 1,
+      "last_modified_utc": "2026-12-22T17:48:30+00:00"
     },
     {
       "uid": "unicatt-exam-occurrence-df93c83bbc36abfca657909c1ead6db56b901de7@codex",
