@@ -1,13 +1,13 @@
 {
   "feed_id": "year2-lessons",
   "calendar_name": "UCSC Rome Medicine Year 2 Lessons",
-  "generated_at_utc": "2026-12-22T03:38:26+00:00",
-  "last_successful_fetch_at_utc": "2026-12-22T03:38:26+00:00",
-  "last_publication_at_utc": "2026-12-22T03:38:26+00:00",
+  "generated_at_utc": "2026-12-22T04:29:54+00:00",
+  "last_successful_fetch_at_utc": "2026-12-22T04:29:54+00:00",
+  "last_publication_at_utc": "2026-12-22T04:29:54+00:00",
   "freshness_lease": {
     "max_age_seconds": 2700,
-    "issued_at_utc": "2026-12-22T03:38:26+00:00",
-    "expires_at_utc": "2026-12-22T04:23:26+00:00"
+    "issued_at_utc": "2026-12-22T04:29:54+00:00",
+    "expires_at_utc": "2026-12-22T05:14:54+00:00"
   },
   "generated_age_seconds": 0,
   "event_count": 364,
@@ -35,7 +35,7 @@
   ],
   "source_snapshot_hash": "050bda5264cc6e74ad809fb8f95ca65029ef82b64e7fecf68e307d3d33fdfa32",
   "last_published_source_snapshot_hash": "050bda5264cc6e74ad809fb8f95ca65029ef82b64e7fecf68e307d3d33fdfa32",
-  "content_hash": "b29a45b9bebd47d6d644dfcea80d3056128cd77b36c02024114c309aa39f5e3a",
+  "content_hash": "0e2d745416d7fa07e206fac7a3572246b7464d572f6478bd516c6a25b7bb918d",
   "publication_mode": "github-pages-static",
   "dynamic_refresh": "GitHub Actions poller; no Vercel Blob dependency",
   "health": "healthy",
