@@ -1,13 +1,13 @@
 {
   "feed_id": "italy-holidays",
   "calendar_name": "Italy Holidays",
-  "generated_at_utc": "2026-12-25T08:38:06+00:00",
-  "last_successful_fetch_at_utc": "2026-12-25T08:38:06+00:00",
-  "last_publication_at_utc": "2026-12-25T08:38:06+00:00",
+  "generated_at_utc": "2026-12-25T09:27:44+00:00",
+  "last_successful_fetch_at_utc": "2026-12-25T09:27:44+00:00",
+  "last_publication_at_utc": "2026-12-25T09:27:44+00:00",
   "freshness_lease": {
     "max_age_seconds": 2700,
-    "issued_at_utc": "2026-12-25T08:38:06+00:00",
-    "expires_at_utc": "2026-12-25T09:23:06+00:00"
+    "issued_at_utc": "2026-12-25T09:27:44+00:00",
+    "expires_at_utc": "2026-12-25T10:12:44+00:00"
   },
   "generated_age_seconds": 0,
   "event_count": 89,
@@ -23,7 +23,7 @@
   ],
   "source_snapshot_hash": "e00cc54ec303a3a4811e18a35a175927ee1d82819022a82dfbcbab8909375d91",
   "last_published_source_snapshot_hash": "e00cc54ec303a3a4811e18a35a175927ee1d82819022a82dfbcbab8909375d91",
-  "content_hash": "7c19c53080e2b4a9790af516e0ddf8a10fe40cbc57bdf9e4763e1fa819659949",
+  "content_hash": "93da94c6d2f9d7b271cc75f7c77e9fcc74cea3cce49d12dff79d7c18f5c771e3",
   "publication_mode": "github-pages-static",
   "dynamic_refresh": "GitHub Actions poller; no Vercel Blob dependency",
   "health": "healthy",
