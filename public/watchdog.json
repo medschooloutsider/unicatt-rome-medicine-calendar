@@ -1,47 +1,47 @@
 {
   "ok": true,
-  "checked_at_utc": "2026-12-25T23:30:16+00:00",
+  "checked_at_utc": "2026-12-26T00:41:13+00:00",
   "failures": [],
   "feeds": {
     "year2-lessons": {
-      "source_age_seconds": 28,
-      "publication_age_seconds": 28,
-      "health": "healthy",
-      "last_error": null
-    },
-    "year2-exams": {
-      "source_age_seconds": 24,
-      "publication_age_seconds": 24,
-      "health": "healthy",
-      "last_error": null
-    },
-    "year1-exams": {
-      "source_age_seconds": 23,
-      "publication_age_seconds": 23,
-      "health": "healthy",
-      "last_error": null
-    },
-    "year1-lessons": {
       "source_age_seconds": 22,
       "publication_age_seconds": 22,
       "health": "healthy",
       "last_error": null
     },
-    "year3-lessons": {
+    "year2-exams": {
       "source_age_seconds": 18,
       "publication_age_seconds": 18,
       "health": "healthy",
       "last_error": null
     },
+    "year1-exams": {
+      "source_age_seconds": 17,
+      "publication_age_seconds": 17,
+      "health": "healthy",
+      "last_error": null
+    },
+    "year1-lessons": {
+      "source_age_seconds": 17,
+      "publication_age_seconds": 17,
+      "health": "healthy",
+      "last_error": null
+    },
+    "year3-lessons": {
+      "source_age_seconds": 13,
+      "publication_age_seconds": 13,
+      "health": "healthy",
+      "last_error": null
+    },
     "year4-lessons": {
-      "source_age_seconds": 11,
-      "publication_age_seconds": 11,
+      "source_age_seconds": 10,
+      "publication_age_seconds": 10,
       "health": "healthy",
       "last_error": null
     },
     "year5-lessons": {
-      "source_age_seconds": 8,
-      "publication_age_seconds": 8,
+      "source_age_seconds": 7,
+      "publication_age_seconds": 7,
       "health": "healthy",
       "last_error": null
     },
