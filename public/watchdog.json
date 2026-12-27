@@ -1,59 +1,59 @@
 {
   "ok": true,
-  "checked_at_utc": "2026-12-27T13:22:10+00:00",
+  "checked_at_utc": "2026-12-27T14:11:50+00:00",
   "failures": [],
   "feeds": {
     "year2-lessons": {
-      "source_age_seconds": 18,
-      "publication_age_seconds": 18,
+      "source_age_seconds": 36,
+      "publication_age_seconds": 36,
       "health": "healthy",
       "last_error": null
     },
     "year2-exams": {
-      "source_age_seconds": 15,
-      "publication_age_seconds": 15,
+      "source_age_seconds": 27,
+      "publication_age_seconds": 27,
       "health": "healthy",
       "last_error": null
     },
     "year1-exams": {
-      "source_age_seconds": 15,
-      "publication_age_seconds": 15,
+      "source_age_seconds": 26,
+      "publication_age_seconds": 26,
       "health": "healthy",
       "last_error": null
     },
     "year1-lessons": {
-      "source_age_seconds": 15,
-      "publication_age_seconds": 15,
+      "source_age_seconds": 23,
+      "publication_age_seconds": 23,
       "health": "healthy",
       "last_error": null
     },
     "year3-lessons": {
+      "source_age_seconds": 19,
+      "publication_age_seconds": 19,
+      "health": "healthy",
+      "last_error": null
+    },
+    "year4-lessons": {
       "source_age_seconds": 12,
       "publication_age_seconds": 12,
       "health": "healthy",
       "last_error": null
     },
-    "year4-lessons": {
+    "year5-lessons": {
       "source_age_seconds": 9,
       "publication_age_seconds": 9,
       "health": "healthy",
       "last_error": null
     },
-    "year5-lessons": {
-      "source_age_seconds": 7,
-      "publication_age_seconds": 7,
-      "health": "healthy",
-      "last_error": null
-    },
     "year6-lessons": {
-      "source_age_seconds": 4,
-      "publication_age_seconds": 4,
+      "source_age_seconds": 5,
+      "publication_age_seconds": 5,
       "health": "healthy",
       "last_error": null
     },
     "year3-exams": {
-      "source_age_seconds": 1,
-      "publication_age_seconds": 1,
+      "source_age_seconds": 2,
+      "publication_age_seconds": 2,
       "health": "healthy",
       "last_error": null
     },
@@ -70,8 +70,8 @@
       "last_error": null
     },
     "year6-exams": {
-      "source_age_seconds": 1,
-      "publication_age_seconds": 1,
+      "source_age_seconds": 0,
+      "publication_age_seconds": 0,
       "health": "healthy",
       "last_error": null
     },
