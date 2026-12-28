@@ -1,35 +1,35 @@
 {
   "ok": true,
-  "checked_at_utc": "2026-12-28T16:31:30+00:00",
+  "checked_at_utc": "2026-12-28T17:32:55+00:00",
   "failures": [],
   "feeds": {
     "year2-lessons": {
-      "source_age_seconds": 27,
-      "publication_age_seconds": 27,
+      "source_age_seconds": 34,
+      "publication_age_seconds": 34,
       "health": "healthy",
       "last_error": null
     },
     "year2-exams": {
-      "source_age_seconds": 23,
-      "publication_age_seconds": 23,
+      "source_age_seconds": 25,
+      "publication_age_seconds": 25,
       "health": "healthy",
       "last_error": null
     },
     "year1-exams": {
-      "source_age_seconds": 23,
-      "publication_age_seconds": 23,
+      "source_age_seconds": 25,
+      "publication_age_seconds": 25,
       "health": "healthy",
       "last_error": null
     },
     "year1-lessons": {
-      "source_age_seconds": 22,
-      "publication_age_seconds": 22,
+      "source_age_seconds": 24,
+      "publication_age_seconds": 24,
       "health": "healthy",
       "last_error": null
     },
     "year3-lessons": {
-      "source_age_seconds": 19,
-      "publication_age_seconds": 19,
+      "source_age_seconds": 17,
+      "publication_age_seconds": 17,
       "health": "healthy",
       "last_error": null
     },
@@ -40,8 +40,8 @@
       "last_error": null
     },
     "year5-lessons": {
-      "source_age_seconds": 9,
-      "publication_age_seconds": 9,
+      "source_age_seconds": 10,
+      "publication_age_seconds": 10,
       "health": "healthy",
       "last_error": null
     },
