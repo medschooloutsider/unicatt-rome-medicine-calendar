@@ -1,17 +1,17 @@
 {
   "ok": true,
-  "checked_at_utc": "2026-12-30T14:10:11+00:00",
+  "checked_at_utc": "2026-12-30T15:54:03+00:00",
   "failures": [],
   "feeds": {
     "year2-lessons": {
-      "source_age_seconds": 33,
-      "publication_age_seconds": 33,
+      "source_age_seconds": 32,
+      "publication_age_seconds": 32,
       "health": "healthy",
       "last_error": null
     },
     "year2-exams": {
-      "source_age_seconds": 24,
-      "publication_age_seconds": 24,
+      "source_age_seconds": 23,
+      "publication_age_seconds": 23,
       "health": "healthy",
       "last_error": null
     },
@@ -22,44 +22,44 @@
       "last_error": null
     },
     "year1-lessons": {
-      "source_age_seconds": 23,
-      "publication_age_seconds": 23,
+      "source_age_seconds": 17,
+      "publication_age_seconds": 17,
       "health": "healthy",
       "last_error": null
     },
     "year3-lessons": {
-      "source_age_seconds": 18,
-      "publication_age_seconds": 18,
-      "health": "healthy",
-      "last_error": null
-    },
-    "year4-lessons": {
       "source_age_seconds": 13,
       "publication_age_seconds": 13,
       "health": "healthy",
       "last_error": null
     },
-    "year5-lessons": {
+    "year4-lessons": {
       "source_age_seconds": 10,
       "publication_age_seconds": 10,
       "health": "healthy",
       "last_error": null
     },
+    "year5-lessons": {
+      "source_age_seconds": 7,
+      "publication_age_seconds": 7,
+      "health": "healthy",
+      "last_error": null
+    },
     "year6-lessons": {
-      "source_age_seconds": 6,
-      "publication_age_seconds": 6,
+      "source_age_seconds": 4,
+      "publication_age_seconds": 4,
       "health": "healthy",
       "last_error": null
     },
     "year3-exams": {
-      "source_age_seconds": 2,
-      "publication_age_seconds": 2,
+      "source_age_seconds": 1,
+      "publication_age_seconds": 1,
       "health": "healthy",
       "last_error": null
     },
     "year4-exams": {
-      "source_age_seconds": 2,
-      "publication_age_seconds": 2,
+      "source_age_seconds": 1,
+      "publication_age_seconds": 1,
       "health": "healthy",
       "last_error": null
     },
