@@ -1,71 +1,71 @@
 {
   "ok": true,
-  "checked_at_utc": "2026-12-31T21:42:08+00:00",
+  "checked_at_utc": "2027-01-01T00:27:39+00:00",
   "failures": [],
   "feeds": {
     "year2-lessons": {
-      "source_age_seconds": 41,
-      "publication_age_seconds": 41,
+      "source_age_seconds": 42,
+      "publication_age_seconds": 42,
       "health": "healthy",
       "last_error": null
     },
     "year2-exams": {
-      "source_age_seconds": 30,
-      "publication_age_seconds": 30,
+      "source_age_seconds": 31,
+      "publication_age_seconds": 31,
       "health": "healthy",
       "last_error": null
     },
     "year1-exams": {
-      "source_age_seconds": 30,
-      "publication_age_seconds": 30,
-      "health": "healthy",
-      "last_error": null
-    },
-    "year1-lessons": {
       "source_age_seconds": 29,
       "publication_age_seconds": 29,
       "health": "healthy",
       "last_error": null
     },
+    "year1-lessons": {
+      "source_age_seconds": 26,
+      "publication_age_seconds": 26,
+      "health": "healthy",
+      "last_error": null
+    },
     "year3-lessons": {
-      "source_age_seconds": 24,
-      "publication_age_seconds": 24,
+      "source_age_seconds": 22,
+      "publication_age_seconds": 22,
       "health": "healthy",
       "last_error": null
     },
     "year4-lessons": {
-      "source_age_seconds": 16,
-      "publication_age_seconds": 16,
+      "source_age_seconds": 15,
+      "publication_age_seconds": 15,
       "health": "healthy",
       "last_error": null
     },
     "year5-lessons": {
-      "source_age_seconds": 13,
-      "publication_age_seconds": 13,
+      "source_age_seconds": 11,
+      "publication_age_seconds": 11,
       "health": "healthy",
       "last_error": null
     },
     "year6-lessons": {
-      "source_age_seconds": 9,
-      "publication_age_seconds": 9,
+      "source_age_seconds": 8,
+      "publication_age_seconds": 8,
       "health": "healthy",
       "last_error": null
     },
     "year3-exams": {
-      "source_age_seconds": 5,
-      "publication_age_seconds": 5,
+      "source_age_seconds": 4,
+      "publication_age_seconds": 4,
       "health": "healthy",
       "last_error": null
     },
     "year4-exams": {
-      "source_age_seconds": 5,
-      "publication_age_seconds": 5,
+      "source_age_seconds": 3,
+      "publication_age_seconds": 3,
       "health": "healthy",
       "last_error": null
     },
     "year5-exams": {
-      "source_age_seconds": 3,
-      "publication_age_seconds": 3,
+      "source_age_seconds": 2,
+      "publication_age_seconds": 2,
       "health": "healthy",
       "last_error": null
     },
@@ -76,14 +76,14 @@
       "last_error": null
     },
     "italy-holidays": {
-      "source_age_seconds": 0,
-      "publication_age_seconds": 0,
+      "source_age_seconds": 1,
+      "publication_age_seconds": 1,
       "health": "healthy",
       "last_error": null
     },
     "tartu-y1-lessons": {
-      "source_age_seconds": 0,
-      "publication_age_seconds": 0,
+      "source_age_seconds": 1,
+      "publication_age_seconds": 1,
       "health": "healthy",
       "last_error": null
     }
